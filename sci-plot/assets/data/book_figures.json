@@ -1,0 +1,5812 @@
+{
+  "3.1": {
+    "fig_id": "3.1",
+    "label": "图3.1",
+    "chapter": 3,
+    "fig_num": 1,
+    "caption": "tidyverse包集合",
+    "full_caption": "图3.1 tidyverse包集合",
+    "section": "3",
+    "section_title": "",
+    "book_page": 11,
+    "pdf_page": 21,
+    "recipe_id": "tidyverse_diagram",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [],
+    "note": ""
+  },
+  "3.2": {
+    "fig_id": "3.2",
+    "label": "图3.2",
+    "chapter": 3,
+    "fig_num": 2,
+    "caption": "宽表转长表",
+    "full_caption": "图3.2 宽表转长表",
+    "section": "3",
+    "section_title": "",
+    "book_page": 13,
+    "pdf_page": 23,
+    "recipe_id": "wide_to_long_diagram",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [],
+    "note": ""
+  },
+  "4.1": {
+    "fig_id": "4.1",
+    "label": "图4.1",
+    "chapter": 4,
+    "fig_num": 1,
+    "caption": "灰色画布",
+    "full_caption": "图4.1 灰色画布",
+    "section": "4.2",
+    "section_title": "几何对象",
+    "book_page": 38,
+    "pdf_page": 48,
+    "recipe_id": "gray_canvas_plot",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [],
+    "note": ""
+  },
+  "4.2": {
+    "fig_id": "4.2",
+    "label": "图4.2",
+    "chapter": 4,
+    "fig_num": 2,
+    "caption": "几何对象",
+    "full_caption": "图4.2 几何对象",
+    "section": "4.2",
+    "section_title": "几何对象",
+    "book_page": 39,
+    "pdf_page": 49,
+    "recipe_id": "geom_gallery",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [],
+    "note": ""
+  },
+  "4.3": {
+    "fig_id": "4.3",
+    "label": "图4.3",
+    "chapter": 4,
+    "fig_num": 3,
+    "caption": "美学映射",
+    "full_caption": "图4.3 美学映射",
+    "section": "4.3",
+    "section_title": "美学映射",
+    "book_page": 40,
+    "pdf_page": 50,
+    "recipe_id": "aes_mapping_demo",
+    "preset_kwargs": {
+      "variant": "point_attrs"
+    },
+    "packages": [],
+    "geoms": [
+      "geom_point",
+      "geom_spoke",
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "ggplot(data=gdp,aes(x=lifeExp,y=gdpPercap))+",
+      "geom_point(aes(fill=continent),pch=2l,size=8)+",
+      "geomtext(aes(label=country),nudge_y=-9oo,size=3)"
+    ],
+    "note": ""
+  },
+  "4.4": {
+    "fig_id": "4.4",
+    "label": "图4.4",
+    "chapter": 4,
+    "fig_num": 4,
+    "caption": "几何对象多种映射",
+    "full_caption": "图4.4 几何对象多种映射",
+    "section": "4.2",
+    "section_title": "几何对象",
+    "book_page": 42,
+    "pdf_page": 52,
+    "recipe_id": "aes_mapping_demo",
+    "preset_kwargs": {
+      "variant": "multi_map"
+    },
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [],
+    "note": ""
+  },
+  "4.5": {
+    "fig_id": "4.5",
+    "label": "图4.5",
+    "chapter": 4,
+    "fig_num": 5,
+    "caption": "美学映射分类",
+    "full_caption": "图4.5 美学映射分类",
+    "section": "4.3",
+    "section_title": "美学映射",
+    "book_page": 42,
+    "pdf_page": 52,
+    "recipe_id": "aes_taxonomy_diagram",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_point",
+      "geom_spoke",
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "ggplot(data=gdp,aes(x=lifeExp,y=gdpPercap))+",
+      "geom_point(aes(fill=continent),pch=2l,size=8)+",
+      "geomtext(aes(label=country),nudge_y=-9oo,size=3)"
+    ],
+    "note": ""
+  },
+  "4.6": {
+    "fig_id": "4.6",
+    "label": "图4.6",
+    "chapter": 4,
+    "fig_num": 6,
+    "caption": "比例尺",
+    "full_caption": "图4.6 比例尺",
+    "section": "4.4",
+    "section_title": "比例尺",
+    "book_page": 44,
+    "pdf_page": 54,
+    "recipe_id": "scale_demo",
+    "preset_kwargs": {
+      "variant": "scales"
+    },
+    "packages": [],
+    "geoms": [
+      "geom_col",
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "ggplot(iris,aes(x=Sepal.Length, y=Sepal.width,color=Species)) +",
+      "geompoint)+",
+      "scale x continuous(limits = c(4,1o),"
+    ],
+    "note": ""
+  },
+  "4.7": {
+    "fig_id": "4.7",
+    "label": "图4.7",
+    "chapter": 4,
+    "fig_num": 7,
+    "caption": "图形内部注释",
+    "full_caption": "图4.7 图形内部注释",
+    "section": "4.6",
+    "section_title": "标签与注释",
+    "book_page": 48,
+    "pdf_page": 58,
+    "recipe_id": "label_annotation_demo",
+    "preset_kwargs": {
+      "variant": "inside"
+    },
+    "packages": [
+      "grid"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "ggplot(iris,aes(x=Sepal.Length,y=Sepal.width,color=Species))+",
+      "geom_point()+",
+      "labs(x=NULL,y=\"Width\",title=\"iris\","
+    ],
+    "note": ""
+  },
+  "4.8": {
+    "fig_id": "4.8",
+    "label": "图4.8",
+    "chapter": 4,
+    "fig_num": 8,
+    "caption": "图形外部注释",
+    "full_caption": "图4.8 图形外部注释",
+    "section": "4.6",
+    "section_title": "标签与注释",
+    "book_page": 49,
+    "pdf_page": 59,
+    "recipe_id": "label_annotation_demo",
+    "preset_kwargs": {
+      "variant": "outside"
+    },
+    "packages": [
+      "grid"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "ggplot(iris,aes(x=Sepal.Length,y=Sepal.width,color=Species))+",
+      "geom_point()+",
+      "labs(x=NULL,y=\"Width\",title=\"iris\","
+    ],
+    "note": ""
+  },
+  "4.9": {
+    "fig_id": "4.9",
+    "label": "图4.9",
+    "chapter": 4,
+    "fig_num": 9,
+    "caption": "基础分面",
+    "full_caption": "图4.9 基础分面",
+    "section": "4.7",
+    "section_title": "分面",
+    "book_page": 51,
+    "pdf_page": 61,
+    "recipe_id": "facet_demo",
+    "preset_kwargs": {
+      "variant": "wrap"
+    },
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "ggplot(mpg,aes(x=displ,y=hwy))+",
+      "geom_point()+",
+      "facet_wrap(vars(class)，nrow=2,dir=\"h\""
+    ],
+    "note": ""
+  },
+  "4.10": {
+    "fig_id": "4.10",
+    "label": "图4.10",
+    "chapter": 4,
+    "fig_num": 10,
+    "caption": "图例调整",
+    "full_caption": "图4.10 图例调整",
+    "section": "4.8",
+    "section_title": "图例",
+    "book_page": 53,
+    "pdf_page": 63,
+    "recipe_id": "legend_demo",
+    "preset_kwargs": {
+      "variant": "position"
+    },
+    "packages": [],
+    "geoms": [
+      "geom_point",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "ggplot(iris,aes(x=Sepal.Length，",
+      "y=Sepal.width,color=Species))+",
+      "geompoint()+"
+    ],
+    "note": ""
+  },
+  "4.11": {
+    "fig_id": "4.11",
+    "label": "图4.11",
+    "chapter": 4,
+    "fig_num": 11,
+    "caption": "自定义多图例属性",
+    "full_caption": "图4.11 自定义多图例属性",
+    "section": "4.8",
+    "section_title": "图例",
+    "book_page": 54,
+    "pdf_page": 64,
+    "recipe_id": "legend_demo",
+    "preset_kwargs": {
+      "variant": "multi_legend"
+    },
+    "packages": [],
+    "geoms": [
+      "geom_point",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "ggplot(iris,aes(x=Sepal.Length，",
+      "y=Sepal.width,color=Species))+",
+      "geompoint()+"
+    ],
+    "note": ""
+  },
+  "4.12": {
+    "fig_id": "4.12",
+    "label": "图4.12",
+    "chapter": 4,
+    "fig_num": 12,
+    "caption": "图例间距调整",
+    "full_caption": "图4.12 图例间距调整",
+    "section": "4.8",
+    "section_title": "图例",
+    "book_page": 55,
+    "pdf_page": 65,
+    "recipe_id": "legend_demo",
+    "preset_kwargs": {
+      "variant": "spacing"
+    },
+    "packages": [],
+    "geoms": [
+      "geom_point",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "ggplot(iris,aes(x=Sepal.Length，",
+      "y=Sepal.width,color=Species))+",
+      "geompoint()+"
+    ],
+    "note": ""
+  },
+  "4.13": {
+    "fig_id": "4.13",
+    "label": "图4.13",
+    "chapter": 4,
+    "fig_num": 13,
+    "caption": "图例键样式",
+    "full_caption": "图4.13 图例键样式",
+    "section": "4.8",
+    "section_title": "图例",
+    "book_page": 55,
+    "pdf_page": 65,
+    "recipe_id": "legend_demo",
+    "preset_kwargs": {
+      "variant": "key_glyph"
+    },
+    "packages": [],
+    "geoms": [
+      "geom_point",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "ggplot(iris,aes(x=Sepal.Length，",
+      "y=Sepal.width,color=Species))+",
+      "geompoint()+"
+    ],
+    "note": ""
+  },
+  "4.14": {
+    "fig_id": "4.14",
+    "label": "图4.14",
+    "chapter": 4,
+    "fig_num": 14,
+    "caption": "修改图例形状",
+    "full_caption": "图4.14 修改图例形状",
+    "section": "4.8",
+    "section_title": "图例",
+    "book_page": 56,
+    "pdf_page": 66,
+    "recipe_id": "legend_demo",
+    "preset_kwargs": {
+      "variant": "shape_legend"
+    },
+    "packages": [],
+    "geoms": [
+      "geom_point",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "ggplot(iris,aes(x=Sepal.Length，",
+      "y=Sepal.width,color=Species))+",
+      "geompoint()+"
+    ],
+    "note": ""
+  },
+  "4.15": {
+    "fig_id": "4.15",
+    "label": "图4.15",
+    "chapter": 4,
+    "fig_num": 15,
+    "caption": "ggplot2常用的预设主题",
+    "full_caption": "图4.15 ggplot2常用的预设主题",
+    "section": "4.9",
+    "section_title": "主题",
+    "book_page": 56,
+    "pdf_page": 66,
+    "recipe_id": "theme_gallery",
+    "preset_kwargs": {},
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "p + geom_point(key_glyph=\"crossbar\")+ labs(color=\"crossbar\")",
+      "p+geom_point(key_glyph=\"vpath\")+labs(color=\"vpath\")",
+      "ggplot.,aes(x=displ,y=hwy,color=class))+"
+    ],
+    "note": ""
+  },
+  "4.16": {
+    "fig_id": "4.16",
+    "label": "图4.16",
+    "chapter": 4,
+    "fig_num": 16,
+    "caption": "主题设置项",
+    "full_caption": "图4.16 主题设置项",
+    "section": "4.9",
+    "section_title": "主题",
+    "book_page": 57,
+    "pdf_page": 67,
+    "recipe_id": "theme_elements_anatomy",
+    "preset_kwargs": {},
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "p + geom_point(key_glyph=\"crossbar\")+ labs(color=\"crossbar\")",
+      "p+geom_point(key_glyph=\"vpath\")+labs(color=\"vpath\")",
+      "ggplot.,aes(x=displ,y=hwy,color=class))+"
+    ],
+    "note": ""
+  },
+  "4.17": {
+    "fig_id": "4.17",
+    "label": "图4.17",
+    "chapter": 4,
+    "fig_num": 17,
+    "caption": "theme()函数实例",
+    "full_caption": "图4.17 theme()函数实例",
+    "section": "4.10",
+    "section_title": "统计变换函数",
+    "book_page": 60,
+    "pdf_page": 70,
+    "recipe_id": "theme_override_demo",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [
+      "axis.ticks.length.x=unit(-0.1,\"cm\"),",
+      "strip.text= element_text(color =\"black\",face=\"bold\")",
+      "strip.background.x= element_rect(fill=\"grey\",color =\"grey\"),"
+    ],
+    "note": ""
+  },
+  "4.18": {
+    "fig_id": "4.18",
+    "label": "图4.18",
+    "chapter": 4,
+    "fig_num": 18,
+    "caption": "水平拼图",
+    "full_caption": "图4.18 水平拼图",
+    "section": "4.12",
+    "section_title": "拼图",
+    "book_page": 63,
+    "pdf_page": 73,
+    "recipe_id": "combo_patchwork",
+    "preset_kwargs": {
+      "variant": "horizontal"
+    },
+    "packages": [
+      "cowplot",
+      "patchwork",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "pl<-ggplot(iris)+geom_point(aes(Sepal.Length,Sepal.width))",
+      "p2<-ggplot(iris)+geom_point(aes(Sepal.Length,Sepal.width))+",
+      "p3<-ggplot(iris)+geomboxplot(aes(Species,Sepal.Length,fill=Species))"
+    ],
+    "note": ""
+  },
+  "4.19": {
+    "fig_id": "4.19",
+    "label": "图4.19",
+    "chapter": 4,
+    "fig_num": 19,
+    "caption": "垂直拼图",
+    "full_caption": "图4.19 垂直拼图",
+    "section": "4.12",
+    "section_title": "拼图",
+    "book_page": 63,
+    "pdf_page": 73,
+    "recipe_id": "combo_patchwork",
+    "preset_kwargs": {
+      "variant": "vertical"
+    },
+    "packages": [
+      "cowplot",
+      "patchwork",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "pl<-ggplot(iris)+geom_point(aes(Sepal.Length,Sepal.width))",
+      "p2<-ggplot(iris)+geom_point(aes(Sepal.Length,Sepal.width))+",
+      "p3<-ggplot(iris)+geomboxplot(aes(Species,Sepal.Length,fill=Species))"
+    ],
+    "note": ""
+  },
+  "4.20": {
+    "fig_id": "4.20",
+    "label": "图4.20",
+    "chapter": 4,
+    "fig_num": 20,
+    "caption": "嵌套拼图",
+    "full_caption": "图4.20 嵌套拼图",
+    "section": "4.12",
+    "section_title": "拼图",
+    "book_page": 64,
+    "pdf_page": 74,
+    "recipe_id": "combo_patchwork",
+    "preset_kwargs": {
+      "variant": "nested"
+    },
+    "packages": [
+      "cowplot",
+      "patchwork",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "pl<-ggplot(iris)+geom_point(aes(Sepal.Length,Sepal.width))",
+      "p2<-ggplot(iris)+geom_point(aes(Sepal.Length,Sepal.width))+",
+      "p3<-ggplot(iris)+geomboxplot(aes(Species,Sepal.Length,fill=Species))"
+    ],
+    "note": ""
+  },
+  "4.21": {
+    "fig_id": "4.21",
+    "label": "图4.21",
+    "chapter": 4,
+    "fig_num": 21,
+    "caption": "添加注释标签",
+    "full_caption": "图4.21 添加注释标签",
+    "section": "4.6",
+    "section_title": "标签与注释",
+    "book_page": 64,
+    "pdf_page": 74,
+    "recipe_id": "combo_patchwork",
+    "preset_kwargs": {
+      "variant": "tags"
+    },
+    "packages": [
+      "grid"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "ggplot(iris,aes(x=Sepal.Length,y=Sepal.width,color=Species))+",
+      "geom_point()+",
+      "labs(x=NULL,y=\"Width\",title=\"iris\","
+    ],
+    "note": ""
+  },
+  "4.22": {
+    "fig_id": "4.22",
+    "label": "图4.22",
+    "chapter": 4,
+    "fig_num": 22,
+    "caption": "内嵌子图",
+    "full_caption": "图4.22 内嵌子图",
+    "section": "4.12",
+    "section_title": "拼图",
+    "book_page": 65,
+    "pdf_page": 75,
+    "recipe_id": "combo_patchwork",
+    "preset_kwargs": {
+      "variant": "inset"
+    },
+    "packages": [
+      "cowplot",
+      "patchwork",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "pl<-ggplot(iris)+geom_point(aes(Sepal.Length,Sepal.width))",
+      "p2<-ggplot(iris)+geom_point(aes(Sepal.Length,Sepal.width))+",
+      "p3<-ggplot(iris)+geomboxplot(aes(Species,Sepal.Length,fill=Species))"
+    ],
+    "note": ""
+  },
+  "5.1": {
+    "fig_id": "5.1",
+    "label": "图5.1",
+    "chapter": 5,
+    "fig_num": 1,
+    "caption": "RColorBrewer调色板的整体配色效果",
+    "full_caption": "图5.1 RColorBrewer调色板的整体配色效果",
+    "section": "5.2",
+    "section_title": "RColorBrewer调色板",
+    "book_page": 67,
+    "pdf_page": 77,
+    "recipe_id": "palette_overview",
+    "preset_kwargs": {
+      "family": "RColorBrewer"
+    },
+    "packages": [
+      "RColorBrewer",
+      "scales",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_bar"
+    ],
+    "r_code_hint": [
+      "data<-data.frame(category=c(\"A\",\"B\",\"c\",\"\",\"E\")，",
+      "value=c(3,7,2,9,4))",
+      "ggplot(data,aes(x=category,y=value,fill=category))+"
+    ],
+    "note": ""
+  },
+  "5.2": {
+    "fig_id": "5.2",
+    "label": "图5.2",
+    "chapter": 5,
+    "fig_num": 2,
+    "caption": "RColorBrewer调色板案例",
+    "full_caption": "图5.2 RColorBrewer调色板案例",
+    "section": "5.2",
+    "section_title": "RColorBrewer调色板",
+    "book_page": 68,
+    "pdf_page": 78,
+    "recipe_id": "palette_case",
+    "preset_kwargs": {
+      "family": "RColorBrewer"
+    },
+    "packages": [
+      "RColorBrewer",
+      "scales",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_bar"
+    ],
+    "r_code_hint": [
+      "data<-data.frame(category=c(\"A\",\"B\",\"c\",\"\",\"E\")，",
+      "value=c(3,7,2,9,4))",
+      "ggplot(data,aes(x=category,y=value,fill=category))+"
+    ],
+    "note": ""
+  },
+  "5.3": {
+    "fig_id": "5.3",
+    "label": "图5.3",
+    "chapter": 5,
+    "fig_num": 3,
+    "caption": "scico调色板",
+    "full_caption": "图5.3 scico调色板",
+    "section": "5.4",
+    "section_title": "scico调色板",
+    "book_page": 69,
+    "pdf_page": 79,
+    "recipe_id": "palette_overview",
+    "preset_kwargs": {
+      "family": "scico"
+    },
+    "packages": [
+      "scico",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_raster"
+    ],
+    "r_code_hint": [
+      "x = rep(seq_len(ncol(volcano)), each =nrow(volcano)),",
+      "y=rep(seglen(nrow(volcano)),ncol(volcano)),",
+      "height=as.vector(volcano))"
+    ],
+    "note": ""
+  },
+  "5.4": {
+    "fig_id": "5.4",
+    "label": "图5.4",
+    "chapter": 5,
+    "fig_num": 4,
+    "caption": "scico调色板案例",
+    "full_caption": "图5.4 scico调色板案例",
+    "section": "5.4",
+    "section_title": "scico调色板",
+    "book_page": 70,
+    "pdf_page": 80,
+    "recipe_id": "palette_case",
+    "preset_kwargs": {
+      "family": "scico"
+    },
+    "packages": [
+      "scico",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_raster"
+    ],
+    "r_code_hint": [
+      "x = rep(seq_len(ncol(volcano)), each =nrow(volcano)),",
+      "y=rep(seglen(nrow(volcano)),ncol(volcano)),",
+      "height=as.vector(volcano))"
+    ],
+    "note": ""
+  },
+  "5.5": {
+    "fig_id": "5.5",
+    "label": "图5.5",
+    "chapter": 5,
+    "fig_num": 5,
+    "caption": "wesanderson调色板",
+    "full_caption": "图5.5 wesanderson调色板",
+    "section": "5.5",
+    "section_title": "wesanderson调色板",
+    "book_page": 70,
+    "pdf_page": 80,
+    "recipe_id": "palette_overview",
+    "preset_kwargs": {
+      "family": "wesanderson"
+    },
+    "packages": [
+      "wesanderson"
+    ],
+    "geoms": [],
+    "r_code_hint": [],
+    "note": ""
+  },
+  "5.6": {
+    "fig_id": "5.6",
+    "label": "图5.6",
+    "chapter": 5,
+    "fig_num": 6,
+    "caption": "wesanderson调色板案例",
+    "full_caption": "图5.6 wesanderson调色板案例",
+    "section": "5.5",
+    "section_title": "wesanderson调色板",
+    "book_page": 71,
+    "pdf_page": 81,
+    "recipe_id": "palette_case",
+    "preset_kwargs": {
+      "family": "wesanderson"
+    },
+    "packages": [
+      "wesanderson"
+    ],
+    "geoms": [],
+    "r_code_hint": [],
+    "note": ""
+  },
+  "5.7": {
+    "fig_id": "5.7",
+    "label": "图5.7",
+    "chapter": 5,
+    "fig_num": 7,
+    "caption": "MetBrewer调色板的配色风格",
+    "full_caption": "图5.7 MetBrewer调色板的配色风格",
+    "section": "5.6",
+    "section_title": "MetBrewer调色板",
+    "book_page": 72,
+    "pdf_page": 82,
+    "recipe_id": "palette_overview",
+    "preset_kwargs": {
+      "family": "MetBrewer"
+    },
+    "packages": [
+      "MetBrewer",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "ggplot(heatmap,aes(x=x2,y=xl,fill=value))+geomtile()+",
+      "scale fill_gradientn(colours=wes_palette(\"zissoul\",3o,type=\"continuous\"))+",
+      "scalexdiscrete(expand=c(o,o))+"
+    ],
+    "note": ""
+  },
+  "5.8": {
+    "fig_id": "5.8",
+    "label": "图5.8",
+    "chapter": 5,
+    "fig_num": 8,
+    "caption": "MetBrewer调色板案例",
+    "full_caption": "图5.8 MetBrewer调色板案例",
+    "section": "5.6",
+    "section_title": "MetBrewer调色板",
+    "book_page": 73,
+    "pdf_page": 83,
+    "recipe_id": "palette_case",
+    "preset_kwargs": {
+      "family": "MetBrewer"
+    },
+    "packages": [
+      "MetBrewer",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "ggplot(heatmap,aes(x=x2,y=xl,fill=value))+geomtile()+",
+      "scale fill_gradientn(colours=wes_palette(\"zissoul\",3o,type=\"continuous\"))+",
+      "scalexdiscrete(expand=c(o,o))+"
+    ],
+    "note": ""
+  },
+  "6.1": {
+    "fig_id": "6.1",
+    "label": "图6.1",
+    "chapter": 6,
+    "fig_num": 1,
+    "caption": "基础散点图",
+    "full_caption": "图6.1 基础散点图",
+    "section": "6.1.1",
+    "section_title": "绘制基础散点图",
+    "book_page": 75,
+    "pdf_page": 85,
+    "recipe_id": "scatter_base",
+    "preset_kwargs": {},
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "ggplot(data=gdp,aes(x=gdpPercap,y=lifeExp))+geompoint()",
+      "ggplot(data=gdp,aes(x=gdpPercap,y=lifeExp))+geom_point()+"
+    ],
+    "note": ""
+  },
+  "6.2": {
+    "fig_id": "6.2",
+    "label": "图6.2",
+    "chapter": 6,
+    "fig_num": 2,
+    "caption": "R语言中内置点的形状",
+    "full_caption": "图6.2 R语言中内置点的形状",
+    "section": "6.1.2",
+    "section_title": "散点图修改形状与颜色",
+    "book_page": 76,
+    "pdf_page": 86,
+    "recipe_id": "point_shape_gallery",
+    "preset_kwargs": {},
+    "packages": [
+      "ggstar"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "ggplot(data=gdp,aes (x=gdpPercap,y=lifeExp))+",
+      "geom_point(shape=l,color=\"#lE9oFF\")",
+      "ggplot(data=gdp,aes(x=gdpPercap,y=lifeExp))+"
+    ],
+    "note": ""
+  },
+  "6.3": {
+    "fig_id": "6.3",
+    "label": "图6.3",
+    "chapter": 6,
+    "fig_num": 3,
+    "caption": "ggstar包内的形状",
+    "full_caption": "图6.3 ggstar包内的形状",
+    "section": "6.1.2",
+    "section_title": "散点图修改形状与颜色",
+    "book_page": 76,
+    "pdf_page": 86,
+    "recipe_id": "star_shape_gallery",
+    "preset_kwargs": {},
+    "packages": [
+      "ggstar"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "ggplot(data=gdp,aes (x=gdpPercap,y=lifeExp))+",
+      "geom_point(shape=l,color=\"#lE9oFF\")",
+      "ggplot(data=gdp,aes(x=gdpPercap,y=lifeExp))+"
+    ],
+    "note": ""
+  },
+  "6.4": {
+    "fig_id": "6.4",
+    "label": "图6.4",
+    "chapter": 6,
+    "fig_num": 4,
+    "caption": "散点图修改形状",
+    "full_caption": "图6.4 散点图修改形状",
+    "section": "6.1.2",
+    "section_title": "散点图修改形状与颜色",
+    "book_page": 77,
+    "pdf_page": 87,
+    "recipe_id": "scatter_shapes",
+    "preset_kwargs": {
+      "variant": "shape"
+    },
+    "packages": [
+      "ggstar"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "ggplot(data=gdp,aes (x=gdpPercap,y=lifeExp))+",
+      "geom_point(shape=l,color=\"#lE9oFF\")",
+      "ggplot(data=gdp,aes(x=gdpPercap,y=lifeExp))+"
+    ],
+    "note": ""
+  },
+  "6.5": {
+    "fig_id": "6.5",
+    "label": "图6.5",
+    "chapter": 6,
+    "fig_num": 5,
+    "caption": "散点图修改形状与颜色",
+    "full_caption": "图6.5 散点图修改形状与颜色",
+    "section": "6.1.2",
+    "section_title": "散点图修改形状与颜色",
+    "book_page": 78,
+    "pdf_page": 88,
+    "recipe_id": "scatter_shapes",
+    "preset_kwargs": {
+      "variant": "both"
+    },
+    "packages": [
+      "ggstar"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "ggplot(data=gdp,aes (x=gdpPercap,y=lifeExp))+",
+      "geom_point(shape=l,color=\"#lE9oFF\")",
+      "ggplot(data=gdp,aes(x=gdpPercap,y=lifeExp))+"
+    ],
+    "note": ""
+  },
+  "6.6": {
+    "fig_id": "6.6",
+    "label": "图6.6",
+    "chapter": 6,
+    "fig_num": 6,
+    "caption": "散点图属性映射",
+    "full_caption": "图6.6 散点图属性映射",
+    "section": "6.1.4",
+    "section_title": "散点图添加文本标签",
+    "book_page": 79,
+    "pdf_page": 89,
+    "recipe_id": "scatter_continuous_map",
+    "preset_kwargs": {},
+    "packages": [
+      "RColorBrewer",
+      "ggforce",
+      "ggrepel",
+      "ggtext",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_mark_circle",
+      "geom_point",
+      "geom_text",
+      "geom_text_repel"
+    ],
+    "r_code_hint": [
+      "ggplot(data=gdp,aes(x=gdpPercap,y=lifeExp,))+",
+      "geom_point(aes(fill=gdpPercap),shape=21)+",
+      "scalefillgradientn(colours=RColorBrewer::brewer.pal(ll,\"RdBu\"))+"
+    ],
+    "note": ""
+  },
+  "6.7": {
+    "fig_id": "6.7",
+    "label": "图6.7",
+    "chapter": 6,
+    "fig_num": 7,
+    "caption": "散点图添加文本标签",
+    "full_caption": "图6.7 散点图添加文本标签",
+    "section": "6.1.4",
+    "section_title": "散点图添加文本标签",
+    "book_page": 80,
+    "pdf_page": 90,
+    "recipe_id": "scatter_labels",
+    "preset_kwargs": {},
+    "packages": [
+      "RColorBrewer",
+      "ggforce",
+      "ggrepel",
+      "ggtext",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_mark_circle",
+      "geom_point",
+      "geom_text",
+      "geom_text_repel"
+    ],
+    "r_code_hint": [
+      "ggplot(data=gdp,aes(x=gdpPercap,y=lifeExp,))+",
+      "geom_point(aes(fill=gdpPercap),shape=21)+",
+      "scalefillgradientn(colours=RColorBrewer::brewer.pal(ll,\"RdBu\"))+"
+    ],
+    "note": ""
+  },
+  "6.8": {
+    "fig_id": "6.8",
+    "label": "图6.8",
+    "chapter": 6,
+    "fig_num": 8,
+    "caption": "散点图个性化添加文本标签",
+    "full_caption": "图6.8 散点图个性化添加文本标签",
+    "section": "6.1.4",
+    "section_title": "散点图添加文本标签",
+    "book_page": 81,
+    "pdf_page": 91,
+    "recipe_id": "scatter_repel",
+    "preset_kwargs": {},
+    "packages": [
+      "RColorBrewer",
+      "ggforce",
+      "ggrepel",
+      "ggtext",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_mark_circle",
+      "geom_point",
+      "geom_text",
+      "geom_text_repel"
+    ],
+    "r_code_hint": [
+      "ggplot(data=gdp,aes(x=gdpPercap,y=lifeExp,))+",
+      "geom_point(aes(fill=gdpPercap),shape=21)+",
+      "scalefillgradientn(colours=RColorBrewer::brewer.pal(ll,\"RdBu\"))+"
+    ],
+    "note": ""
+  },
+  "6.9": {
+    "fig_id": "6.9",
+    "label": "图6.9",
+    "chapter": 6,
+    "fig_num": 9,
+    "caption": "对特定点进行标注",
+    "full_caption": "图6.9 对特定点进行标注",
+    "section": "6.1.4",
+    "section_title": "散点图添加文本标签",
+    "book_page": 82,
+    "pdf_page": 92,
+    "recipe_id": "scatter_highlight_label",
+    "preset_kwargs": {},
+    "packages": [
+      "RColorBrewer",
+      "ggforce",
+      "ggrepel",
+      "ggtext",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_mark_circle",
+      "geom_point",
+      "geom_text",
+      "geom_text_repel"
+    ],
+    "r_code_hint": [
+      "ggplot(data=gdp,aes(x=gdpPercap,y=lifeExp,))+",
+      "geom_point(aes(fill=gdpPercap),shape=21)+",
+      "scalefillgradientn(colours=RColorBrewer::brewer.pal(ll,\"RdBu\"))+"
+    ],
+    "note": ""
+  },
+  "6.10": {
+    "fig_id": "6.10",
+    "label": "图6.10",
+    "chapter": 6,
+    "fig_num": 10,
+    "caption": "散点图添加特殊字符",
+    "full_caption": "图6.10 散点图添加特殊字符",
+    "section": "6.1.5",
+    "section_title": "散点图添加拟合线",
+    "book_page": 84,
+    "pdf_page": 94,
+    "recipe_id": "scatter_math_text",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_point",
+      "geom_smooth"
+    ],
+    "r_code_hint": [
+      "iris%>%ggplot(aes(Sepal.Length,Petal.Length))+",
+      "geom_point(aes(fill=species,color=species))+",
+      "labs(x=\"sepal.Length<sup>[2]</sup>\","
+    ],
+    "note": ""
+  },
+  "6.11": {
+    "fig_id": "6.11",
+    "label": "图6.11",
+    "chapter": 6,
+    "fig_num": 11,
+    "caption": "散点图添加拟合线",
+    "full_caption": "图6.11 散点图添加拟合线",
+    "section": "6.1.5",
+    "section_title": "散点图添加拟合线",
+    "book_page": 85,
+    "pdf_page": 95,
+    "recipe_id": "scatter_fit",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_point",
+      "geom_smooth"
+    ],
+    "r_code_hint": [
+      "iris%>%ggplot(aes(Sepal.Length,Petal.Length))+",
+      "geom_point(aes(fill=species,color=species))+",
+      "labs(x=\"sepal.Length<sup>[2]</sup>\","
+    ],
+    "note": ""
+  },
+  "6.12": {
+    "fig_id": "6.12",
+    "label": "图6.12",
+    "chapter": 6,
+    "fig_num": 12,
+    "caption": "散点图添加模型系数",
+    "full_caption": "图6.12 散点图添加模型系数",
+    "section": "6.1.7",
+    "section_title": "散点图添加置信区间",
+    "book_page": 87,
+    "pdf_page": 97,
+    "recipe_id": "scatter_model_eq",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [
+      "ggplot(iris,aes(Sepal.width,Sepal.Length,color=Species))+geompoint()+",
+      "stat_ellipse(aes(label=Species),geom=\"textpath\",",
+      "hjust=o.3,level=o.95,linewidth=0.5)+"
+    ],
+    "note": ""
+  },
+  "6.13": {
+    "fig_id": "6.13",
+    "label": "图6.13",
+    "chapter": 6,
+    "fig_num": 13,
+    "caption": "散点图添加置信区间",
+    "full_caption": "图6.13 散点图添加置信区间",
+    "section": "6.1.7",
+    "section_title": "散点图添加置信区间",
+    "book_page": 87,
+    "pdf_page": 97,
+    "recipe_id": "scatter_ci",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [
+      "ggplot(iris,aes(Sepal.width,Sepal.Length,color=Species))+geompoint()+",
+      "stat_ellipse(aes(label=Species),geom=\"textpath\",",
+      "hjust=o.3,level=o.95,linewidth=0.5)+"
+    ],
+    "note": ""
+  },
+  "6.14": {
+    "fig_id": "6.14",
+    "label": "图6.14",
+    "chapter": 6,
+    "fig_num": 14,
+    "caption": "散点图进行区域缩放",
+    "full_caption": "图6.14 散点图进行区域缩放",
+    "section": "6.1.8",
+    "section_title": "散点图进行区域缩放",
+    "book_page": 88,
+    "pdf_page": 98,
+    "recipe_id": "scatter_zoom",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [
+      "ggplot(iris,aes(Sepal.width,Sepal.Length,color=Species))+geompoint()+",
+      "stat_ellipse(aes(label=Species),geom=\"textpath\",",
+      "hjust=o.3,level=o.95,linewidth=0.5)+"
+    ],
+    "note": ""
+  },
+  "6.15": {
+    "fig_id": "6.15",
+    "label": "图6.15",
+    "chapter": 6,
+    "fig_num": 15,
+    "caption": "极坐标散点图",
+    "full_caption": "图6.15 极坐标散点图",
+    "section": "6.1.9",
+    "section_title": "绘制极坐标散点图",
+    "book_page": 89,
+    "pdf_page": 99,
+    "recipe_id": "polar_scatter",
+    "preset_kwargs": {},
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "p <- ggplot(iris,aes(Petal,iength,Petal.width,colour=Species)) + geom_point ()",
+      "p + coord_cartesian(clip =\"off\") +",
+      "axes = \"xy\",shadow = TRUE)+"
+    ],
+    "note": ""
+  },
+  "6.16": {
+    "fig_id": "6.16",
+    "label": "图6.16",
+    "chapter": 6,
+    "fig_num": 16,
+    "caption": "簇状散点图",
+    "full_caption": "图6.16 簇状散点图",
+    "section": "6.1.10",
+    "section_title": "绘制簇状散点图",
+    "book_page": 89,
+    "pdf_page": 99,
+    "recipe_id": "scatter_dodge",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [
+      "ggplot(aes(x=name，y=value，color=Species))+",
+      "geompoint(position=positionjitterdodge(jitter.width=o.5,",
+      "jitter.height = 0.5,"
+    ],
+    "note": ""
+  },
+  "6.17": {
+    "fig_id": "6.17",
+    "label": "图6.17",
+    "chapter": 6,
+    "fig_num": 17,
+    "caption": "蜂群点图",
+    "full_caption": "图6.17 蜂群点图",
+    "section": "6.1.11",
+    "section_title": "绘制蜂群点图",
+    "book_page": 90,
+    "pdf_page": 100,
+    "recipe_id": "beeswarm_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "ggbeeswarm",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "ggplot(iris,aes(Species,Sepal.Length))+",
+      "geomviolin(scale=\"width\",width=0.8)+",
+      "geomquasirandom(aes(color=Species),method=\"tukeyDense\")+"
+    ],
+    "note": ""
+  },
+  "6.18": {
+    "fig_id": "6.18",
+    "label": "图6.18",
+    "chapter": 6,
+    "fig_num": 18,
+    "caption": "误差线点图",
+    "full_caption": "图6.18 误差线点图",
+    "section": "6.1.12",
+    "section_title": "绘制误差线点图",
+    "book_page": 91,
+    "pdf_page": 101,
+    "recipe_id": "errorbar_point",
+    "preset_kwargs": {},
+    "packages": [
+      "ggbeeswarm",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "ggplot(iris,aes(Species,Sepal.Length))+",
+      "geomviolin(scale=\"width\",width=0.8)+",
+      "geomquasirandom(aes(color=Species),method=\"tukeyDense\")+"
+    ],
+    "note": ""
+  },
+  "6.19": {
+    "fig_id": "6.19",
+    "label": "图6.19",
+    "chapter": 6,
+    "fig_num": 19,
+    "caption": "散点矩阵图",
+    "full_caption": "图6.19 散点矩阵图",
+    "section": "6.1.13",
+    "section_title": "绘制散点矩阵图",
+    "book_page": 92,
+    "pdf_page": 102,
+    "recipe_id": "scatter_matrix",
+    "preset_kwargs": {},
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "stat_summary(fun=\"mean\",geom=\"point\",size=3,",
+      "position =position dodge(o.2))+",
+      "stat_summary(fun.data =\"mean_se\",geom=\"errorbar\",width = o.o4,"
+    ],
+    "note": ""
+  },
+  "6.20": {
+    "fig_id": "6.20",
+    "label": "图6.20",
+    "chapter": 6,
+    "fig_num": 20,
+    "caption": "基础折线图",
+    "full_caption": "图6.20 基础折线图",
+    "section": "6.2.1",
+    "section_title": "绘制基础折线图",
+    "book_page": 93,
+    "pdf_page": 103,
+    "recipe_id": "line_base",
+    "preset_kwargs": {},
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [],
+    "note": ""
+  },
+  "6.21": {
+    "fig_id": "6.21",
+    "label": "图6.21",
+    "chapter": 6,
+    "fig_num": 21,
+    "caption": "R语言中的线型",
+    "full_caption": "图6.21 R语言中的线型",
+    "section": "6.2.2",
+    "section_title": "修改折线图线型",
+    "book_page": 93,
+    "pdf_page": 103,
+    "recipe_id": "linetype_gallery",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_line"
+    ],
+    "r_code_hint": [
+      "dataset<-data.frame(dose=c(\"D0.5\",\"DO.5\",\"D1\",\"D1\",\"D2\",\"D2\")",
+      "supp=c(\"oJ\"，\"vc\"，\"oJ\"，\"vc\"，\"oJ\"，\"vc\"),",
+      "va1ue=c(13.2,7.98,22.7，16.8，26.1,.25))"
+    ],
+    "note": ""
+  },
+  "6.22": {
+    "fig_id": "6.22",
+    "label": "图6.22",
+    "chapter": 6,
+    "fig_num": 22,
+    "caption": "折线图修改线型",
+    "full_caption": "图6.22 折线图修改线型",
+    "section": "6.2.3",
+    "section_title": "折线图添加文本",
+    "book_page": 94,
+    "pdf_page": 104,
+    "recipe_id": "line_linetypes",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_line"
+    ],
+    "r_code_hint": [
+      "ggplot(aes(dose,value,color=supp,group=supp))+",
+      "geom_line(aes(linetype=supp))+",
+      "geompoint()+"
+    ],
+    "note": ""
+  },
+  "6.23": {
+    "fig_id": "6.23",
+    "label": "图6.23",
+    "chapter": 6,
+    "fig_num": 23,
+    "caption": "折线图添加文本",
+    "full_caption": "图6.23 折线图添加文本",
+    "section": "6.2.3",
+    "section_title": "折线图添加文本",
+    "book_page": 95,
+    "pdf_page": 105,
+    "recipe_id": "line_text",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_line"
+    ],
+    "r_code_hint": [
+      "ggplot(aes(dose,value,color=supp,group=supp))+",
+      "geom_line(aes(linetype=supp))+",
+      "geompoint()+"
+    ],
+    "note": ""
+  },
+  "6.24": {
+    "fig_id": "6.24",
+    "label": "图6.24",
+    "chapter": 6,
+    "fig_num": 24,
+    "caption": "常规折线与平滑曲线",
+    "full_caption": "图6.24 常规折线与平滑曲线",
+    "section": "6.2.5",
+    "section_title": "折线图添加区间带",
+    "book_page": 96,
+    "pdf_page": 106,
+    "recipe_id": "line_smooth",
+    "preset_kwargs": {},
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_line",
+      "geom_point",
+      "geom_ribbon",
+      "geom_xspline"
+    ],
+    "r_code_hint": [
+      "p<-ggplot(dat,aes(x,Y,group=group,color=factor(group)))+",
+      "geom_point(color=\"black\")",
+      "labs(tag=\"A\",x=NULL,y=NULL)+ theme(legend.position =\"none\")"
+    ],
+    "note": ""
+  },
+  "6.25": {
+    "fig_id": "6.25",
+    "label": "图6.25",
+    "chapter": 6,
+    "fig_num": 25,
+    "caption": "折线图添加区间带",
+    "full_caption": "图6.25 折线图添加区间带",
+    "section": "6.2.5",
+    "section_title": "折线图添加区间带",
+    "book_page": 97,
+    "pdf_page": 107,
+    "recipe_id": "line_ribbon",
+    "preset_kwargs": {},
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_line",
+      "geom_point",
+      "geom_ribbon",
+      "geom_xspline"
+    ],
+    "r_code_hint": [
+      "p<-ggplot(dat,aes(x,Y,group=group,color=factor(group)))+",
+      "geom_point(color=\"black\")",
+      "labs(tag=\"A\",x=NULL,y=NULL)+ theme(legend.position =\"none\")"
+    ],
+    "note": ""
+  },
+  "6.26": {
+    "fig_id": "6.26",
+    "label": "图6.26",
+    "chapter": 6,
+    "fig_num": 26,
+    "caption": "折线图高亮展示数据",
+    "full_caption": "图6.26 折线图高亮展示数据",
+    "section": "6.2.6",
+    "section_title": "折线图高亮展示数据",
+    "book_page": 97,
+    "pdf_page": 107,
+    "recipe_id": "line_highlight",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_line"
+    ],
+    "r_code_hint": [
+      "ggplot(Orange)+",
+      "geom_line(aes(x=age,y=circumference,color=Tree))+",
+      "gghighlight(max(circumference)>18o,use_direct_label=TRUE)+"
+    ],
+    "note": ""
+  },
+  "6.27": {
+    "fig_id": "6.27",
+    "label": "图6.27",
+    "chapter": 6,
+    "fig_num": 27,
+    "caption": "基础条形图",
+    "full_caption": "图6.27 基础条形图",
+    "section": "6.3.1",
+    "section_title": "绘制基础条形图",
+    "book_page": 99,
+    "pdf_page": 109,
+    "recipe_id": "bar_basic",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "1en=c(13.2.22.7.26.1))",
+      "ggplot(df,aes(dose,len))+",
+      "ggplot(df,aes(dose,len,fill=dose))+"
+    ],
+    "note": ""
+  },
+  "6.28": {
+    "fig_id": "6.28",
+    "label": "图6.28",
+    "chapter": 6,
+    "fig_num": 28,
+    "caption": "簇状条形图",
+    "full_caption": "图6.28 簇状条形图",
+    "section": "6.3.2",
+    "section_title": "绘制簇状条形图",
+    "book_page": 100,
+    "pdf_page": 110,
+    "recipe_id": "bar_grouped",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_bar"
+    ],
+    "r_code_hint": [
+      "ggplot(df,aes(fct_reorder(dose,len,.desc = TRUE),len))+",
+      "geom_bar(stat=\"identity\")",
+      "summarise(lenmean=mean(len),"
+    ],
+    "note": ""
+  },
+  "6.29": {
+    "fig_id": "6.29",
+    "label": "图6.29",
+    "chapter": 6,
+    "fig_num": 29,
+    "caption": "分面条形图",
+    "full_caption": "图6.29 分面条形图",
+    "section": "6.3.3",
+    "section_title": "绘制堆砌条形图",
+    "book_page": 101,
+    "pdf_page": 111,
+    "recipe_id": "bar_facet",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_errorbar"
+    ],
+    "r_code_hint": [
+      "stat_summary(fun.data =\"mean se\",geom=\"errorbar\",width=o.2)+ # 添加误差线",
+      "scale y continuous(expand= expansion(mult = c(o,o.o5)))+",
+      "themetest()+"
+    ],
+    "note": ""
+  },
+  "6.30": {
+    "fig_id": "6.30",
+    "label": "图6.30",
+    "chapter": 6,
+    "fig_num": 30,
+    "caption": "堆砌条形图",
+    "full_caption": "图6.30 堆砌条形图",
+    "section": "6.3.4",
+    "section_title": "绘制百分比堆砌条形图",
+    "book_page": 102,
+    "pdf_page": 112,
+    "recipe_id": "bar_stacked",
+    "preset_kwargs": {},
+    "packages": [
+      "scales"
+    ],
+    "geoms": [
+      "geom_col"
+    ],
+    "r_code_hint": [
+      "width=0.1)+",
+      "p <- ggplot(ToothGrowth %>% mutate(dose=as.character(dose)),",
+      "aes(dose,len,fill=supp))+"
+    ],
+    "note": ""
+  },
+  "6.31": {
+    "fig_id": "6.31",
+    "label": "图6.31",
+    "chapter": 6,
+    "fig_num": 31,
+    "caption": "百分比堆砌条形图",
+    "full_caption": "图6.31 百分比堆砌条形图",
+    "section": "6.3.4",
+    "section_title": "绘制百分比堆砌条形图",
+    "book_page": 103,
+    "pdf_page": 113,
+    "recipe_id": "bar_percent",
+    "preset_kwargs": {},
+    "packages": [
+      "scales"
+    ],
+    "geoms": [
+      "geom_col"
+    ],
+    "r_code_hint": [
+      "width=0.1)+",
+      "p <- ggplot(ToothGrowth %>% mutate(dose=as.character(dose)),",
+      "aes(dose,len,fill=supp))+"
+    ],
+    "note": ""
+  },
+  "6.32": {
+    "fig_id": "6.32",
+    "label": "图6.32",
+    "chapter": 6,
+    "fig_num": 32,
+    "caption": "条形图添加图案",
+    "full_caption": "图6.32 条形图添加图案",
+    "section": "6.3.5",
+    "section_title": "条形图添加图案",
+    "book_page": 104,
+    "pdf_page": 114,
+    "recipe_id": "bar_pattern",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_col_pattern"
+    ],
+    "r_code_hint": [
+      "dt<-data.frame(dose=c(\"Do.5\"，\"Di\"，\"D2\")，",
+      "1en=c(13.2,22.7,26.1))",
+      "ggplot(dt,aes(dose,len))+"
+    ],
+    "note": ""
+  },
+  "6.33": {
+    "fig_id": "6.33",
+    "label": "图6.33",
+    "chapter": 6,
+    "fig_num": 33,
+    "caption": "条形图截断坐标轴",
+    "full_caption": "图6.33 条形图截断坐标轴",
+    "section": "6.3.6",
+    "section_title": "条形图截断坐标轴",
+    "book_page": 105,
+    "pdf_page": 115,
+    "recipe_id": "bar_broken_axis",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_colpattern"
+    ],
+    "r_code_hint": [
+      "ggplot (dt,aes(dose,len)) +",
+      "geom_colpattern(aes(pattern=dose,fill=dose,patternfill=dose)",
+      "colour='black',pattern density = 0.3,"
+    ],
+    "note": ""
+  },
+  "6.34": {
+    "fig_id": "6.34",
+    "label": "图6.34",
+    "chapter": 6,
+    "fig_num": 34,
+    "caption": "基础箱线图",
+    "full_caption": "图6.34 基础箱线图",
+    "section": "6.4.1",
+    "section_title": "绘制基础箱线图",
+    "book_page": 106,
+    "pdf_page": 116,
+    "recipe_id": "box_basic",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [
+      "p + scale_y_cut(breaks=c(6,10),space=0.2,which=c(1,2),scales=c(2,1))+",
+      "ggplot(diamonds,aes(cut,price))+",
+      "geomboxplot(staplewidth=0.2)+"
+    ],
+    "note": ""
+  },
+  "6.35": {
+    "fig_id": "6.35",
+    "label": "图6.35",
+    "chapter": 6,
+    "fig_num": 35,
+    "caption": "箱线图添加槽口",
+    "full_caption": "图6.35 箱线图添加槽口",
+    "section": "6.4.2",
+    "section_title": "箱线图添加槽口",
+    "book_page": 107,
+    "pdf_page": 117,
+    "recipe_id": "box_notch",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_boxplot"
+    ],
+    "r_code_hint": [
+      "ggplot(diamonds,aes(cut，price))+",
+      "geom boxplot(staplewidth=o.2,outlier.shape=NA)+ #隐藏离群值",
+      "ggplot(diamonds,aes(cut,price))+"
+    ],
+    "note": ""
+  },
+  "6.36": {
+    "fig_id": "6.36",
+    "label": "图6.36",
+    "chapter": 6,
+    "fig_num": 36,
+    "caption": "簇状箱线图",
+    "full_caption": "图6.36 簇状箱线图",
+    "section": "6.4.3",
+    "section_title": "绘制簇状箱线图",
+    "book_page": 108,
+    "pdf_page": 118,
+    "recipe_id": "box_grouped",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_boxplot",
+      "geom_jitter"
+    ],
+    "r_code_hint": [
+      "p <- ggplot(mpg,aes(class,hwy,fill = class))+theme test()+",
+      "theme(axis.text.x = element blank())",
+      "p+geom_boxplot(notch = TRuE,staplewidth = o.2,outliers =FALSE)"
+    ],
+    "note": ""
+  },
+  "6.37": {
+    "fig_id": "6.37",
+    "label": "图6.37",
+    "chapter": 6,
+    "fig_num": 37,
+    "caption": "极坐标箱线图",
+    "full_caption": "图6.37 极坐标箱线图",
+    "section": "6.4.4",
+    "section_title": "绘制极坐标箱线图",
+    "book_page": 108,
+    "pdf_page": 118,
+    "recipe_id": "box_polar",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [
+      "ggplot(mpg,aes(class,displ))+",
+      "geomboxplot(width=o.5,staplewidth=o.l,outliers=FALsE)+",
+      "coordradial(start=o.25*pi,end=1.75★pi)+"
+    ],
+    "note": ""
+  },
+  "6.38": {
+    "fig_id": "6.38",
+    "label": "图6.38",
+    "chapter": 6,
+    "fig_num": 38,
+    "caption": "箱线图添加均值",
+    "full_caption": "图6.38 箱线图添加均值",
+    "section": "6.4.5",
+    "section_title": "箱线图添加均值",
+    "book_page": 109,
+    "pdf_page": 119,
+    "recipe_id": "box_mean",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [
+      "ggplot(mpg,aes(class,displ))+",
+      "geomboxplot(width=o.5,staplewidth=o.l,outliers=FALsE)+",
+      "coordradial(start=o.25*pi,end=1.75★pi)+"
+    ],
+    "note": ""
+  },
+  "6.39": {
+    "fig_id": "6.39",
+    "label": "图6.39",
+    "chapter": 6,
+    "fig_num": 39,
+    "caption": "小提琴图",
+    "full_caption": "图6.39 小提琴图",
+    "section": "6.4.6",
+    "section_title": "绘制小提琴图",
+    "book_page": 110,
+    "pdf_page": 120,
+    "recipe_id": "violin_basic",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_boxplot",
+      "geom_text",
+      "geom_violin"
+    ],
+    "r_code_hint": [
+      "ggplot(diamonds,aes(cut,price))+",
+      "geom_boxplot(outliers = FALsE,linetype = 1,width = o.3,",
+      "color= \"black\",staplewidth =0.5)+"
+    ],
+    "note": ""
+  },
+  "6.40": {
+    "fig_id": "6.40",
+    "label": "图6.40",
+    "chapter": 6,
+    "fig_num": 40,
+    "caption": "基础饼图",
+    "full_caption": "图6.40 基础饼图",
+    "section": "6.5.1",
+    "section_title": "绘制基础饼图",
+    "book_page": 111,
+    "pdf_page": 121,
+    "recipe_id": "pie_basic",
+    "preset_kwargs": {},
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_bar",
+      "geom_boxplot",
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "geom violin(trim = FALsE,aes(fill = Species))+",
+      "geom_boxplot(width = o.l,outliers = FALsE,staplewidth = o.5)+#添加箱线图",
+      "df<-data.frame(category=c(\"A\",\"B\",\"c\",\"D\"),"
+    ],
+    "note": ""
+  },
+  "6.41": {
+    "fig_id": "6.41",
+    "label": "图6.41",
+    "chapter": 6,
+    "fig_num": 41,
+    "caption": "分裂饼图",
+    "full_caption": "图6.41 分裂饼图",
+    "section": "6.5.2",
+    "section_title": "绘制甜甜圈图",
+    "book_page": 112,
+    "pdf_page": 122,
+    "recipe_id": "pie_exploded",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [
+      "ggplot(df, aes(x = x, y = y)) +",
+      "geomjjPointpie(aes(pievar=value,",
+      "text.all =TRUE) +"
+    ],
+    "note": ""
+  },
+  "6.42": {
+    "fig_id": "6.42",
+    "label": "图6.42",
+    "chapter": 6,
+    "fig_num": 42,
+    "caption": "甜甜圈图",
+    "full_caption": "图6.42 甜甜圈图",
+    "section": "6.5.2",
+    "section_title": "绘制甜甜圈图",
+    "book_page": 113,
+    "pdf_page": 123,
+    "recipe_id": "pie_donut",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [
+      "ggplot(df, aes(x = x, y = y)) +",
+      "geomjjPointpie(aes(pievar=value,",
+      "text.all =TRUE) +"
+    ],
+    "note": ""
+  },
+  "6.43": {
+    "fig_id": "6.43",
+    "label": "图6.43",
+    "chapter": 6,
+    "fig_num": 43,
+    "caption": "3D饼图",
+    "full_caption": "图6.43 3D饼图",
+    "section": "6.5.3",
+    "section_title": "绘制3D饼图",
+    "book_page": 113,
+    "pdf_page": 123,
+    "recipe_id": "pie_3d",
+    "preset_kwargs": {},
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "df<-data.frame(type=c(\"A\",\"B\",\"c\",\"D\")，",
+      "value=c(25,5,15,25))"
+    ],
+    "note": ""
+  },
+  "7.1": {
+    "fig_id": "7.1",
+    "label": "图7.1",
+    "chapter": 7,
+    "fig_num": 1,
+    "caption": "独立样本t检验",
+    "full_caption": "图7.1 独立样本t检验",
+    "section": "7.1",
+    "section_title": "t检验",
+    "book_page": 116,
+    "pdf_page": 126,
+    "recipe_id": "ttest_plot",
+    "preset_kwargs": {
+      "variant": "two"
+    },
+    "packages": [
+      "rstatix",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "pvl <-ToothGrowth %>% t_test(len ~ dose,ref.group=\"o.5\")",
+      "ggplot(.，aes(dose,len))+",
+      "stat summary(fun=\"mean\",geom=\"bar\",size = 3,width=0.5,"
+    ],
+    "note": ""
+  },
+  "7.2": {
+    "fig_id": "7.2",
+    "label": "图7.2",
+    "chapter": 7,
+    "fig_num": 2,
+    "caption": "多组独立样本t检验",
+    "full_caption": "图7.2 多组独立样本t检验",
+    "section": "7.1",
+    "section_title": "t检验",
+    "book_page": 117,
+    "pdf_page": 127,
+    "recipe_id": "ttest_plot",
+    "preset_kwargs": {
+      "variant": "auto"
+    },
+    "packages": [
+      "rstatix",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "pvl <-ToothGrowth %>% t_test(len ~ dose,ref.group=\"o.5\")",
+      "ggplot(.，aes(dose,len))+",
+      "stat summary(fun=\"mean\",geom=\"bar\",size = 3,width=0.5,"
+    ],
+    "note": ""
+  },
+  "7.3": {
+    "fig_id": "7.3",
+    "label": "图7.3",
+    "chapter": 7,
+    "fig_num": 3,
+    "caption": "秩和检验",
+    "full_caption": "图7.3 秩和检验",
+    "section": "7.2",
+    "section_title": "Wilcoxon检验",
+    "book_page": 118,
+    "pdf_page": 128,
+    "recipe_id": "wilcoxon_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "ggpubr",
+      "rstatix",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_boxplot"
+    ],
+    "r_code_hint": [
+      "rstatix::wilcoxtest(len~supp,paired=FALsE)%>%",
+      "adjust_pvalue(p.col=\"p\"，method=\"BH\")%>%",
+      "addsignificance(p.col=\"p.adj\")%>%"
+    ],
+    "note": ""
+  },
+  "7.4": {
+    "fig_id": "7.4",
+    "label": "图7.4",
+    "chapter": 7,
+    "fig_num": 4,
+    "caption": "单因素方差分析",
+    "full_caption": "图7.4 单因素方差分析",
+    "section": "7.3",
+    "section_title": "方差分析",
+    "book_page": 119,
+    "pdf_page": 129,
+    "recipe_id": "anova_panel",
+    "preset_kwargs": {},
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_boxplot",
+      "geom_jitter",
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "anova<-aov(valueAbbreviation，data=dff)#方差分析",
+      "tibble::rownamestocolumn(var=\"Abbreviation\")",
+      "summarise(y=mean(value)+ sd(value)/sqrt(n()))%>%"
+    ],
+    "note": ""
+  },
+  "7.5": {
+    "fig_id": "7.5",
+    "label": "图7.5",
+    "chapter": 7,
+    "fig_num": 5,
+    "caption": "PCA分析",
+    "full_caption": "图7.5 PCA分析",
+    "section": "7.4",
+    "section_title": "PCA分析",
+    "book_page": 121,
+    "pdf_page": 131,
+    "recipe_id": "pca_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "RColorBrewer",
+      "factoextra",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "y=expression(\"ln-\"*G[mass]*\"(mg\"*g^-1*\"MBc\"*~h^-1*\")\"))+",
+      "themetest+",
+      "theme(legend.position=c(0.7,0.15),"
+    ],
+    "note": ""
+  },
+  "7.6": {
+    "fig_id": "7.6",
+    "label": "图7.6",
+    "chapter": 7,
+    "fig_num": 6,
+    "caption": "PCoA分析",
+    "full_caption": "图7.6 PCoA分析",
+    "section": "7.5",
+    "section_title": "PCoA分析",
+    "book_page": 125,
+    "pdf_page": 135,
+    "recipe_id": "pcoa_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "vegan"
+    ],
+    "geoms": [
+      "geom_boxplot",
+      "geom_point",
+      "geom_text",
+      "geom_vline"
+    ],
+    "r_code_hint": [
+      "col.ind = dfssubtype) +",
+      "scalecolormanual(values=colorRampPalette(brewer.pal(l2,\"Paired\"))(4))+",
+      "labs(x=paste0(\"(Pcl:\",round(var_explained[1j*1oo,2),\"%)\"),"
+    ],
+    "note": ""
+  },
+  "7.7": {
+    "fig_id": "7.7",
+    "label": "图7.7",
+    "chapter": 7,
+    "fig_num": 7,
+    "caption": "NMDS分析",
+    "full_caption": "图7.7 NMDS分析",
+    "section": "7.6",
+    "section_title": "NMDS分析",
+    "book_page": 128,
+    "pdf_page": 138,
+    "recipe_id": "nmds_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "vegan"
+    ],
+    "geoms": [
+      "geom_point",
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "columntorownames(var=\"sample\")",
+      "~Subtype,data=pcoadata,distance\"bray\"y",
+      "adonis_text<-sprintf(\"PERMANoVA:\\ndf=%d\\nR2=%.5f\\np-value=%s\"，"
+    ],
+    "note": ""
+  },
+  "7.8": {
+    "fig_id": "7.8",
+    "label": "图7.8",
+    "chapter": 7,
+    "fig_num": 8,
+    "caption": "Kaplan-Meier曲线",
+    "full_caption": "图7.8 Kaplan-Meier曲线",
+    "section": "7.7",
+    "section_title": "生存分析",
+    "book_page": 130,
+    "pdf_page": 140,
+    "recipe_id": "survival_km",
+    "preset_kwargs": {},
+    "packages": [
+      "ggh4x",
+      "survival",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_errorbarh",
+      "geom_point",
+      "geom_rect",
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "mutate(Sex=case_when(sex==l~\"Male\",sex==2~\"Female\")",
+      "survfit2(surv(time，status)~Sex，data=lung2)%>%",
+      "addconfidenceinterval()+"
+    ],
+    "note": ""
+  },
+  "7.9": {
+    "fig_id": "7.9",
+    "label": "图7.9",
+    "chapter": 7,
+    "fig_num": 9,
+    "caption": "森林图",
+    "full_caption": "图7.9 森林图",
+    "section": "7.7",
+    "section_title": "生存分析",
+    "book_page": 132,
+    "pdf_page": 142,
+    "recipe_id": "forest_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "ggh4x",
+      "survival",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_errorbarh",
+      "geom_point",
+      "geom_rect",
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "mutate(Sex=case_when(sex==l~\"Male\",sex==2~\"Female\")",
+      "survfit2(surv(time，status)~Sex，data=lung2)%>%",
+      "addconfidenceinterval()+"
+    ],
+    "note": ""
+  },
+  "8.1": {
+    "fig_id": "8.1",
+    "label": "图8.1",
+    "chapter": 8,
+    "fig_num": 1,
+    "caption": "ggplot2中统一文本",
+    "full_caption": "图8.1 ggplot2中统一文本",
+    "section": "8.2",
+    "section_title": "图例构建",
+    "book_page": 134,
+    "pdf_page": 144,
+    "recipe_id": "text_font_demo",
+    "preset_kwargs": {
+      "variant": "uniform"
+    },
+    "packages": [
+      "ComplexHeatmap",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point",
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "ggplot(mtcars,aes(wt,mpg))+",
+      "geom_point()+",
+      "geom_text(aes(label=rownames(mtcars)),size=lo,size.unit\"pt\")+"
+    ],
+    "note": ""
+  },
+  "8.2": {
+    "fig_id": "8.2",
+    "label": "图8.2",
+    "chapter": 8,
+    "fig_num": 2,
+    "caption": "中文字符显示",
+    "full_caption": "图8.2 中文字符显示",
+    "section": "8.2",
+    "section_title": "图例构建",
+    "book_page": 134,
+    "pdf_page": 144,
+    "recipe_id": "text_font_demo",
+    "preset_kwargs": {
+      "variant": "chinese"
+    },
+    "packages": [
+      "ComplexHeatmap",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point",
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "ggplot(mtcars,aes(wt,mpg))+",
+      "geom_point()+",
+      "geom_text(aes(label=rownames(mtcars)),size=lo,size.unit\"pt\")+"
+    ],
+    "note": ""
+  },
+  "8.3": {
+    "fig_id": "8.3",
+    "label": "图8.3",
+    "chapter": 8,
+    "fig_num": 3,
+    "caption": "自定义绘制图例",
+    "full_caption": "图8.3 自定义绘制图例",
+    "section": "8.3",
+    "section_title": "双Y轴设置",
+    "book_page": 136,
+    "pdf_page": 146,
+    "recipe_id": "custom_legend_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "ggtext",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_errorbar",
+      "geom_hline",
+      "geom_line",
+      "geom_point",
+      "geom_ribbon"
+    ],
+    "r_code_hint": [
+      "ymin=-Inf,ymax=0,alpha=.2)+",
+      "geom_line(data=df > Belect(l,2,4)号>pivot_longer(-id)，",
+      "aes(x=id,y=value,oolor=name),linewidth=l)+"
+    ],
+    "note": ""
+  },
+  "8.4": {
+    "fig_id": "8.4",
+    "label": "图8.4",
+    "chapter": 8,
+    "fig_num": 4,
+    "caption": "双Y轴图",
+    "full_caption": "图8.4 双Y轴图",
+    "section": "8.3",
+    "section_title": "双Y轴设置",
+    "book_page": 136,
+    "pdf_page": 146,
+    "recipe_id": "dual_axis_plot",
+    "preset_kwargs": {
+      "variant": "line"
+    },
+    "packages": [
+      "ggtext",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_errorbar",
+      "geom_hline",
+      "geom_line",
+      "geom_point",
+      "geom_ribbon"
+    ],
+    "r_code_hint": [
+      "ymin=-Inf,ymax=0,alpha=.2)+",
+      "geom_line(data=df > Belect(l,2,4)号>pivot_longer(-id)，",
+      "aes(x=id,y=value,oolor=name),linewidth=l)+"
+    ],
+    "note": ""
+  },
+  "8.5": {
+    "fig_id": "8.5",
+    "label": "图8.5",
+    "chapter": 8,
+    "fig_num": 5,
+    "caption": "定义分面背景颜色",
+    "full_caption": "图8.5 定义分面背景颜色",
+    "section": "8.4",
+    "section_title": "分面增强",
+    "book_page": 139,
+    "pdf_page": 149,
+    "recipe_id": "facet_enhance",
+    "preset_kwargs": {
+      "variant": "strip_bg"
+    },
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "backgroundx=elemlist rect(",
+      "axis<-guide axis(theme = theme(",
+      "axis.text = element_text("
+    ],
+    "note": ""
+  },
+  "8.6": {
+    "fig_id": "8.6",
+    "label": "图8.6",
+    "chapter": 8,
+    "fig_num": 6,
+    "caption": "分面面板尺寸调整",
+    "full_caption": "图8.6 分面面板尺寸调整",
+    "section": "8.4",
+    "section_title": "分面增强",
+    "book_page": 139,
+    "pdf_page": 149,
+    "recipe_id": "facet_enhance",
+    "preset_kwargs": {
+      "variant": "panel_size"
+    },
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "backgroundx=elemlist rect(",
+      "axis<-guide axis(theme = theme(",
+      "axis.text = element_text("
+    ],
+    "note": ""
+  },
+  "8.7": {
+    "fig_id": "8.7",
+    "label": "图8.7",
+    "chapter": 8,
+    "fig_num": 7,
+    "caption": "分面嵌套注释",
+    "full_caption": "图8.7 分面嵌套注释",
+    "section": "8.4",
+    "section_title": "分面增强",
+    "book_page": 141,
+    "pdf_page": 151,
+    "recipe_id": "facet_enhance",
+    "preset_kwargs": {
+      "variant": "nested_strip"
+    },
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "backgroundx=elemlist rect(",
+      "axis<-guide axis(theme = theme(",
+      "axis.text = element_text("
+    ],
+    "note": ""
+  },
+  "8.8": {
+    "fig_id": "8.8",
+    "label": "图8.8",
+    "chapter": 8,
+    "fig_num": 8,
+    "caption": "分面多层注释",
+    "full_caption": "图8.8 分面多层注释",
+    "section": "8.4",
+    "section_title": "分面增强",
+    "book_page": 142,
+    "pdf_page": 152,
+    "recipe_id": "facet_enhance",
+    "preset_kwargs": {
+      "variant": "multi_strip"
+    },
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "backgroundx=elemlist rect(",
+      "axis<-guide axis(theme = theme(",
+      "axis.text = element_text("
+    ],
+    "note": ""
+  },
+  "8.9": {
+    "fig_id": "8.9",
+    "label": "图8.9",
+    "chapter": 8,
+    "fig_num": 9,
+    "caption": "嵌入图像",
+    "full_caption": "图8.9 嵌入图像",
+    "section": "8.5",
+    "section_title": "外部图像嵌入",
+    "book_page": 144,
+    "pdf_page": 154,
+    "recipe_id": "image_embed_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "ggtext",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_bar"
+    ],
+    "r_code_hint": [
+      "genus <- tibble('Host genus'=c(\"Humans\",\"*Sus* (pigs)\",",
+      "value=c(74,9,3,1,1,9,3))",
+      "levels = genuss'Host genus')"
+    ],
+    "note": ""
+  },
+  "8.10": {
+    "fig_id": "8.10",
+    "label": "图8.10",
+    "chapter": 8,
+    "fig_num": 10,
+    "caption": "渐变色箱线图",
+    "full_caption": "图8.10 渐变色箱线图",
+    "section": "8.6",
+    "section_title": "渐变色",
+    "book_page": 146,
+    "pdf_page": 156,
+    "recipe_id": "gradient_box",
+    "preset_kwargs": {},
+    "packages": [
+      "MetBrewer",
+      "ggtext",
+      "grid",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_bar",
+      "geom_boxplot",
+      "geom_grob_npc",
+      "geom_rect"
+    ],
+    "r_code_hint": [
+      "flavo.tb<-tibble(x=0.25,y=0.12,",
+      "width=1/2,height=1/3",
+      "grob=list(grid::rasterGrob(image=human))))"
+    ],
+    "note": ""
+  },
+  "8.11": {
+    "fig_id": "8.11",
+    "label": "图8.11",
+    "chapter": 8,
+    "fig_num": 11,
+    "caption": "图形外部添加渐变色",
+    "full_caption": "图8.11 图形外部添加渐变色",
+    "section": "8.6",
+    "section_title": "渐变色",
+    "book_page": 149,
+    "pdf_page": 159,
+    "recipe_id": "external_gradient_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "MetBrewer",
+      "ggtext",
+      "grid",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_bar",
+      "geom_boxplot",
+      "geom_grob_npc",
+      "geom_rect"
+    ],
+    "r_code_hint": [
+      "flavo.tb<-tibble(x=0.25,y=0.12,",
+      "width=1/2,height=1/3",
+      "grob=list(grid::rasterGrob(image=human))))"
+    ],
+    "note": ""
+  },
+  "8.12": {
+    "fig_id": "8.12",
+    "label": "图8.12",
+    "chapter": 8,
+    "fig_num": 12,
+    "caption": "嵌套线段注释热图",
+    "full_caption": "图8.12 嵌套线段注释热图",
+    "section": "8.7",
+    "section_title": "嵌套与分组的艺术",
+    "book_page": 151,
+    "pdf_page": 161,
+    "recipe_id": "nested_heatmap",
+    "preset_kwargs": {
+      "variant": "line"
+    },
+    "packages": [
+      "RColorBrewer",
+      "ggforce",
+      "ggtext",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_shape",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "aes(x=interaction(Sample,Group_2,Group_1),",
+      "y=Pathway,fill=Score))+",
+      "geom_shape(radius=unit(0.25*0.7，\"cm\"),"
+    ],
+    "note": ""
+  },
+  "8.13": {
+    "fig_id": "8.13",
+    "label": "图8.13",
+    "chapter": 8,
+    "fig_num": 13,
+    "caption": "嵌套色块注释热图",
+    "full_caption": "图8.13 嵌套色块注释热图",
+    "section": "8.7",
+    "section_title": "嵌套与分组的艺术",
+    "book_page": 152,
+    "pdf_page": 162,
+    "recipe_id": "nested_heatmap",
+    "preset_kwargs": {
+      "variant": "block"
+    },
+    "packages": [
+      "RColorBrewer",
+      "ggforce",
+      "ggtext",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_shape",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "aes(x=interaction(Sample,Group_2,Group_1),",
+      "y=Pathway,fill=Score))+",
+      "geom_shape(radius=unit(0.25*0.7，\"cm\"),"
+    ],
+    "note": ""
+  },
+  "8.14": {
+    "fig_id": "8.14",
+    "label": "图8.14",
+    "chapter": 8,
+    "fig_num": 14,
+    "caption": "图例分组热图",
+    "full_caption": "图8.14 图例分组热图",
+    "section": "8.7",
+    "section_title": "嵌套与分组的艺术",
+    "book_page": 154,
+    "pdf_page": 164,
+    "recipe_id": "nested_heatmap",
+    "preset_kwargs": {
+      "variant": "legend"
+    },
+    "packages": [
+      "RColorBrewer",
+      "ggforce",
+      "ggtext",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_shape",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "aes(x=interaction(Sample,Group_2,Group_1),",
+      "y=Pathway,fill=Score))+",
+      "geom_shape(radius=unit(0.25*0.7，\"cm\"),"
+    ],
+    "note": ""
+  },
+  "9.1": {
+    "fig_id": "9.1",
+    "label": "图9.1",
+    "chapter": 9,
+    "fig_num": 1,
+    "caption": "气泡图",
+    "full_caption": "图9.1 气泡图",
+    "section": "9.1",
+    "section_title": "气泡图",
+    "book_page": 155,
+    "pdf_page": 165,
+    "recipe_id": "bubble_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "MetBrewer",
+      "ggcirclepack",
+      "ggpubr",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "df<-readtsv(\"gapminder.tsv\")%>%filter(year==\"1997\")#筛选1997年数据",
+      "geom_point(aes(size=pop,fill=continent)，",
+      "geomsmooth(method=\"auto\",se=FALsE)+"
+    ],
+    "note": ""
+  },
+  "9.2": {
+    "fig_id": "9.2",
+    "label": "图9.2",
+    "chapter": 9,
+    "fig_num": 2,
+    "caption": "堆砌气泡图",
+    "full_caption": "图9.2 堆砌气泡图",
+    "section": "9.1",
+    "section_title": "气泡图",
+    "book_page": 157,
+    "pdf_page": 167,
+    "recipe_id": "packed_bubble",
+    "preset_kwargs": {},
+    "packages": [
+      "MetBrewer",
+      "ggcirclepack",
+      "ggpubr",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "df<-readtsv(\"gapminder.tsv\")%>%filter(year==\"1997\")#筛选1997年数据",
+      "geom_point(aes(size=pop,fill=continent)，",
+      "geomsmooth(method=\"auto\",se=FALsE)+"
+    ],
+    "note": ""
+  },
+  "9.3": {
+    "fig_id": "9.3",
+    "label": "图9.3",
+    "chapter": 9,
+    "fig_num": 3,
+    "caption": "散点图添加边际分布",
+    "full_caption": "图9.3 散点图添加边际分布",
+    "section": "9.2",
+    "section_title": "边际分布图",
+    "book_page": 158,
+    "pdf_page": 168,
+    "recipe_id": "marginal_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_errorbar",
+      "geom_point",
+      "geom_ribbon"
+    ],
+    "r_code_hint": [
+      "summarize(across(contains(\"_\"),list(median=~median(.x,na.rm=TRUE),",
+      "sd=~sd(.x,na.rm=TRUE))),.groups='drop')",
+      "p<-ggplot(penguins,aes(bill_length_mm,bill_depth_mm,color=species,"
+    ],
+    "note": ""
+  },
+  "9.4": {
+    "fig_id": "9.4",
+    "label": "图9.4",
+    "chapter": 9,
+    "fig_num": 4,
+    "caption": "多类别拟合曲线散点图",
+    "full_caption": "图9.4 多类别拟合曲线散点图",
+    "section": "9.3",
+    "section_title": "密度散点图",
+    "book_page": 161,
+    "pdf_page": 171,
+    "recipe_id": "multi_fit_scatter",
+    "preset_kwargs": {},
+    "packages": [
+      "MetBrewer",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "annotate(geom=\"text\",x=228,y=45,label=\"Gentoo\",size=4,color=\"#00A08A\")+",
+      "labs(x=\"Flipperlength(mm)\\n\",y=\"Billlength(mm)\")+",
+      "guides(colour=\"none\",size=\"none\")+theme test()"
+    ],
+    "note": ""
+  },
+  "9.5": {
+    "fig_id": "9.5",
+    "label": "图9.5",
+    "chapter": 9,
+    "fig_num": 5,
+    "caption": "密度散点图",
+    "full_caption": "图9.5 密度散点图",
+    "section": "9.3",
+    "section_title": "密度散点图",
+    "book_page": 162,
+    "pdf_page": 172,
+    "recipe_id": "density_scatter",
+    "preset_kwargs": {},
+    "packages": [
+      "MetBrewer",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "annotate(geom=\"text\",x=228,y=45,label=\"Gentoo\",size=4,color=\"#00A08A\")+",
+      "labs(x=\"Flipperlength(mm)\\n\",y=\"Billlength(mm)\")+",
+      "guides(colour=\"none\",size=\"none\")+theme test()"
+    ],
+    "note": ""
+  },
+  "9.6": {
+    "fig_id": "9.6",
+    "label": "图9.6",
+    "chapter": 9,
+    "fig_num": 6,
+    "caption": "轨迹点图",
+    "full_caption": "图9.6 轨迹点图",
+    "section": "9.4",
+    "section_title": "轨迹点图",
+    "book_page": 164,
+    "pdf_page": 174,
+    "recipe_id": "trajectory_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "ggforce",
+      "ggh4x",
+      "scales",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_link",
+      "geom_path",
+      "geom_point",
+      "geom_text",
+      "geom_vline"
+    ],
+    "r_code_hint": [
+      "diamonds%>%ggplot(aes(carat,price))+",
+      "geompointdensity(method=\"neighbors\")+",
+      "scale_color_gradientn(colors=rev(met.brewer(\"Hiroshige\")))+"
+    ],
+    "note": ""
+  },
+  "9.7": {
+    "fig_id": "9.7",
+    "label": "图9.7",
+    "chapter": 9,
+    "fig_num": 7,
+    "caption": "时间趋势变化散点图",
+    "full_caption": "图9.7 时间趋势变化散点图",
+    "section": "9.5",
+    "section_title": "棒棒糖图",
+    "book_page": 165,
+    "pdf_page": 175,
+    "recipe_id": "time_trend_scatter",
+    "preset_kwargs": {},
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point",
+      "geom_segment"
+    ],
+    "r_code_hint": [
+      "facetwrap2(vars(continent),scales=\"free\",axes=\"all\")+",
+      "scale_size_continuous(range=c(o.3,l))+",
+      "themeclassic()+"
+    ],
+    "note": ""
+  },
+  "9.8": {
+    "fig_id": "9.8",
+    "label": "图9.8",
+    "chapter": 9,
+    "fig_num": 8,
+    "caption": "正负分布棒棒糖图",
+    "full_caption": "图9.8 正负分布棒棒糖图",
+    "section": "9.5",
+    "section_title": "棒棒糖图",
+    "book_page": 167,
+    "pdf_page": 177,
+    "recipe_id": "lollipop_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point",
+      "geom_segment"
+    ],
+    "r_code_hint": [
+      "facetwrap2(vars(continent),scales=\"free\",axes=\"all\")+",
+      "scale_size_continuous(range=c(o.3,l))+",
+      "themeclassic()+"
+    ],
+    "note": ""
+  },
+  "9.9": {
+    "fig_id": "9.9",
+    "label": "图9.9",
+    "chapter": 9,
+    "fig_num": 9,
+    "caption": "基础哑铃图",
+    "full_caption": "图9.9 基础哑铃图",
+    "section": "9.6",
+    "section_title": "哑铃图",
+    "book_page": 168,
+    "pdf_page": 178,
+    "recipe_id": "dumbbell_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "ggstar",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "dfsname<-factor(dfsname,levels=c(\"candy\",\"GreetingCards\",\"Flowers\"",
+      "summarise(across(everything(),~mean(.x,na.rm =TRuE)))",
+      "df %>% ggplot(aes(value,name,group=name))+"
+    ],
+    "note": ""
+  },
+  "9.10": {
+    "fig_id": "9.10",
+    "label": "图9.10",
+    "chapter": 9,
+    "fig_num": 10,
+    "caption": "凹凸图",
+    "full_caption": "图9.10 凹凸图",
+    "section": "9.7",
+    "section_title": "凹凸图",
+    "book_page": 169,
+    "pdf_page": 179,
+    "recipe_id": "bump_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "ggbump",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "dff<-read_tsv(\"plot.tsv\")%>%mutate(n=rep(l:5,each=7))",
+      "dff%>%ggplot(aes(n,rank))+",
+      "geombump(aes(color=signature),size=2,"
+    ],
+    "note": ""
+  },
+  "9.11": {
+    "fig_id": "9.11",
+    "label": "图9.11",
+    "chapter": 9,
+    "fig_num": 11,
+    "caption": "三元气泡图",
+    "full_caption": "图9.11 三元气泡图",
+    "section": "9.1",
+    "section_title": "气泡图",
+    "book_page": 171,
+    "pdf_page": 181,
+    "recipe_id": "ternary_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "MetBrewer",
+      "ggcirclepack",
+      "ggpubr",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "df<-readtsv(\"gapminder.tsv\")%>%filter(year==\"1997\")#筛选1997年数据",
+      "geom_point(aes(size=pop,fill=continent)，",
+      "geomsmooth(method=\"auto\",se=FALsE)+"
+    ],
+    "note": ""
+  },
+  "9.12": {
+    "fig_id": "9.12",
+    "label": "图9.12",
+    "chapter": 9,
+    "fig_num": 12,
+    "caption": "火山图",
+    "full_caption": "图9.12 火山图",
+    "section": "9.9",
+    "section_title": "火山图",
+    "book_page": 174,
+    "pdf_page": 184,
+    "recipe_id": "volcano_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "ggrepel",
+      "ggtext",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_abline",
+      "geom_hline",
+      "geom_point",
+      "geom_text_repel",
+      "geom_vline"
+    ],
+    "r_code_hint": [
+      "override.aes=list(size=3,shape=l9),nrow =4))+",
+      "Values=c('#E31A1c，#228B22'，#1F78B4'，#FDB462",
+      "#8B8682，#CDC9C9))+"
+    ],
+    "note": ""
+  },
+  "9.13": {
+    "fig_id": "9.13",
+    "label": "图9.13",
+    "chapter": 9,
+    "fig_num": 13,
+    "caption": "双变量火山图",
+    "full_caption": "图9.13 双变量火山图",
+    "section": "9.9",
+    "section_title": "火山图",
+    "book_page": 174,
+    "pdf_page": 184,
+    "recipe_id": "bivariate_quadrant",
+    "preset_kwargs": {},
+    "packages": [
+      "ggrepel",
+      "ggtext",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_abline",
+      "geom_hline",
+      "geom_point",
+      "geom_text_repel",
+      "geom_vline"
+    ],
+    "r_code_hint": [
+      "override.aes=list(size=3,shape=l9),nrow =4))+",
+      "Values=c('#E31A1c，#228B22'，#1F78B4'，#FDB462",
+      "#8B8682，#CDC9C9))+"
+    ],
+    "note": ""
+  },
+  "9.14": {
+    "fig_id": "9.14",
+    "label": "图9.14",
+    "chapter": 9,
+    "fig_num": 14,
+    "caption": "正负分布条形图",
+    "full_caption": "图9.14 正负分布条形图",
+    "section": "9.10",
+    "section_title": "正负分布条形图",
+    "book_page": 177,
+    "pdf_page": 187,
+    "recipe_id": "diverging_bar",
+    "preset_kwargs": {},
+    "packages": [
+      "ggh4x",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_col",
+      "geom_vline"
+    ],
+    "r_code_hint": [
+      "dff <- df %>% mutate(col = case when(value >=0~ \"#7294D4\"",
+      "dffsid <-factor(dffsid,levels =dffsid%>% unique()%>% rev())",
+      "geom_col(aes(x = value,y = id,fill = I(col)),"
+    ],
+    "note": ""
+  },
+  "9.15": {
+    "fig_id": "9.15",
+    "label": "图9.15",
+    "chapter": 9,
+    "fig_num": 15,
+    "caption": "条形图叠加图像元素",
+    "full_caption": "图9.15 条形图叠加图像元素",
+    "section": "9.11",
+    "section_title": "条形图叠加图像元素",
+    "book_page": 178,
+    "pdf_page": 188,
+    "recipe_id": "image_embed_plot",
+    "preset_kwargs": {
+      "variant": "bar"
+    },
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [
+      "vegetable=c(\"beets\",\"carrots\",\"corn\",\"dill\",\"kale\",\"lettuce\",\"onions\"",
+      "va1ue=c145,480,133,110,106,425,206,150))"
+    ],
+    "note": ""
+  },
+  "9.16": {
+    "fig_id": "9.16",
+    "label": "图9.16",
+    "chapter": 9,
+    "fig_num": 16,
+    "caption": "径向条形图",
+    "full_caption": "图9.16 径向条形图",
+    "section": "9.12",
+    "section_title": "径向条形图",
+    "book_page": 179,
+    "pdf_page": 189,
+    "recipe_id": "radial_bar",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_image",
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "ggplot(aes(x = value, y = reorder(vegetable, +value), fill = vegetable)) +",
+      "geombar(stat=\"identity\")+",
+      "geom_image(aes(image=image,x=-2o),size=0.05,asp=2)+"
+    ],
+    "note": ""
+  },
+  "9.17": {
+    "fig_id": "9.17",
+    "label": "图9.17",
+    "chapter": 9,
+    "fig_num": 17,
+    "caption": "柱状图叠加散点",
+    "full_caption": "图9.17 柱状图叠加散点",
+    "section": "9.13",
+    "section_title": "柱状图叠加散点",
+    "book_page": 181,
+    "pdf_page": 191,
+    "recipe_id": "bar_scatter",
+    "preset_kwargs": {},
+    "packages": [
+      "ggpubr",
+      "rstatix",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "dfsvegetable<-factor(df$vegetable,levels=dfsvegetable%>%unique())",
+      "df %>% ggplot(aes(x=vegetable,y=value,fill=vegetable))+",
+      "geom bar(width = 0.9, stat = \"identity\", show.legend = FALsE) +"
+    ],
+    "note": ""
+  },
+  "9.18": {
+    "fig_id": "9.18",
+    "label": "图9.18",
+    "chapter": 9,
+    "fig_num": 18,
+    "caption": "配对连线柱状图",
+    "full_caption": "图9.18 配对连线柱状图",
+    "section": "9.13",
+    "section_title": "柱状图叠加散点",
+    "book_page": 182,
+    "pdf_page": 192,
+    "recipe_id": "paired_bar_connect",
+    "preset_kwargs": {},
+    "packages": [
+      "ggpubr",
+      "rstatix",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "dfsvegetable<-factor(df$vegetable,levels=dfsvegetable%>%unique())",
+      "df %>% ggplot(aes(x=vegetable,y=value,fill=vegetable))+",
+      "geom bar(width = 0.9, stat = \"identity\", show.legend = FALsE) +"
+    ],
+    "note": ""
+  },
+  "9.19": {
+    "fig_id": "9.19",
+    "label": "图9.19",
+    "chapter": 9,
+    "fig_num": 19,
+    "caption": "金字塔图",
+    "full_caption": "图9.19 金字塔图",
+    "section": "9.14",
+    "section_title": "金字塔图",
+    "book_page": 184,
+    "pdf_page": 194,
+    "recipe_id": "population_pyramid",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_col",
+      "geom_hline",
+      "geom_line"
+    ],
+    "r_code_hint": [
+      "wilcox_test(value ~ Stimulation,paired =TRUE) %>%",
+      "adjust_pvalue(p.col=\"p\",method =\"Bonferroni\")%>%",
+      "add xy position(x=\"stimulation\",dodge = 0.8) %>%"
+    ],
+    "note": ""
+  },
+  "9.20": {
+    "fig_id": "9.20",
+    "label": "图9.20",
+    "chapter": 9,
+    "fig_num": 20,
+    "caption": "冲积图",
+    "full_caption": "图9.20 冲积图",
+    "section": "9.15",
+    "section_title": "冲积图",
+    "book_page": 185,
+    "pdf_page": 195,
+    "recipe_id": "alluvial_plot",
+    "preset_kwargs": {
+      "n_axes": 2
+    },
+    "packages": [
+      "ggalluvial",
+      "scales",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_alluvium",
+      "geom_stratum"
+    ],
+    "r_code_hint": [
+      "mutate(id=row_number())%>%pivotlonger(-id)%>%",
+      "mutate(name=str_replace(name，\"%\",\"\"),id=as.character(id))",
+      "dfsid <-factor(dfsid,levels=dfsid %>%unique())"
+    ],
+    "note": ""
+  },
+  "9.21": {
+    "fig_id": "9.21",
+    "label": "图9.21",
+    "chapter": 9,
+    "fig_num": 21,
+    "caption": "多阶段分类冲积图",
+    "full_caption": "图9.21 多阶段分类冲积图",
+    "section": "9.15",
+    "section_title": "冲积图",
+    "book_page": 187,
+    "pdf_page": 197,
+    "recipe_id": "alluvial_plot",
+    "preset_kwargs": {
+      "n_axes": 3
+    },
+    "packages": [
+      "ggalluvial",
+      "scales",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_alluvium",
+      "geom_stratum"
+    ],
+    "r_code_hint": [
+      "mutate(id=row_number())%>%pivotlonger(-id)%>%",
+      "mutate(name=str_replace(name，\"%\",\"\"),id=as.character(id))",
+      "dfsid <-factor(dfsid,levels=dfsid %>%unique())"
+    ],
+    "note": ""
+  },
+  "9.22": {
+    "fig_id": "9.22",
+    "label": "图9.22",
+    "chapter": 9,
+    "fig_num": 22,
+    "caption": "聚类堆砌柱状图",
+    "full_caption": "图9.22 聚类堆砌柱状图",
+    "section": "9.16",
+    "section_title": "聚类堆砌柱状图",
+    "book_page": 189,
+    "pdf_page": 199,
+    "recipe_id": "clustered_stacked_bar",
+    "preset_kwargs": {},
+    "packages": [
+      "MetBrewer",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_tippoint"
+    ],
+    "r_code_hint": [
+      "filter(Phylum!=\"other\")%>%",
+      "pivot_wider(names_from=\"Phylum\",values_from=\"Abundance\")%>%",
+      "columntorownames(var=\"id\")"
+    ],
+    "note": ""
+  },
+  "9.23": {
+    "fig_id": "9.23",
+    "label": "图9.23",
+    "chapter": 9,
+    "fig_num": 23,
+    "caption": "多重注释堆砌柱状图",
+    "full_caption": "图9.23 多重注释堆砌柱状图",
+    "section": "9.17",
+    "section_title": "多重注释柱状图",
+    "book_page": 191,
+    "pdf_page": 201,
+    "recipe_id": "annotated_stacked_bar",
+    "preset_kwargs": {},
+    "packages": [
+      "MetBrewer",
+      "ggchicklet",
+      "scales",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "pl<-dff %>%ggplot(aes(Abundance,id,fill=Phylum))+",
+      "geombar(stat=\"identity\",position=\"fill\")+",
+      "labs(x=NULL,y=NULL)+themetest()+"
+    ],
+    "note": ""
+  },
+  "9.24": {
+    "fig_id": "9.24",
+    "label": "图9.24",
+    "chapter": 9,
+    "fig_num": 24,
+    "caption": "圆角分段柱状图",
+    "full_caption": "图9.24 圆角分段柱状图",
+    "section": "9.18",
+    "section_title": "环状柱状图",
+    "book_page": 192,
+    "pdf_page": 202,
+    "recipe_id": "rounded_stacked_bar",
+    "preset_kwargs": {},
+    "packages": [
+      "ggtext",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point",
+      "geom_textpath"
+    ],
+    "r_code_hint": [
+      "annotate(\"segment\",x=-Inf,xend=Inf,y=seg(o,6,2),yend=seq(0,6,2),",
+      "color=\"grey50\",1inewidth=0.3,linetype=6)+",
+      "geombar(aes(x=id,y=med_LFc,fill=type),stat=\"identity\",linewidth=0.5)+"
+    ],
+    "note": ""
+  },
+  "9.25": {
+    "fig_id": "9.25",
+    "label": "图9.25",
+    "chapter": 9,
+    "fig_num": 25,
+    "caption": "环状柱状图",
+    "full_caption": "图9.25 环状柱状图",
+    "section": "9.18",
+    "section_title": "环状柱状图",
+    "book_page": 194,
+    "pdf_page": 204,
+    "recipe_id": "ring_bar",
+    "preset_kwargs": {},
+    "packages": [
+      "ggtext",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point",
+      "geom_textpath"
+    ],
+    "r_code_hint": [
+      "annotate(\"segment\",x=-Inf,xend=Inf,y=seg(o,6,2),yend=seq(0,6,2),",
+      "color=\"grey50\",1inewidth=0.3,linetype=6)+",
+      "geombar(aes(x=id,y=med_LFc,fill=type),stat=\"identity\",linewidth=0.5)+"
+    ],
+    "note": ""
+  },
+  "9.26": {
+    "fig_id": "9.26",
+    "label": "图9.26",
+    "chapter": 9,
+    "fig_num": 26,
+    "caption": "南丁格尔图",
+    "full_caption": "图9.26 南丁格尔图",
+    "section": "9.19",
+    "section_title": "南丁格尔图",
+    "book_page": 195,
+    "pdf_page": 205,
+    "recipe_id": "nightingale",
+    "preset_kwargs": {},
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_col"
+    ],
+    "r_code_hint": [
+      "dfscause<-factor(dfscause,levels=c(dfscause%>%unique()%>%rev()))",
+      "df%>%ggplot(.,aes(x=month,y=number,fill=cause))+",
+      "geom_col(color=\"grey3o\",width=l)+"
+    ],
+    "note": ""
+  },
+  "9.27": {
+    "fig_id": "9.27",
+    "label": "图9.27",
+    "chapter": 9,
+    "fig_num": 27,
+    "caption": "柱状图添加拟合曲线与回归方程",
+    "full_caption": "图9.27 柱状图添加拟合曲线与回归方程",
+    "section": "9.20",
+    "section_title": "柱状图添加拟合曲线与回归方程",
+    "book_page": 196,
+    "pdf_page": 206,
+    "recipe_id": "bar_fit_eq",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_col",
+      "geom_smooth",
+      "geom_text",
+      "geom_textpath",
+      "geom_xspline"
+    ],
+    "r_code_hint": [
+      "geom_textpath(aes(label = month, y =label y),vjust=l.2) +",
+      "\"Respiratory_diseases\",\"Heart disease\"))+",
+      "themevoid() + theme(legend.position=c(o.5,0.1)"
+    ],
+    "note": ""
+  },
+  "9.28": {
+    "fig_id": "9.28",
+    "label": "图9.28",
+    "chapter": 9,
+    "fig_num": 28,
+    "caption": "双Y轴柱状图",
+    "full_caption": "图9.28 双Y轴柱状图",
+    "section": "9.21",
+    "section_title": "双Y轴柱状图",
+    "book_page": 198,
+    "pdf_page": 208,
+    "recipe_id": "dual_axis_plot",
+    "preset_kwargs": {
+      "variant": "bar_line"
+    },
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_bar",
+      "geom_errorbar"
+    ],
+    "r_code_hint": [
+      "1abels=c(30.32,34,36,38,40,42))+",
+      "scalefillgradientn(colors=met.brewer(\"Hiroshige\"))+",
+      "theme(axis.text.x=elementblank(),"
+    ],
+    "note": ""
+  },
+  "9.29": {
+    "fig_id": "9.29",
+    "label": "图9.29",
+    "chapter": 9,
+    "fig_num": 29,
+    "caption": "基础堆砌面积图",
+    "full_caption": "图9.29 基础堆砌面积图",
+    "section": "9.22",
+    "section_title": "面积图",
+    "book_page": 199,
+    "pdf_page": 209,
+    "recipe_id": "area_plot",
+    "preset_kwargs": {
+      "mode": "stacked"
+    },
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "scales",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_area",
+      "geom_line",
+      "geom_stream"
+    ],
+    "r_code_hint": [
+      "geom area(aes(x = year,y =pelagic_fish, fill = entity)) +",
+      "scale fill manual(values = met.brewer(\"VanGogh2\", lo))+",
+      "scale_y_continuous(labels=comma,expand=c(o,o))+"
+    ],
+    "note": ""
+  },
+  "9.30": {
+    "fig_id": "9.30",
+    "label": "图9.30",
+    "chapter": 9,
+    "fig_num": 30,
+    "caption": "分面堆砌面积图",
+    "full_caption": "图9.30 分面堆砌面积图",
+    "section": "9.22",
+    "section_title": "面积图",
+    "book_page": 199,
+    "pdf_page": 209,
+    "recipe_id": "area_plot",
+    "preset_kwargs": {
+      "mode": "facet"
+    },
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "scales",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_area",
+      "geom_line",
+      "geom_stream"
+    ],
+    "r_code_hint": [
+      "geom area(aes(x = year,y =pelagic_fish, fill = entity)) +",
+      "scale fill manual(values = met.brewer(\"VanGogh2\", lo))+",
+      "scale_y_continuous(labels=comma,expand=c(o,o))+"
+    ],
+    "note": ""
+  },
+  "9.31": {
+    "fig_id": "9.31",
+    "label": "图9.31",
+    "chapter": 9,
+    "fig_num": 31,
+    "caption": "百分比堆砌面积图",
+    "full_caption": "图9.31 百分比堆砌面积图",
+    "section": "9.22",
+    "section_title": "面积图",
+    "book_page": 200,
+    "pdf_page": 210,
+    "recipe_id": "area_plot",
+    "preset_kwargs": {
+      "mode": "percent"
+    },
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "scales",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_area",
+      "geom_line",
+      "geom_stream"
+    ],
+    "r_code_hint": [
+      "geom area(aes(x = year,y =pelagic_fish, fill = entity)) +",
+      "scale fill manual(values = met.brewer(\"VanGogh2\", lo))+",
+      "scale_y_continuous(labels=comma,expand=c(o,o))+"
+    ],
+    "note": ""
+  },
+  "9.32": {
+    "fig_id": "9.32",
+    "label": "图9.32",
+    "chapter": 9,
+    "fig_num": 32,
+    "caption": "时间序列面积图",
+    "full_caption": "图9.32 时间序列面积图",
+    "section": "9.22",
+    "section_title": "面积图",
+    "book_page": 201,
+    "pdf_page": 211,
+    "recipe_id": "area_plot",
+    "preset_kwargs": {
+      "mode": "timeseries"
+    },
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "scales",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_area",
+      "geom_line",
+      "geom_stream"
+    ],
+    "r_code_hint": [
+      "geom area(aes(x = year,y =pelagic_fish, fill = entity)) +",
+      "scale fill manual(values = met.brewer(\"VanGogh2\", lo))+",
+      "scale_y_continuous(labels=comma,expand=c(o,o))+"
+    ],
+    "note": ""
+  },
+  "9.33": {
+    "fig_id": "9.33",
+    "label": "图9.33",
+    "chapter": 9,
+    "fig_num": 33,
+    "caption": "折线面积图",
+    "full_caption": "图9.33 折线面积图",
+    "section": "9.22",
+    "section_title": "面积图",
+    "book_page": 203,
+    "pdf_page": 213,
+    "recipe_id": "area_plot",
+    "preset_kwargs": {
+      "mode": "line_area"
+    },
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "scales",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_area",
+      "geom_line",
+      "geom_stream"
+    ],
+    "r_code_hint": [
+      "geom area(aes(x = year,y =pelagic_fish, fill = entity)) +",
+      "scale fill manual(values = met.brewer(\"VanGogh2\", lo))+",
+      "scale_y_continuous(labels=comma,expand=c(o,o))+"
+    ],
+    "note": ""
+  },
+  "9.34": {
+    "fig_id": "9.34",
+    "label": "图9.34",
+    "chapter": 9,
+    "fig_num": 34,
+    "caption": "地平线图",
+    "full_caption": "图9.34 地平线图",
+    "section": "9.23",
+    "section_title": "地平线图",
+    "book_page": 204,
+    "pdf_page": 214,
+    "recipe_id": "horizon_plot",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_horizon"
+    ],
+    "r_code_hint": [
+      "range(climatecpHsAvgTemperature)[2]，length.out=7)【-4]",
+      "climate_CPH%>%ggplot()+",
+      "geom_horizon(aes(date mine,AvgTemperature,fill =..Cutpoints..),"
+    ],
+    "note": ""
+  },
+  "9.35": {
+    "fig_id": "9.35",
+    "label": "图9.35",
+    "chapter": 9,
+    "fig_num": 35,
+    "caption": "山脊图",
+    "full_caption": "图9.35 山脊图",
+    "section": "9.24",
+    "section_title": "山脊图",
+    "book_page": 205,
+    "pdf_page": 215,
+    "recipe_id": "ridgeline_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_density_ridges"
+    ],
+    "r_code_hint": [
+      "df%>%ggplot(aes(y=country，x=lifeExp,fill=continent))+",
+      "geom_density_ridges(scale=3,color=\"white\"，linewidth=o.5，show.",
+      "legend=F)+"
+    ],
+    "note": ""
+  },
+  "9.36": {
+    "fig_id": "9.36",
+    "label": "图9.36",
+    "chapter": 9,
+    "fig_num": 36,
+    "caption": "基础维恩图",
+    "full_caption": "图9.36 基础维恩图",
+    "section": "9.25",
+    "section_title": "维恩图",
+    "book_page": 206,
+    "pdf_page": 216,
+    "recipe_id": "venn_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "UpSetR",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "A<-read_tsv(\"diff.txt\",col_names=F)",
+      "B<- read_tsv(\"os.txt\",col_names = F)",
+      "c<-readtsv(\"wGcNA.txt\",colnames=F)"
+    ],
+    "note": ""
+  },
+  "9.37": {
+    "fig_id": "9.37",
+    "label": "图9.37",
+    "chapter": 9,
+    "fig_num": 37,
+    "caption": "维恩图展示hub基因",
+    "full_caption": "图9.37 维恩图展示hub基因",
+    "section": "9.25",
+    "section_title": "维恩图",
+    "book_page": 208,
+    "pdf_page": 218,
+    "recipe_id": "venn_hub",
+    "preset_kwargs": {},
+    "packages": [
+      "UpSetR",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "A<-read_tsv(\"diff.txt\",col_names=F)",
+      "B<- read_tsv(\"os.txt\",col_names = F)",
+      "c<-readtsv(\"wGcNA.txt\",colnames=F)"
+    ],
+    "note": ""
+  },
+  "9.38": {
+    "fig_id": "9.38",
+    "label": "图9.38",
+    "chapter": 9,
+    "fig_num": 38,
+    "caption": "实际比例维恩图",
+    "full_caption": "图9.38 实际比例维恩图",
+    "section": "9.25",
+    "section_title": "维恩图",
+    "book_page": 209,
+    "pdf_page": 219,
+    "recipe_id": "venn_proportional",
+    "preset_kwargs": {},
+    "packages": [
+      "UpSetR",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "A<-read_tsv(\"diff.txt\",col_names=F)",
+      "B<- read_tsv(\"os.txt\",col_names = F)",
+      "c<-readtsv(\"wGcNA.txt\",colnames=F)"
+    ],
+    "note": ""
+  },
+  "9.39": {
+    "fig_id": "9.39",
+    "label": "图9.39",
+    "chapter": 9,
+    "fig_num": 39,
+    "caption": "维恩点图",
+    "full_caption": "图9.39 维恩点图",
+    "section": "9.25",
+    "section_title": "维恩图",
+    "book_page": 209,
+    "pdf_page": 219,
+    "recipe_id": "upset_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "UpSetR",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "A<-read_tsv(\"diff.txt\",col_names=F)",
+      "B<- read_tsv(\"os.txt\",col_names = F)",
+      "c<-readtsv(\"wGcNA.txt\",colnames=F)"
+    ],
+    "note": "书中标题为“维恩点图”，原书代码使用 UpSetR::upset() 绘制 Upset 集合交集图。"
+  },
+  "9.40": {
+    "fig_id": "9.40",
+    "label": "图9.40",
+    "chapter": 9,
+    "fig_num": 40,
+    "caption": "基础热图",
+    "full_caption": "图9.40 基础热图",
+    "section": "9.26",
+    "section_title": "热图系列",
+    "book_page": 212,
+    "pdf_page": 222,
+    "recipe_id": "heatmap_basic",
+    "preset_kwargs": {},
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_text",
+      "geom_textpath",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "column_to_rownames(var=\"sample.ID\")%>%列转行名称",
+      "rownames_to_column(var=\"sample\")%>%行转换为列",
+      "plot <- df1 >% ggplot (aes (y=sample,x=name))+"
+    ],
+    "note": ""
+  },
+  "9.41": {
+    "fig_id": "9.41",
+    "label": "图9.41",
+    "chapter": 9,
+    "fig_num": 41,
+    "caption": "注释热图",
+    "full_caption": "图9.41 注释热图",
+    "section": "9.26",
+    "section_title": "热图系列",
+    "book_page": 213,
+    "pdf_page": 223,
+    "recipe_id": "heatmap_annotated",
+    "preset_kwargs": {},
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_text",
+      "geom_textpath",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "column_to_rownames(var=\"sample.ID\")%>%列转行名称",
+      "rownames_to_column(var=\"sample\")%>%行转换为列",
+      "plot <- df1 >% ggplot (aes (y=sample,x=name))+"
+    ],
+    "note": ""
+  },
+  "9.42": {
+    "fig_id": "9.42",
+    "label": "图9.42",
+    "chapter": 9,
+    "fig_num": 42,
+    "caption": "多层注释热图",
+    "full_caption": "图9.42 多层注释热图",
+    "section": "9.26",
+    "section_title": "热图系列",
+    "book_page": 213,
+    "pdf_page": 223,
+    "recipe_id": "heatmap_multi_annot",
+    "preset_kwargs": {},
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_text",
+      "geom_textpath",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "column_to_rownames(var=\"sample.ID\")%>%列转行名称",
+      "rownames_to_column(var=\"sample\")%>%行转换为列",
+      "plot <- df1 >% ggplot (aes (y=sample,x=name))+"
+    ],
+    "note": ""
+  },
+  "9.43": {
+    "fig_id": "9.43",
+    "label": "图9.43",
+    "chapter": 9,
+    "fig_num": 43,
+    "caption": "聚类热图",
+    "full_caption": "图9.43 聚类热图",
+    "section": "9.26",
+    "section_title": "热图系列",
+    "book_page": 216,
+    "pdf_page": 226,
+    "recipe_id": "heatmap_cluster",
+    "preset_kwargs": {},
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_text",
+      "geom_textpath",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "column_to_rownames(var=\"sample.ID\")%>%列转行名称",
+      "rownames_to_column(var=\"sample\")%>%行转换为列",
+      "plot <- df1 >% ggplot (aes (y=sample,x=name))+"
+    ],
+    "note": ""
+  },
+  "9.44": {
+    "fig_id": "9.44",
+    "label": "图9.44",
+    "chapter": 9,
+    "fig_num": 44,
+    "caption": "pheatmap版热图",
+    "full_caption": "图9.44 pheatmap版热图",
+    "section": "9.26",
+    "section_title": "热图系列",
+    "book_page": 217,
+    "pdf_page": 227,
+    "recipe_id": "heatmap_cluster",
+    "preset_kwargs": {
+      "variant": "pheatmap",
+      "cut_row": 3,
+      "cut_col": 3
+    },
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_text",
+      "geom_textpath",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "column_to_rownames(var=\"sample.ID\")%>%列转行名称",
+      "rownames_to_column(var=\"sample\")%>%行转换为列",
+      "plot <- df1 >% ggplot (aes (y=sample,x=name))+"
+    ],
+    "note": ""
+  },
+  "9.45": {
+    "fig_id": "9.45",
+    "label": "图9.45",
+    "chapter": 9,
+    "fig_num": 45,
+    "caption": "tidyheatmaps版热图",
+    "full_caption": "图9.45 tidyheatmaps版热图",
+    "section": "9.26",
+    "section_title": "热图系列",
+    "book_page": 218,
+    "pdf_page": 228,
+    "recipe_id": "heatmap_tidy",
+    "preset_kwargs": {},
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_text",
+      "geom_textpath",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "column_to_rownames(var=\"sample.ID\")%>%列转行名称",
+      "rownames_to_column(var=\"sample\")%>%行转换为列",
+      "plot <- df1 >% ggplot (aes (y=sample,x=name))+"
+    ],
+    "note": ""
+  },
+  "9.46": {
+    "fig_id": "9.46",
+    "label": "图9.46",
+    "chapter": 9,
+    "fig_num": 46,
+    "caption": "气泡热图",
+    "full_caption": "图9.46 气泡热图",
+    "section": "9.26",
+    "section_title": "热图系列",
+    "book_page": 219,
+    "pdf_page": 229,
+    "recipe_id": "bubble_heatmap",
+    "preset_kwargs": {},
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_text",
+      "geom_textpath",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "column_to_rownames(var=\"sample.ID\")%>%列转行名称",
+      "rownames_to_column(var=\"sample\")%>%行转换为列",
+      "plot <- df1 >% ggplot (aes (y=sample,x=name))+"
+    ],
+    "note": ""
+  },
+  "9.47": {
+    "fig_id": "9.47",
+    "label": "图9.47",
+    "chapter": 9,
+    "fig_num": 47,
+    "caption": "3D热图",
+    "full_caption": "图9.47 3D热图",
+    "section": "9.26",
+    "section_title": "热图系列",
+    "book_page": 220,
+    "pdf_page": 230,
+    "recipe_id": "heatmap_3d",
+    "preset_kwargs": {},
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_text",
+      "geom_textpath",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "column_to_rownames(var=\"sample.ID\")%>%列转行名称",
+      "rownames_to_column(var=\"sample\")%>%行转换为列",
+      "plot <- df1 >% ggplot (aes (y=sample,x=name))+"
+    ],
+    "note": ""
+  },
+  "9.48": {
+    "fig_id": "9.48",
+    "label": "图9.48",
+    "chapter": 9,
+    "fig_num": 48,
+    "caption": "环状热图",
+    "full_caption": "图9.48 环状热图",
+    "section": "9.26",
+    "section_title": "热图系列",
+    "book_page": 221,
+    "pdf_page": 231,
+    "recipe_id": "ring_heatmap",
+    "preset_kwargs": {},
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_text",
+      "geom_textpath",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "column_to_rownames(var=\"sample.ID\")%>%列转行名称",
+      "rownames_to_column(var=\"sample\")%>%行转换为列",
+      "plot <- df1 >% ggplot (aes (y=sample,x=name))+"
+    ],
+    "note": ""
+  },
+  "9.49": {
+    "fig_id": "9.49",
+    "label": "图9.49",
+    "chapter": 9,
+    "fig_num": 49,
+    "caption": "进阶版环状热图",
+    "full_caption": "图9.49 进阶版环状热图",
+    "section": "9.27",
+    "section_title": "组内相关性热图",
+    "book_page": 223,
+    "pdf_page": 233,
+    "recipe_id": "ring_heatmap_advanced",
+    "preset_kwargs": {},
+    "packages": [
+      "corrplot",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "resl<-cor.mtest(mtcars,conf.level =o.95)",
+      "cor(mtcars)%>%corrplot(type=\"lower\",order=\"hclust\""
+    ],
+    "note": ""
+  },
+  "9.50": {
+    "fig_id": "9.50",
+    "label": "图9.50",
+    "chapter": 9,
+    "fig_num": 50,
+    "caption": "组内相关性热图",
+    "full_caption": "图9.50 组内相关性热图",
+    "section": "9.27",
+    "section_title": "组内相关性热图",
+    "book_page": 224,
+    "pdf_page": 234,
+    "recipe_id": "corr_circle_heatmap",
+    "preset_kwargs": {},
+    "packages": [
+      "corrplot",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "resl<-cor.mtest(mtcars,conf.level =o.95)",
+      "cor(mtcars)%>%corrplot(type=\"lower\",order=\"hclust\""
+    ],
+    "note": ""
+  },
+  "9.51": {
+    "fig_id": "9.51",
+    "label": "图9.51",
+    "chapter": 9,
+    "fig_num": 51,
+    "caption": "组内相关性热图添加P值",
+    "full_caption": "图9.51 组内相关性热图添加P值",
+    "section": "9.27",
+    "section_title": "组内相关性热图",
+    "book_page": 224,
+    "pdf_page": 234,
+    "recipe_id": "corr_pval_heatmap",
+    "preset_kwargs": {},
+    "packages": [
+      "corrplot",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "resl<-cor.mtest(mtcars,conf.level =o.95)",
+      "cor(mtcars)%>%corrplot(type=\"lower\",order=\"hclust\""
+    ],
+    "note": ""
+  },
+  "9.52": {
+    "fig_id": "9.52",
+    "label": "图9.52",
+    "chapter": 9,
+    "fig_num": 52,
+    "caption": "饼状热图",
+    "full_caption": "图9.52 饼状热图",
+    "section": "9.28",
+    "section_title": "箱线图进阶",
+    "book_page": 225,
+    "pdf_page": 235,
+    "recipe_id": "corr_pie_heatmap",
+    "preset_kwargs": {},
+    "packages": [
+      "corrplot",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_boxplot",
+      "geom_half_point_panel",
+      "geom_line",
+      "geom_point",
+      "geom_smooth"
+    ],
+    "r_code_hint": [
+      "df<-read_tsv(\"heatmap3.tsv\")%>%column_to_rownames(var=\"gene\")%>%",
+      "mutate(dmr=paste(\"chr\"，dmr))%>%",
+      "mutate(dmr=strreplaceall(dmr,c(\"：\"=\"<br>\",\"_\"=\"<br>-\"))，"
+    ],
+    "note": ""
+  },
+  "9.53": {
+    "fig_id": "9.53",
+    "label": "图9.53",
+    "chapter": 9,
+    "fig_num": 53,
+    "caption": "箱线图添加显著性",
+    "full_caption": "图9.53 箱线图添加显著性",
+    "section": "9.28",
+    "section_title": "箱线图进阶",
+    "book_page": 227,
+    "pdf_page": 237,
+    "recipe_id": "box_signif",
+    "preset_kwargs": {},
+    "packages": [
+      "corrplot",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_boxplot",
+      "geom_half_point_panel",
+      "geom_line",
+      "geom_point",
+      "geom_smooth"
+    ],
+    "r_code_hint": [
+      "df<-read_tsv(\"heatmap3.tsv\")%>%column_to_rownames(var=\"gene\")%>%",
+      "mutate(dmr=paste(\"chr\"，dmr))%>%",
+      "mutate(dmr=strreplaceall(dmr,c(\"：\"=\"<br>\",\"_\"=\"<br>-\"))，"
+    ],
+    "note": ""
+  },
+  "9.54": {
+    "fig_id": "9.54",
+    "label": "图9.54",
+    "chapter": 9,
+    "fig_num": 54,
+    "caption": "全能型箱线图",
+    "full_caption": "图9.54 全能型箱线图",
+    "section": "9.28",
+    "section_title": "箱线图进阶",
+    "book_page": 229,
+    "pdf_page": 239,
+    "recipe_id": "super_boxplot",
+    "preset_kwargs": {},
+    "packages": [
+      "corrplot",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_boxplot",
+      "geom_half_point_panel",
+      "geom_line",
+      "geom_point",
+      "geom_smooth"
+    ],
+    "r_code_hint": [
+      "df<-read_tsv(\"heatmap3.tsv\")%>%column_to_rownames(var=\"gene\")%>%",
+      "mutate(dmr=paste(\"chr\"，dmr))%>%",
+      "mutate(dmr=strreplaceall(dmr,c(\"：\"=\"<br>\",\"_\"=\"<br>-\"))，"
+    ],
+    "note": ""
+  },
+  "9.55": {
+    "fig_id": "9.55",
+    "label": "图9.55",
+    "chapter": 9,
+    "fig_num": 55,
+    "caption": "半侧箱线图",
+    "full_caption": "图9.55 半侧箱线图",
+    "section": "9.28",
+    "section_title": "箱线图进阶",
+    "book_page": 231,
+    "pdf_page": 241,
+    "recipe_id": "half_boxplot",
+    "preset_kwargs": {},
+    "packages": [
+      "corrplot",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_boxplot",
+      "geom_half_point_panel",
+      "geom_line",
+      "geom_point",
+      "geom_smooth"
+    ],
+    "r_code_hint": [
+      "df<-read_tsv(\"heatmap3.tsv\")%>%column_to_rownames(var=\"gene\")%>%",
+      "mutate(dmr=paste(\"chr\"，dmr))%>%",
+      "mutate(dmr=strreplaceall(dmr,c(\"：\"=\"<br>\",\"_\"=\"<br>-\"))，"
+    ],
+    "note": ""
+  },
+  "9.56": {
+    "fig_id": "9.56",
+    "label": "图9.56",
+    "chapter": 9,
+    "fig_num": 56,
+    "caption": "分面小提琴图",
+    "full_caption": "图9.56 分面小提琴图",
+    "section": "9.29",
+    "section_title": "小提琴图进阶",
+    "book_page": 233,
+    "pdf_page": 243,
+    "recipe_id": "violin_facet",
+    "preset_kwargs": {},
+    "packages": [
+      "ggh4x",
+      "ggpubr",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_boxplot",
+      "geom_vlolln"
+    ],
+    "r_code_hint": [
+      "mutate('Fungicide application'=",
+      "c(\"F1\"=\"Non<br>fungicide\",\"F2\"=\"Fungicide\"))，",
+      "'plantcommunity'="
+    ],
+    "note": ""
+  },
+  "9.57": {
+    "fig_id": "9.57",
+    "label": "图9.57",
+    "chapter": 9,
+    "fig_num": 57,
+    "caption": "分裂小提琴图",
+    "full_caption": "图9.57 分裂小提琴图",
+    "section": "9.29",
+    "section_title": "小提琴图进阶",
+    "book_page": 234,
+    "pdf_page": 244,
+    "recipe_id": "split_violin",
+    "preset_kwargs": {},
+    "packages": [
+      "ggh4x",
+      "ggpubr",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_boxplot",
+      "geom_vlolln"
+    ],
+    "r_code_hint": [
+      "mutate('Fungicide application'=",
+      "c(\"F1\"=\"Non<br>fungicide\",\"F2\"=\"Fungicide\"))，",
+      "'plantcommunity'="
+    ],
+    "note": ""
+  },
+  "9.58": {
+    "fig_id": "9.58",
+    "label": "图9.58",
+    "chapter": 9,
+    "fig_num": 58,
+    "caption": "云雨图",
+    "full_caption": "图9.58 云雨图",
+    "section": "9.30",
+    "section_title": "云雨图",
+    "book_page": 236,
+    "pdf_page": 246,
+    "recipe_id": "raincloud_plot",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_boxplot",
+      "geom_dots",
+      "geom_half_point",
+      "geom_half_violin",
+      "geom_line",
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "ggplot(aes(Species,Sepal.Length,fill=Species,color=Species))+",
+      "geomhalfviolin(color=\"black\",side=\"top\")+",
+      "geomboxplot(color=\"black\",width=o.o8，"
+    ],
+    "note": ""
+  },
+  "9.59": {
+    "fig_id": "9.59",
+    "label": "图9.59",
+    "chapter": 9,
+    "fig_num": 59,
+    "caption": "配对连线云雨图",
+    "full_caption": "图9.59 配对连线云雨图",
+    "section": "9.30",
+    "section_title": "云雨图",
+    "book_page": 238,
+    "pdf_page": 248,
+    "recipe_id": "paired_raincloud",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_boxplot",
+      "geom_dots",
+      "geom_half_point",
+      "geom_half_violin",
+      "geom_line",
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "ggplot(aes(Species,Sepal.Length,fill=Species,color=Species))+",
+      "geomhalfviolin(color=\"black\",side=\"top\")+",
+      "geomboxplot(color=\"black\",width=o.o8，"
+    ],
+    "note": ""
+  },
+  "9.60": {
+    "fig_id": "9.60",
+    "label": "图9.60",
+    "chapter": 9,
+    "fig_num": 60,
+    "caption": "基础桑基图",
+    "full_caption": "图9.60 基础桑基图",
+    "section": "9.31",
+    "section_title": "桑基图",
+    "book_page": 241,
+    "pdf_page": 251,
+    "recipe_id": "sankey_plot",
+    "preset_kwargs": {
+      "gradient": false,
+      "max_stages": 3
+    },
+    "packages": [
+      "ggsankeyfier",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_aankeyedge",
+      "geom_sankeyedge",
+      "geom_sankeynode",
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "pivot_stages_longer(.,stages_from=c(\"subclass_label\",\"predict\")，",
+      "valuesfrom=\"count\"",
+      "ggplot(data= df %>% filter(count >o),aes(x= stage,y= count,group = node,"
+    ],
+    "note": ""
+  },
+  "9.61": {
+    "fig_id": "9.61",
+    "label": "图9.61",
+    "chapter": 9,
+    "fig_num": 61,
+    "caption": "渐变色桑基图",
+    "full_caption": "图9.61 渐变色桑基图",
+    "section": "9.31",
+    "section_title": "桑基图",
+    "book_page": 241,
+    "pdf_page": 251,
+    "recipe_id": "sankey_plot",
+    "preset_kwargs": {
+      "gradient": true,
+      "max_stages": 3
+    },
+    "packages": [
+      "ggsankeyfier",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_aankeyedge",
+      "geom_sankeyedge",
+      "geom_sankeynode",
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "pivot_stages_longer(.,stages_from=c(\"subclass_label\",\"predict\")，",
+      "valuesfrom=\"count\"",
+      "ggplot(data= df %>% filter(count >o),aes(x= stage,y= count,group = node,"
+    ],
+    "note": ""
+  },
+  "9.62": {
+    "fig_id": "9.62",
+    "label": "图9.62",
+    "chapter": 9,
+    "fig_num": 62,
+    "caption": "多层级桑基图",
+    "full_caption": "图9.62 多层级桑基图",
+    "section": "9.31",
+    "section_title": "桑基图",
+    "book_page": 246,
+    "pdf_page": 256,
+    "recipe_id": "sankey_plot",
+    "preset_kwargs": {
+      "max_stages": 4
+    },
+    "packages": [
+      "ggsankeyfier",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_aankeyedge",
+      "geom_sankeyedge",
+      "geom_sankeynode",
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "pivot_stages_longer(.,stages_from=c(\"subclass_label\",\"predict\")，",
+      "valuesfrom=\"count\"",
+      "ggplot(data= df %>% filter(count >o),aes(x= stage,y= count,group = node,"
+    ],
+    "note": ""
+  },
+  "9.63": {
+    "fig_id": "9.63",
+    "label": "图9.63",
+    "chapter": 9,
+    "fig_num": 63,
+    "caption": "矩形树状图",
+    "full_caption": "图9.63 矩形树状图",
+    "section": "9.32",
+    "section_title": "矩形树状图",
+    "book_page": 247,
+    "pdf_page": 257,
+    "recipe_id": "treemap_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_treemap",
+      "geom_treemap_subgroup_text",
+      "geom_treemap_text"
+    ],
+    "r_code_hint": [
+      "ggplot(data=df,aes(area = num means,",
+      "fill=Effector,subgroup=Effector))+",
+      "geom_treemap(color=\"black\")"
+    ],
+    "note": ""
+  },
+  "9.64": {
+    "fig_id": "9.64",
+    "label": "图9.64",
+    "chapter": 9,
+    "fig_num": 64,
+    "caption": "Voronoi图",
+    "full_caption": "图9.64 Voronoi图",
+    "section": "9.33",
+    "section_title": "Voronoi图",
+    "book_page": 248,
+    "pdf_page": 258,
+    "recipe_id": "voronoi_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "ggsci",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [],
+    "note": ""
+  },
+  "9.65": {
+    "fig_id": "9.65",
+    "label": "图9.65",
+    "chapter": 9,
+    "fig_num": 65,
+    "caption": "马赛克图",
+    "full_caption": "图9.65 马赛克图",
+    "section": "9.34",
+    "section_title": "马赛克图",
+    "book_page": 249,
+    "pdf_page": 259,
+    "recipe_id": "mosaic_plot",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_polygon"
+    ],
+    "r_code_hint": [
+      "au_vor<-voronoi_treemap(value~Order,data =au_data)",
+      "left_join(.,au_data，by=c(\"group\"=\"order\"))%>%",
+      "geom_polygon(data=au_vor,aes(x=x,y=y,group=group,fill=group)，"
+    ],
+    "note": ""
+  },
+  "9.66": {
+    "fig_id": "9.66",
+    "label": "图9.66",
+    "chapter": 9,
+    "fig_num": 66,
+    "caption": "旭日图",
+    "full_caption": "图9.66 旭日图",
+    "section": "9.35",
+    "section_title": "旭日图",
+    "book_page": 251,
+    "pdf_page": 261,
+    "recipe_id": "sunburst_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "ggmosaic",
+      "ggsci",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_mosaic",
+      "geom_textpath"
+    ],
+    "r_code_hint": [
+      "mutate(name =factor(name,levels=c(\"Double\",\"variable\",\"single\")),",
+      "Gene=factor(Gene,levels=unique(Gene)))",
+      "ggplot(data=df)+"
+    ],
+    "note": ""
+  },
+  "9.67": {
+    "fig_id": "9.67",
+    "label": "图9.67",
+    "chapter": 9,
+    "fig_num": 67,
+    "caption": "基础华夫图",
+    "full_caption": "图9.67 基础华夫图",
+    "section": "9.36",
+    "section_title": "华夫图",
+    "book_page": 253,
+    "pdf_page": 263,
+    "recipe_id": "waffle_plot",
+    "preset_kwargs": {
+      "brick": false
+    },
+    "packages": [
+      "ggbrick",
+      "scales",
+      "tidyverse",
+      "waffle"
+    ],
+    "geoms": [
+      "geom_waffle"
+    ],
+    "r_code_hint": [
+      "df<-data.frame(group=LETTERs[1:3],value=c(25,20,35))",
+      "geom_waffle(n_rows=8,size=o.33,colour=\"white\")+",
+      "labels=c(\"A\",\"B\",\"c\"))+"
+    ],
+    "note": ""
+  },
+  "9.68": {
+    "fig_id": "9.68",
+    "label": "图9.68",
+    "chapter": 9,
+    "fig_num": 68,
+    "caption": "砖块风格华夫图",
+    "full_caption": "图9.68 砖块风格华夫图",
+    "section": "9.36",
+    "section_title": "华夫图",
+    "book_page": 254,
+    "pdf_page": 264,
+    "recipe_id": "waffle_plot",
+    "preset_kwargs": {
+      "brick": true
+    },
+    "packages": [
+      "ggbrick",
+      "scales",
+      "tidyverse",
+      "waffle"
+    ],
+    "geoms": [
+      "geom_waffle"
+    ],
+    "r_code_hint": [
+      "df<-data.frame(group=LETTERs[1:3],value=c(25,20,35))",
+      "geom_waffle(n_rows=8,size=o.33,colour=\"white\")+",
+      "labels=c(\"A\",\"B\",\"c\"))+"
+    ],
+    "note": ""
+  },
+  "9.69": {
+    "fig_id": "9.69",
+    "label": "图9.69",
+    "chapter": 9,
+    "fig_num": 69,
+    "caption": "基础词云图",
+    "full_caption": "图9.69 基础词云图",
+    "section": "9.37",
+    "section_title": "词云图",
+    "book_page": 255,
+    "pdf_page": 265,
+    "recipe_id": "wordcloud_plot",
+    "preset_kwargs": {
+      "mask_shape": null
+    },
+    "packages": [
+      "ggwordcloud",
+      "tidyverse",
+      "wordcloud2"
+    ],
+    "geoms": [
+      "geom_brick"
+    ],
+    "r_code_hint": [
+      "geom_brick(aes(cluster,summit,fill =Type),size = o,",
+      "scale_y_continuous(labels = label number(),",
+      "position = \"left\",expand = c(o,o))+"
+    ],
+    "note": ""
+  },
+  "9.70": {
+    "fig_id": "9.70",
+    "label": "图9.70",
+    "chapter": 9,
+    "fig_num": 70,
+    "caption": "特殊形状词云图",
+    "full_caption": "图9.70 特殊形状词云图",
+    "section": "9.37",
+    "section_title": "词云图",
+    "book_page": 256,
+    "pdf_page": 266,
+    "recipe_id": "wordcloud_plot",
+    "preset_kwargs": {
+      "mask_shape": "heart"
+    },
+    "packages": [
+      "ggwordcloud",
+      "tidyverse",
+      "wordcloud2"
+    ],
+    "geoms": [
+      "geom_brick"
+    ],
+    "r_code_hint": [
+      "geom_brick(aes(cluster,summit,fill =Type),size = o,",
+      "scale_y_continuous(labels = label number(),",
+      "position = \"left\",expand = c(o,o))+"
+    ],
+    "note": ""
+  },
+  "9.71": {
+    "fig_id": "9.71",
+    "label": "图9.71",
+    "chapter": 9,
+    "fig_num": 71,
+    "caption": "基因结构图",
+    "full_caption": "图9.71 基因结构图",
+    "section": "9.38",
+    "section_title": "基因结构图",
+    "book_page": 257,
+    "pdf_page": 267,
+    "recipe_id": "gene_structure",
+    "preset_kwargs": {},
+    "packages": [
+      "gggenes",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "ggplot(example_genes,aes(xmin = start,xmax = end,",
+      "y =molecule, fill = gene,",
+      "forward=orientation))+"
+    ],
+    "note": ""
+  },
+  "9.72": {
+    "fig_id": "9.72",
+    "label": "图9.72",
+    "chapter": 9,
+    "fig_num": 72,
+    "caption": "质粒图谱",
+    "full_caption": "图9.72 质粒图谱",
+    "section": "9.39",
+    "section_title": "流程图",
+    "book_page": 257,
+    "pdf_page": 267,
+    "recipe_id": "plasmid_map",
+    "preset_kwargs": {},
+    "packages": [
+      "patchwork",
+      "plasmapR",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "datal<-tibble::tibble(from=c(\"NA\"，\"NA\"),",
+      "nodedata<-tibble::tibble(name=c(\"NA\",\"stromarich\",\"Lumu\"),",
+      "type=c(\"Type1\",\"Type2\",\"Type.3\"))"
+    ],
+    "note": ""
+  },
+  "9.73": {
+    "fig_id": "9.73",
+    "label": "图9.73",
+    "chapter": 9,
+    "fig_num": 73,
+    "caption": "流程图",
+    "full_caption": "图9.73 流程图",
+    "section": "9.39",
+    "section_title": "流程图",
+    "book_page": 259,
+    "pdf_page": 269,
+    "recipe_id": "flowchart_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "patchwork",
+      "plasmapR",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "datal<-tibble::tibble(from=c(\"NA\"，\"NA\"),",
+      "nodedata<-tibble::tibble(name=c(\"NA\",\"stromarich\",\"Lumu\"),",
+      "type=c(\"Type1\",\"Type2\",\"Type.3\"))"
+    ],
+    "note": ""
+  },
+  "9.74": {
+    "fig_id": "9.74",
+    "label": "图9.74",
+    "chapter": 9,
+    "fig_num": 74,
+    "caption": "Whittaker生物群系图",
+    "full_caption": "图9.74 Whittaker生物群系图",
+    "section": "9.41",
+    "section_title": "表格图",
+    "book_page": 260,
+    "pdf_page": 270,
+    "recipe_id": "whittaker_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "gt",
+      "patchwork",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "whittakerbaseplot()+",
+      "geom_point(data=df,aes(x=MAT，y=MAP,color=Soc),",
+      "shape=20,size=3.6,stroke=0.01)+"
+    ],
+    "note": ""
+  },
+  "9.75": {
+    "fig_id": "9.75",
+    "label": "图9.75",
+    "chapter": 9,
+    "fig_num": 75,
+    "caption": "基础表格图",
+    "full_caption": "图9.75 基础表格图",
+    "section": "9.41",
+    "section_title": "表格图",
+    "book_page": 261,
+    "pdf_page": 271,
+    "recipe_id": "table_plot",
+    "preset_kwargs": {
+      "variant": "basic"
+    },
+    "packages": [
+      "gt",
+      "patchwork",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "whittakerbaseplot()+",
+      "geom_point(data=df,aes(x=MAT，y=MAP,color=Soc),",
+      "shape=20,size=3.6,stroke=0.01)+"
+    ],
+    "note": ""
+  },
+  "9.76": {
+    "fig_id": "9.76",
+    "label": "图9.76",
+    "chapter": 9,
+    "fig_num": 76,
+    "caption": "复杂表格图",
+    "full_caption": "图9.76 复杂表格图",
+    "section": "9.41",
+    "section_title": "表格图",
+    "book_page": 261,
+    "pdf_page": 271,
+    "recipe_id": "table_plot",
+    "preset_kwargs": {
+      "variant": "rich"
+    },
+    "packages": [
+      "gt",
+      "patchwork",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "whittakerbaseplot()+",
+      "geom_point(data=df,aes(x=MAT，y=MAP,color=Soc),",
+      "shape=20,size=3.6,stroke=0.01)+"
+    ],
+    "note": ""
+  },
+  "9.77": {
+    "fig_id": "9.77",
+    "label": "图9.77",
+    "chapter": 9,
+    "fig_num": 77,
+    "caption": "扩展表格图",
+    "full_caption": "图9.77 扩展表格图",
+    "section": "9.41",
+    "section_title": "表格图",
+    "book_page": 263,
+    "pdf_page": 273,
+    "recipe_id": "table_plot",
+    "preset_kwargs": {
+      "variant": "graphics"
+    },
+    "packages": [
+      "gt",
+      "patchwork",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point"
+    ],
+    "r_code_hint": [
+      "whittakerbaseplot()+",
+      "geom_point(data=df,aes(x=MAT，y=MAP,color=Soc),",
+      "shape=20,size=3.6,stroke=0.01)+"
+    ],
+    "note": ""
+  },
+  "9.78": {
+    "fig_id": "9.78",
+    "label": "图9.78",
+    "chapter": 9,
+    "fig_num": 78,
+    "caption": "雷达图",
+    "full_caption": "图9.78 雷达图",
+    "section": "9.42",
+    "section_title": "雷达图",
+    "book_page": 264,
+    "pdf_page": 274,
+    "recipe_id": "radar_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "MetBrewer",
+      "gt",
+      "gtExtras",
+      "patchwork",
+      "scales",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "gt_color_rows(c(mpg,gsec)，palette=c(met.brewer(\"Hiroshige\")))%>%",
+      "gt_highlight_cols(hp,fill=\"grey9o\")%>%#高亮展示hp列",
+      "devtools::install github(\"ricardo-bion/ggradar\",dependencies=TRUE)"
+    ],
+    "note": ""
+  },
+  "9.79": {
+    "fig_id": "9.79",
+    "label": "图9.79",
+    "chapter": 9,
+    "fig_num": 79,
+    "caption": "批量绘制雷达图",
+    "full_caption": "图9.79 批量绘制雷达图",
+    "section": "9.42",
+    "section_title": "雷达图",
+    "book_page": 265,
+    "pdf_page": 275,
+    "recipe_id": "radar_batch",
+    "preset_kwargs": {},
+    "packages": [
+      "MetBrewer",
+      "gt",
+      "gtExtras",
+      "patchwork",
+      "scales",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "gt_color_rows(c(mpg,gsec)，palette=c(met.brewer(\"Hiroshige\")))%>%",
+      "gt_highlight_cols(hp,fill=\"grey9o\")%>%#高亮展示hp列",
+      "devtools::install github(\"ricardo-bion/ggradar\",dependencies=TRUE)"
+    ],
+    "note": ""
+  },
+  "10.1": {
+    "fig_id": "10.1",
+    "label": "图10.1",
+    "chapter": 10,
+    "fig_num": 1,
+    "caption": "个性化误差点图",
+    "full_caption": "图10.1 个性化误差点图",
+    "section": "10.1",
+    "section_title": "个性化误差点图",
+    "book_page": 266,
+    "pdf_page": 276,
+    "recipe_id": "custom_errorbar",
+    "preset_kwargs": {
+      "variant": "dunnett"
+    },
+    "packages": [
+      "Hmisc",
+      "broom",
+      "ggpubr",
+      "grid",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_hline",
+      "geom_jitter",
+      "geom_segment"
+    ],
+    "r_code_hint": [
+      "left_join(.,group,by=\"name\")",
+      "dfsname<-relevel(as.factor(dfsname)，ref=\"HD5\")",
+      "anova_result <-aov(value~ name,data =df)"
+    ],
+    "note": ""
+  },
+  "10.2": {
+    "fig_id": "10.2",
+    "label": "图10.2",
+    "chapter": 10,
+    "fig_num": 2,
+    "caption": "分组型误差点图",
+    "full_caption": "图10.2 分组型误差点图",
+    "section": "10.1",
+    "section_title": "个性化误差点图",
+    "book_page": 269,
+    "pdf_page": 279,
+    "recipe_id": "custom_errorbar",
+    "preset_kwargs": {
+      "variant": "grouped"
+    },
+    "packages": [
+      "Hmisc",
+      "broom",
+      "ggpubr",
+      "grid",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_hline",
+      "geom_jitter",
+      "geom_segment"
+    ],
+    "r_code_hint": [
+      "left_join(.,group,by=\"name\")",
+      "dfsname<-relevel(as.factor(dfsname)，ref=\"HD5\")",
+      "anova_result <-aov(value~ name,data =df)"
+    ],
+    "note": ""
+  },
+  "10.3": {
+    "fig_id": "10.3",
+    "label": "图10.3",
+    "chapter": 10,
+    "fig_num": 3,
+    "caption": "个性化哑铃图",
+    "full_caption": "图10.3 个性化哑铃图",
+    "section": "10.2",
+    "section_title": "个性化哑铃图",
+    "book_page": 272,
+    "pdf_page": 282,
+    "recipe_id": "custom_dumbbell",
+    "preset_kwargs": {},
+    "packages": [
+      "ggforce",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_1ink",
+      "geom_point",
+      "geom_text",
+      "geom_textaes"
+    ],
+    "r_code_hint": [
+      "geom_1ink(aes(x=1952_1ifeExp',xend='2007_1ifeExp)",
+      "y='country',yend='country')，",
+      "linewidth=5,lineend=\"round\",color=\"#7294D4\")+"
+    ],
+    "note": ""
+  },
+  "10.4": {
+    "fig_id": "10.4",
+    "label": "图10.4",
+    "chapter": 10,
+    "fig_num": 4,
+    "caption": "多组别火山图",
+    "full_caption": "图10.4 多组别火山图",
+    "section": "10.3",
+    "section_title": "多组别火山图",
+    "book_page": 274,
+    "pdf_page": 284,
+    "recipe_id": "multi_volcano",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_jitter",
+      "geom_rect",
+      "geom_text_repel"
+    ],
+    "r_code_hint": [
+      "mutate(cluster=cluster+l)%>%",
+      "mutate(chr=as.character(cluster),",
+      "type=case_when(avg_log2Fc > 0 ~ \"UP_Highly\","
+    ],
+    "note": ""
+  },
+  "10.5": {
+    "fig_id": "10.5",
+    "label": "图10.5",
+    "chapter": 10,
+    "fig_num": 5,
+    "caption": "曼哈顿图",
+    "full_caption": "图10.5 曼哈顿图",
+    "section": "10.4",
+    "section_title": "曼哈顿图",
+    "book_page": 277,
+    "pdf_page": 287,
+    "recipe_id": "manhattan_plot",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_hline",
+      "geom_point",
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "size=2.5,color=\"black\")+",
+      "scalefillmanual(values=clustercolors)+",
+      "scalecolormanual(values=c(\"#o073c2FF\",\"#EE0000FF\"))+"
+    ],
+    "note": ""
+  },
+  "10.6": {
+    "fig_id": "10.6",
+    "label": "图10.6",
+    "chapter": 10,
+    "fig_num": 6,
+    "caption": "配对箱线图",
+    "full_caption": "图10.6 配对箱线图",
+    "section": "10.5",
+    "section_title": "配对箱线图进阶",
+    "book_page": 279,
+    "pdf_page": 289,
+    "recipe_id": "paired_boxplot",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_boxplot",
+      "geom_line"
+    ],
+    "r_code_hint": [
+      "mutate(group = word(control_vs_recent, 3, sep = \"_\")) %>% #",
+      "mutate(group = case_when(",
+      "group == \"recent\" ~ antibiotic_figure_recent,"
+    ],
+    "note": ""
+  },
+  "10.7": {
+    "fig_id": "10.7",
+    "label": "图10.7",
+    "chapter": 10,
+    "fig_num": 7,
+    "caption": "云雨图进阶",
+    "full_caption": "图10.7 云雨图进阶",
+    "section": "10.6",
+    "section_title": "云雨图进阶",
+    "book_page": 282,
+    "pdf_page": 292,
+    "recipe_id": "advanced_raincloud",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_boxplot",
+      "geom_half_violin",
+      "geom_jitter"
+    ],
+    "r_code_hint": [
+      "dfssP<-factor(dfssP,levels=c(\"Ginkgo\",\"Acer\",\"Fraxinus\",\"Platanus\"))",
+      "plot<-ggplot()+",
+      "ymin=90,ymax=150,fi1l=\"#709AE1FF\",alpha=0.7)+"
+    ],
+    "note": ""
+  },
+  "10.8": {
+    "fig_id": "10.8",
+    "label": "图10.8",
+    "chapter": 10,
+    "fig_num": 8,
+    "caption": "游泳图",
+    "full_caption": "图10.8 游泳图",
+    "section": "10.7",
+    "section_title": "游泳图",
+    "book_page": 285,
+    "pdf_page": 295,
+    "recipe_id": "swimmer_plot",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_point",
+      "geom_rect",
+      "geom_text",
+      "geom_vline"
+    ],
+    "r_code_hint": [
+      "dfstype,levels=c(\"cR\",\"PR\",\"sD\",\"Tumour shrinkage\",\"PD\"",
+      "mutate(ymin=c(0.6,0.6.7.6),ymax=c(1.4,1.4,8.4))",
+      "x=c(26,52,78),y=c(0,0,0)，"
+    ],
+    "note": ""
+  },
+  "10.9": {
+    "fig_id": "10.9",
+    "label": "图10.9",
+    "chapter": 10,
+    "fig_num": 9,
+    "caption": "散点饼图",
+    "full_caption": "图10.9 散点饼图",
+    "section": "10.8",
+    "section_title": "散点饼图",
+    "book_page": 288,
+    "pdf_page": 298,
+    "recipe_id": "scatter_pie_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "RColorBrewer",
+      "scales",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "scale_shape_manual(values=c(23,4,24))+",
+      "scale_x_continuous(expand=c(0,0),limits=c(0,96),",
+      "breaksseg(0,96,by=8))+"
+    ],
+    "note": ""
+  },
+  "10.10": {
+    "fig_id": "10.10",
+    "label": "图10.10",
+    "chapter": 10,
+    "fig_num": 10,
+    "caption": "个性化面积图",
+    "full_caption": "图10.10 个性化面积图",
+    "section": "10.9",
+    "section_title": "个性化面积图",
+    "book_page": 290,
+    "pdf_page": 300,
+    "recipe_id": "custom_area_strips",
+    "preset_kwargs": {
+      "ncol": 1
+    },
+    "packages": [
+      "ggh4x"
+    ],
+    "geoms": [
+      "geom_col",
+      "geom_line",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "geom_jjPointpie(aes(pievar= value,",
+      "fill=order,",
+      "geom_tile(fill =NA,color='black')+"
+    ],
+    "note": ""
+  },
+  "10.11": {
+    "fig_id": "10.11",
+    "label": "图10.11",
+    "chapter": 10,
+    "fig_num": 11,
+    "caption": "多组别方差分析图",
+    "full_caption": "图10.11 多组别方差分析图",
+    "section": "10.10",
+    "section_title": "多组别方差分析图",
+    "book_page": 292,
+    "pdf_page": 302,
+    "recipe_id": "anova_group_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "ggh4x"
+    ],
+    "geoms": [
+      "geom_errorbar"
+    ],
+    "r_code_hint": [
+      "separate(col=name,into= c(\"group\",\"name\"),sep =\"_\")%>%",
+      "mutate(geneID =str_replace(geneID，\"oscA\"，\"HvoscA\"))",
+      "fit <- aov(value ~ name,data = dat)"
+    ],
+    "note": ""
+  },
+  "10.12": {
+    "fig_id": "10.12",
+    "label": "图10.12",
+    "chapter": 10,
+    "fig_num": 12,
+    "caption": "基础和弦图",
+    "full_caption": "图10.12 基础和弦图",
+    "section": "10.11",
+    "section_title": "和弦图",
+    "book_page": 295,
+    "pdf_page": 305,
+    "recipe_id": "chord_plot",
+    "preset_kwargs": {
+      "variant": "basic"
+    },
+    "packages": [],
+    "geoms": [
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "geom_text(aes(label=Tukey,y= value_mean+ sd),",
+      "size=3,color=\"black\",",
+      "vjust=-o.5,position=position_dodge(o.9))+"
+    ],
+    "note": ""
+  },
+  "10.13": {
+    "fig_id": "10.13",
+    "label": "图10.13",
+    "chapter": 10,
+    "fig_num": 13,
+    "caption": "和弦图自定义文本",
+    "full_caption": "图10.13 和弦图自定义文本",
+    "section": "10.11",
+    "section_title": "和弦图",
+    "book_page": 297,
+    "pdf_page": 307,
+    "recipe_id": "chord_plot",
+    "preset_kwargs": {
+      "variant": "custom_text"
+    },
+    "packages": [],
+    "geoms": [
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "geom_text(aes(label=Tukey,y= value_mean+ sd),",
+      "size=3,color=\"black\",",
+      "vjust=-o.5,position=position_dodge(o.9))+"
+    ],
+    "note": ""
+  },
+  "10.14": {
+    "fig_id": "10.14",
+    "label": "图10.14",
+    "chapter": 10,
+    "fig_num": 14,
+    "caption": "个性化和弦图",
+    "full_caption": "图10.14 个性化和弦图",
+    "section": "10.11",
+    "section_title": "和弦图",
+    "book_page": 299,
+    "pdf_page": 309,
+    "recipe_id": "chord_plot",
+    "preset_kwargs": {
+      "variant": "custom"
+    },
+    "packages": [],
+    "geoms": [
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "geom_text(aes(label=Tukey,y= value_mean+ sd),",
+      "size=3,color=\"black\",",
+      "vjust=-o.5,position=position_dodge(o.9))+"
+    ],
+    "note": ""
+  },
+  "10.15": {
+    "fig_id": "10.15",
+    "label": "图10.15",
+    "chapter": 10,
+    "fig_num": 15,
+    "caption": "融合基因的Circos图",
+    "full_caption": "图10.15 融合基因的Circos图",
+    "section": "10.12",
+    "section_title": "Circos图",
+    "book_page": 299,
+    "pdf_page": 309,
+    "recipe_id": "circos_plot",
+    "preset_kwargs": {
+      "mode": "fusion"
+    },
+    "packages": [
+      "circlize",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "circos.genomicLink(readtsv(\"link_l.txt\")%>%filter(col==\"red\"),",
+      "read_tsv(\"link_2.txt\") %>% filter(col==\"red\"),col=\"red\")",
+      "circos.genomicLink(read tsv(\"link_1.txt\")%>% filter(col==\"green\"),"
+    ],
+    "note": "Circos 多轨道圈图采用精确扇形几何绘制，fusion=外圈染色体弧+内外热图+弦向互作连线，heatmap=多轨道环形热图，links=互作弧线。"
+  },
+  "10.16": {
+    "fig_id": "10.16",
+    "label": "图10.16",
+    "chapter": 10,
+    "fig_num": 16,
+    "caption": "Circos基因热图",
+    "full_caption": "图10.16 Circos基因热图",
+    "section": "10.12",
+    "section_title": "Circos图",
+    "book_page": 302,
+    "pdf_page": 312,
+    "recipe_id": "circos_plot",
+    "preset_kwargs": {
+      "mode": "heatmap"
+    },
+    "packages": [
+      "circlize",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "circos.genomicLink(readtsv(\"link_l.txt\")%>%filter(col==\"red\"),",
+      "read_tsv(\"link_2.txt\") %>% filter(col==\"red\"),col=\"red\")",
+      "circos.genomicLink(read tsv(\"link_1.txt\")%>% filter(col==\"green\"),"
+    ],
+    "note": "Circos 多轨道圈图采用精确扇形几何绘制，fusion=外圈染色体弧+内外热图+弦向互作连线，heatmap=多轨道环形热图，links=互作弧线。"
+  },
+  "10.17": {
+    "fig_id": "10.17",
+    "label": "图10.17",
+    "chapter": 10,
+    "fig_num": 17,
+    "caption": "基因互作Circos图",
+    "full_caption": "图10.17 基因互作Circos图",
+    "section": "10.12",
+    "section_title": "Circos图",
+    "book_page": 303,
+    "pdf_page": 313,
+    "recipe_id": "circos_plot",
+    "preset_kwargs": {
+      "mode": "links"
+    },
+    "packages": [
+      "circlize",
+      "tidyverse"
+    ],
+    "geoms": [],
+    "r_code_hint": [
+      "circos.genomicLink(readtsv(\"link_l.txt\")%>%filter(col==\"red\"),",
+      "read_tsv(\"link_2.txt\") %>% filter(col==\"red\"),col=\"red\")",
+      "circos.genomicLink(read tsv(\"link_1.txt\")%>% filter(col==\"green\"),"
+    ],
+    "note": "Circos 多轨道圈图采用精确扇形几何绘制，fusion=外圈染色体弧+内外热图+弦向互作连线，heatmap=多轨道环形热图，links=互作弧线。"
+  },
+  "10.18": {
+    "fig_id": "10.18",
+    "label": "图10.18",
+    "chapter": 10,
+    "fig_num": 18,
+    "caption": "单基因相关性网络图",
+    "full_caption": "图10.18 单基因相关性网络图",
+    "section": "10.13",
+    "section_title": "网络图系列",
+    "book_page": 305,
+    "pdf_page": 315,
+    "recipe_id": "network_ego",
+    "preset_kwargs": {},
+    "packages": [
+      "Hmisc",
+      "corrplot",
+      "ggraph",
+      "igraph",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_edge_arc",
+      "geom_edge_diagonal",
+      "geom_edge_link",
+      "geom_node_point",
+      "geom_node_text",
+      "geom_oode_point"
+    ],
+    "r_code_hint": [
+      "df<-read_tsv(\"Networkviz_l.tsv\")%>column_to_rownames(var=\"gene\")>%",
+      "adge_list<-as_tibble(cor_dt，rownames=\"to\")>%构建边文件",
+      "pivot_longer(-co,names_to=\"from\"，values_to=\"weight\")%>%"
+    ],
+    "note": ""
+  },
+  "10.19": {
+    "fig_id": "10.19",
+    "label": "图10.19",
+    "chapter": 10,
+    "fig_num": 19,
+    "caption": "多基因相关性网络图",
+    "full_caption": "图10.19 多基因相关性网络图",
+    "section": "10.13",
+    "section_title": "网络图系列",
+    "book_page": 307,
+    "pdf_page": 317,
+    "recipe_id": "network_corr",
+    "preset_kwargs": {},
+    "packages": [
+      "Hmisc",
+      "corrplot",
+      "ggraph",
+      "igraph",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_edge_arc",
+      "geom_edge_diagonal",
+      "geom_edge_link",
+      "geom_node_point",
+      "geom_node_text",
+      "geom_oode_point"
+    ],
+    "r_code_hint": [
+      "df<-read_tsv(\"Networkviz_l.tsv\")%>column_to_rownames(var=\"gene\")>%",
+      "adge_list<-as_tibble(cor_dt，rownames=\"to\")>%构建边文件",
+      "pivot_longer(-co,names_to=\"from\"，values_to=\"weight\")%>%"
+    ],
+    "note": ""
+  },
+  "10.20": {
+    "fig_id": "10.20",
+    "label": "图10.20",
+    "chapter": 10,
+    "fig_num": 20,
+    "caption": "节点链接图",
+    "full_caption": "图10.20 节点链接图",
+    "section": "10.13",
+    "section_title": "网络图系列",
+    "book_page": 309,
+    "pdf_page": 319,
+    "recipe_id": "network_nodelink",
+    "preset_kwargs": {
+      "edge_style": "line"
+    },
+    "packages": [
+      "Hmisc",
+      "corrplot",
+      "ggraph",
+      "igraph",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_edge_arc",
+      "geom_edge_diagonal",
+      "geom_edge_link",
+      "geom_node_point",
+      "geom_node_text",
+      "geom_oode_point"
+    ],
+    "r_code_hint": [
+      "df<-read_tsv(\"Networkviz_l.tsv\")%>column_to_rownames(var=\"gene\")>%",
+      "adge_list<-as_tibble(cor_dt，rownames=\"to\")>%构建边文件",
+      "pivot_longer(-co,names_to=\"from\"，values_to=\"weight\")%>%"
+    ],
+    "note": ""
+  },
+  "10.21": {
+    "fig_id": "10.21",
+    "label": "图10.21",
+    "chapter": 10,
+    "fig_num": 21,
+    "caption": "模块互作网络图",
+    "full_caption": "图10.21 模块互作网络图",
+    "section": "10.13",
+    "section_title": "网络图系列",
+    "book_page": 311,
+    "pdf_page": 321,
+    "recipe_id": "network_module",
+    "preset_kwargs": {},
+    "packages": [
+      "Hmisc",
+      "corrplot",
+      "ggraph",
+      "igraph",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_edge_arc",
+      "geom_edge_diagonal",
+      "geom_edge_link",
+      "geom_node_point",
+      "geom_node_text",
+      "geom_oode_point"
+    ],
+    "r_code_hint": [
+      "df<-read_tsv(\"Networkviz_l.tsv\")%>column_to_rownames(var=\"gene\")>%",
+      "adge_list<-as_tibble(cor_dt，rownames=\"to\")>%构建边文件",
+      "pivot_longer(-co,names_to=\"from\"，values_to=\"weight\")%>%"
+    ],
+    "note": ""
+  },
+  "10.22": {
+    "fig_id": "10.22",
+    "label": "图10.22",
+    "chapter": 10,
+    "fig_num": 22,
+    "caption": "聚类网络图",
+    "full_caption": "图10.22 聚类网络图",
+    "section": "10.13",
+    "section_title": "网络图系列",
+    "book_page": 311,
+    "pdf_page": 321,
+    "recipe_id": "network_clustered",
+    "preset_kwargs": {},
+    "packages": [
+      "Hmisc",
+      "corrplot",
+      "ggraph",
+      "igraph",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_edge_arc",
+      "geom_edge_diagonal",
+      "geom_edge_link",
+      "geom_node_point",
+      "geom_node_text",
+      "geom_oode_point"
+    ],
+    "r_code_hint": [
+      "df<-read_tsv(\"Networkviz_l.tsv\")%>column_to_rownames(var=\"gene\")>%",
+      "adge_list<-as_tibble(cor_dt，rownames=\"to\")>%构建边文件",
+      "pivot_longer(-co,names_to=\"from\"，values_to=\"weight\")%>%"
+    ],
+    "note": ""
+  },
+  "10.23": {
+    "fig_id": "10.23",
+    "label": "图10.23",
+    "chapter": 10,
+    "fig_num": 23,
+    "caption": "嵌套圆形图",
+    "full_caption": "图10.23 嵌套圆形图",
+    "section": "10.14",
+    "section_title": "嵌套圆形图",
+    "book_page": 312,
+    "pdf_page": 322,
+    "recipe_id": "nested_circles_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "MetBrewer",
+      "ggforce"
+    ],
+    "geoms": [
+      "geom_edge_link",
+      "geom_mark_ellipse",
+      "geom_ngde_circle",
+      "geom_node_cirole",
+      "geom_node_text"
+    ],
+    "r_code_hint": [
+      "g <- graph_from_data frame(edges, directed = FALsE, vertices = nodes)",
+      "geom_edge_link(aes(edge_alpha=0.8),show.legend= FALsE,color=\"black\")+",
+      "geom_node_text(aes(label=name)，repel =TRUE)+"
+    ],
+    "note": ""
+  },
+  "10.24": {
+    "fig_id": "10.24",
+    "label": "图10.24",
+    "chapter": 10,
+    "fig_num": 24,
+    "caption": "组合桑基图",
+    "full_caption": "图10.24 组合桑基图",
+    "section": "10.15",
+    "section_title": "组合桑基图",
+    "book_page": 316,
+    "pdf_page": 326,
+    "recipe_id": "combo_sankey",
+    "preset_kwargs": {},
+    "packages": [
+      "RColorBrewer",
+      "ggsankeyfier",
+      "patchwork",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_sankeynode",
+      "geom_text"
+    ],
+    "r_code_hint": [
+      "rownames_to_column(var=\"id\")>",
+      "grid.points(x,y,gp=gpar(col=col_values[i),",
+      "separate_rows(.,metamolites,convert=TRuE,sep=\"/\")"
+    ],
+    "note": ""
+  },
+  "10.25": {
+    "fig_id": "10.25",
+    "label": "图10.25",
+    "chapter": 10,
+    "fig_num": 25,
+    "caption": "离散型热图",
+    "full_caption": "图10.25 离散型热图",
+    "section": "10.16",
+    "section_title": "离散型热图",
+    "book_page": 318,
+    "pdf_page": 328,
+    "recipe_id": "discrete_heatmap",
+    "preset_kwargs": {},
+    "packages": [
+      "patchwork",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_segment",
+      "geom_text",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "dfspathNames,levels=rev(unigue(lab%>%pull(label))))",
+      "p2<-df%>%leftjoin(.,lab,by=c(\"pathNames\"=\"label\"))%>%",
+      "ggplot(aes(x=-log(Pvalue),y=y,"
+    ],
+    "note": ""
+  },
+  "10.26": {
+    "fig_id": "10.26",
+    "label": "图10.26",
+    "chapter": 10,
+    "fig_num": 26,
+    "caption": "Mantel检验复合热图",
+    "full_caption": "图10.26 Mantel检验复合热图",
+    "section": "10.17",
+    "section_title": "Mantel检验复合热图",
+    "book_page": 321,
+    "pdf_page": 331,
+    "recipe_id": "mantel_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "vegan"
+    ],
+    "geoms": [
+      "geom_aouple",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "scale_x_discrete(position = \"top\",)+",
+      "scalefi1lmanual(values=c(\"#A50026\",\"#DA362A\"\"#F67B49\",\"#FDBE70\",",
+      "theme(panel.background=element_blank(),"
+    ],
+    "note": "Mantel r/p 通过真实距离矩阵 Spearman 相关与置换检验计算；曲线按 p 灰度、r 正负线型、|r| 粗细三通道编码。"
+  },
+  "10.27": {
+    "fig_id": "10.27",
+    "label": "图10.27",
+    "chapter": 10,
+    "fig_num": 27,
+    "caption": "组间相关性热图",
+    "full_caption": "图10.27 组间相关性热图",
+    "section": "10.18",
+    "section_title": "组间相关性热图",
+    "book_page": 323,
+    "pdf_page": 333,
+    "recipe_id": "between_corr_heatmap",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [
+      "geom_point",
+      "geom_text",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "fill=guidecolorbar(title=\"spearman'sr\",order=4))+",
+      "theme(plot.margin=unit(c(0.5,0,0,0.5),units=\"cm\")，",
+      "legend.background=elementblank()，"
+    ],
+    "note": ""
+  },
+  "10.28": {
+    "fig_id": "10.28",
+    "label": "图10.28",
+    "chapter": 10,
+    "fig_num": 28,
+    "caption": "对角线热图",
+    "full_caption": "图10.28 对角线热图",
+    "section": "10.19",
+    "section_title": "对角线热图",
+    "book_page": 325,
+    "pdf_page": 335,
+    "recipe_id": "diagonal_heat_tri",
+    "preset_kwargs": {},
+    "packages": [],
+    "geoms": [],
+    "r_code_hint": [
+      "themetest()+",
+      "axis.text.y=element_text(color=\"black\"),",
+      "axis.ticks=elementblank(),"
+    ],
+    "note": ""
+  },
+  "10.29": {
+    "fig_id": "10.29",
+    "label": "图10.29",
+    "chapter": 10,
+    "fig_num": 29,
+    "caption": "多分组相关性热图",
+    "full_caption": "图10.29 多分组相关性热图",
+    "section": "10.20",
+    "section_title": "多分组相关性热图",
+    "book_page": 327,
+    "pdf_page": 337,
+    "recipe_id": "multi_group_corr_plot",
+    "preset_kwargs": {},
+    "packages": [
+      "ggDoubleHeat",
+      "grid",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_point",
+      "geom_text",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "ggplot(df,aes(genus,env))+",
+      "lower_colors=colorRampPalette(brewer.pal(ll,\"RdBu\")[3:9))",
+      "scale_x_discrete(expand =c(o,0))+"
+    ],
+    "note": ""
+  },
+  "10.30": {
+    "fig_id": "10.30",
+    "label": "图10.30",
+    "chapter": 10,
+    "fig_num": 30,
+    "caption": "综合类热图",
+    "full_caption": "图10.30 综合类热图",
+    "section": "10.21",
+    "section_title": "综合类热图",
+    "book_page": 330,
+    "pdf_page": 340,
+    "recipe_id": "composite_tree_dot_bar",
+    "preset_kwargs": {},
+    "packages": [
+      "ComplexHeatmap",
+      "grid",
+      "patchwork",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_col",
+      "geom_tiplab"
+    ],
+    "r_code_hint": [
+      "df<-read_excel(\"41587_2023_1675MoEsM4EsM.xlsx\",sheet=1)",
+      "group<-read_excel(\"41587_20231675MOEsM4EsM.xlsx\",sheet=2)",
+      "dfl<-df%>%pivot_longer(-Bacteria)%>%filter(value!=0)%>%"
+    ],
+    "note": ""
+  },
+  "10.31": {
+    "fig_id": "10.31",
+    "label": "图10.31",
+    "chapter": 10,
+    "fig_num": 31,
+    "caption": "个性化极坐标热图",
+    "full_caption": "图10.31 个性化极坐标热图",
+    "section": "10.22",
+    "section_title": "个性化极坐标热图",
+    "book_page": 336,
+    "pdf_page": 346,
+    "recipe_id": "polar_heatmap",
+    "preset_kwargs": {},
+    "packages": [
+      "RColorBrewer",
+      "tidyverse"
+    ],
+    "geoms": [
+      "geom_segment",
+      "geom_textpath",
+      "geom_tile"
+    ],
+    "r_code_hint": [
+      "row_gap=unit(2,\"mm\"))",
+      "mutate(id=as.character(id))",
+      "dfsname<-factor(dfsname,levels = unique(dfsname))"
+    ],
+    "note": ""
+  }
+}

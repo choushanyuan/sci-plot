@@ -1,0 +1,1493 @@
+{
+  "profile": {
+    "n_rows": 200,
+    "n_cols": 5,
+    "numeric_columns": [
+      "炎症因子IL6",
+      "活性氧ROS",
+      "细胞活力OD值"
+    ],
+    "nonneg_numeric_columns": [
+      "炎症因子IL6",
+      "活性氧ROS",
+      "细胞活力OD值"
+    ],
+    "discrete_columns": [
+      "处理组别",
+      "取材批次"
+    ],
+    "group_candidates": [
+      "处理组别",
+      "取材批次"
+    ],
+    "string_label_columns": [],
+    "label_candidates": [
+      "处理组别"
+    ],
+    "time_columns": [],
+    "binary_columns": [],
+    "p_columns": [],
+    "fc_columns": [],
+    "column_profiles": [
+      {
+        "name": "处理组别",
+        "dtype": "str",
+        "n_missing": 0,
+        "missing_frac": 0.0,
+        "n_unique": 4,
+        "role": "categorical"
+      },
+      {
+        "name": "炎症因子IL6",
+        "dtype": "float64",
+        "n_missing": 0,
+        "missing_frac": 0.0,
+        "n_unique": 197,
+        "min": 2.34,
+        "max": 76.69,
+        "median": 33.8,
+        "mean": 34.93795,
+        "std": 13.99163,
+        "skew": 0.134,
+        "is_nonneg": true,
+        "role": "numeric_continuous"
+      },
+      {
+        "name": "活性氧ROS",
+        "dtype": "float64",
+        "n_missing": 0,
+        "missing_frac": 0.0,
+        "n_unique": 194,
+        "min": 14.2,
+        "max": 109.24,
+        "median": 62.73,
+        "mean": 63.45895,
+        "std": 15.80919,
+        "skew": 0.187,
+        "is_nonneg": true,
+        "role": "numeric_continuous"
+      },
+      {
+        "name": "细胞活力OD值",
+        "dtype": "float64",
+        "n_missing": 0,
+        "missing_frac": 0.0,
+        "n_unique": 172,
+        "min": 0.541,
+        "max": 1.458,
+        "median": 1.089,
+        "mean": 1.08327,
+        "std": 0.162,
+        "skew": -0.316,
+        "is_nonneg": true,
+        "role": "numeric_continuous"
+      },
+      {
+        "name": "取材批次",
+        "dtype": "str",
+        "n_missing": 0,
+        "missing_frac": 0.0,
+        "n_unique": 2,
+        "role": "categorical"
+      }
+    ],
+    "patterns": [],
+    "handles": {
+      "fc_col": null,
+      "p_col": null,
+      "label_col": "处理组别",
+      "chr_col": null,
+      "pos_col": null,
+      "snp_col": null,
+      "hr_col": null,
+      "lower_col": null,
+      "upper_col": null,
+      "surv_time_col": null,
+      "event_col": null,
+      "has_survival_flag": false,
+      "src_col": null,
+      "tgt_col": null,
+      "has_sankey_edges": false,
+      "hier_levels": [],
+      "ternary_cols": null,
+      "rank_col": null,
+      "has_bump": false,
+      "pat_col": null,
+      "dur_col": null,
+      "has_swimmer": false,
+      "subj_col": null,
+      "paired_groups_col": null
+    }
+  },
+  "n_requested": 6,
+  "n_rendered": 6,
+  "rendered_plots": [
+    {
+      "render_index": 1,
+      "recipe_id": "scatter_fit",
+      "title_zh": "线性拟合散点图（OLS 回归线 + 方程 R²）",
+      "category": "连续变量关系",
+      "match_score": 93.0,
+      "reason": "包含两个连续数值变量 '炎症因子IL6' 和 '活性氧ROS'，适合绘制散点图并叠加最小二乘拟合线、95% 置信带与回归方程/R²，探索变量间的线性相关趋势。",
+      "column_mapping": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "group": "处理组别"
+      },
+      "recipe_kwargs_used": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "group": "处理组别"
+      },
+      "data_preprocessing_note": "",
+      "uses_transformed_data": false,
+      "palette": {
+        "name": "cns_17",
+        "kind": "categorical",
+        "colors_hex": [
+          "#D5221E",
+          "#E5A215",
+          "#40966F",
+          "#3A7CC3"
+        ],
+        "rationale": "4 个分组：推荐顶刊文献同款色卡 CNS_17（配色指南 17｜B细胞发育 / 肠道免疫｜领域：B细胞发育 / 肠道免疫，最小色盲模拟色差 ΔE=27.87，白底对比度合格）。",
+        "citation": "[1] Shen J, Liang W, Zhao R, et al. Cross-tissue multi-omics analyses reveal the gut microbiota&#39;s absence impacts organ morphology, immune homeostasis, bile acid and lipid metabolism[J]. iMeta, 2025, 4(1): e272.",
+        "url": "https://mp.weixin.qq.com/s/hjMbUyMWkKkpodDuV21Caw",
+        "alternatives": [
+          {
+            "name": "ggsci_lancet",
+            "colors": [
+              "#00468B",
+              "#ED0000",
+              "#42B540",
+              "#FDAF91"
+            ],
+            "label": "Lancet (柳叶刀)"
+          },
+          {
+            "name": "colorblind",
+            "colors": [
+              "#0072B2",
+              "#F0E442",
+              "#009E73",
+              "#D55E00"
+            ],
+            "label": "Okabe-Ito 色盲安全重排"
+          },
+          {
+            "name": "cns_22",
+            "colors": [
+              "#4292C7",
+              "#F0674C",
+              "#5AAE90",
+              "#7977B9"
+            ],
+            "label": "CNS同款·配色指南 22｜脑类器官 / 跨数据集整合图谱"
+          }
+        ]
+      },
+      "book_reference": [
+        "图6.11 散点图添加拟合线"
+      ],
+      "statistical_notes": "若关系非线性，可将 method 设为 'loess' 查看局部加权平滑曲线。",
+      "files": {
+        "pdf": "C:\\Windows\\TEMP\\sci_plot_win_smoke\\suggest\\rec_01_scatter_fit.pdf",
+        "png": "C:\\Windows\\TEMP\\sci_plot_win_smoke\\suggest\\rec_01_scatter_fit.png"
+      },
+      "status": "rendered"
+    },
+    {
+      "render_index": 2,
+      "recipe_id": "scatter_base",
+      "title_zh": "基础分组散点图",
+      "category": "连续变量关系",
+      "match_score": 91.0,
+      "reason": "两个连续变量 '炎症因子IL6' 与 '活性氧ROS' 的基础散点关系（按 '处理组别' 着色区分组），不预设线性关系假设，最直观地呈现数据点分布、离群点与潜在非线性模式。",
+      "column_mapping": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "group": "处理组别"
+      },
+      "recipe_kwargs_used": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "group": "处理组别"
+      },
+      "data_preprocessing_note": "",
+      "uses_transformed_data": false,
+      "palette": {
+        "name": "ggsci_lancet",
+        "kind": "categorical",
+        "colors_hex": [
+          "#00468B",
+          "#ED0000",
+          "#42B540",
+          "#FDAF91"
+        ],
+        "rationale": "4 个分组：医学顶刊蓝/红/金/青搭配，辨识度强且优雅（色盲模拟最小 ΔE=18.4）。",
+        "citation": null,
+        "url": null,
+        "alternatives": [
+          {
+            "name": "colorblind",
+            "colors": [
+              "#0072B2",
+              "#F0E442",
+              "#009E73",
+              "#D55E00"
+            ],
+            "label": "Okabe-Ito 色盲安全重排"
+          },
+          {
+            "name": "ggsci_nejm",
+            "colors": [
+              "#BC3C29",
+              "#0072B5",
+              "#20854E",
+              "#FFDC91"
+            ],
+            "label": "NEJM (新英格兰医学杂志)"
+          },
+          {
+            "name": "ggsci_aaas",
+            "colors": [
+              "#3B4992",
+              "#EE0000",
+              "#008B45",
+              "#A20056"
+            ],
+            "label": "AAAS (Science 期刊经典)"
+          },
+          {
+            "name": "cns_08",
+            "colors": [
+              "#5277C8",
+              "#D07B81",
+              "#769F92",
+              "#D5BD7A"
+            ],
+            "label": "CNS顶刊同款·配色指南 8｜肠道氧化还原 / 多组学机制（STTT (2025)）",
+            "url": "https://mp.weixin.qq.com/s/-F6n2dzfKy-rxhcKVHwCLA"
+          }
+        ]
+      },
+      "book_reference": [
+        "图6.1 基础散点图"
+      ],
+      "statistical_notes": "",
+      "files": {
+        "pdf": "C:\\Windows\\TEMP\\sci_plot_win_smoke\\suggest\\rec_02_scatter_base.pdf",
+        "png": "C:\\Windows\\TEMP\\sci_plot_win_smoke\\suggest\\rec_02_scatter_base.png"
+      },
+      "status": "rendered"
+    },
+    {
+      "render_index": 3,
+      "recipe_id": "anova_plot",
+      "title_zh": "单因素方差分析箱线图（Tukey HSD 字母标记）",
+      "category": "组间比较",
+      "match_score": 89.0,
+      "reason": "分类变量 '处理组别' 有 4 个水平，数值变量 '炎症因子IL6' 适合进行单因素方差分析（ANOVA）并以 Tukey HSD 事后检验紧凑字母标记（CLD）展示组间两两差异。",
+      "column_mapping": {
+        "x": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "recipe_kwargs_used": {
+        "x": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "data_preprocessing_note": "",
+      "uses_transformed_data": false,
+      "palette": {
+        "name": "ggsci_lancet",
+        "kind": "categorical",
+        "colors_hex": [
+          "#00468B",
+          "#ED0000",
+          "#42B540",
+          "#FDAF91"
+        ],
+        "rationale": "4 个分组：医学顶刊蓝/红/金/青搭配，辨识度强且优雅（色盲模拟最小 ΔE=18.4）。",
+        "citation": null,
+        "url": null,
+        "alternatives": [
+          {
+            "name": "colorblind",
+            "colors": [
+              "#0072B2",
+              "#F0E442",
+              "#009E73",
+              "#D55E00"
+            ],
+            "label": "Okabe-Ito 色盲安全重排"
+          },
+          {
+            "name": "ggsci_nejm",
+            "colors": [
+              "#BC3C29",
+              "#0072B5",
+              "#20854E",
+              "#FFDC91"
+            ],
+            "label": "NEJM (新英格兰医学杂志)"
+          },
+          {
+            "name": "ggsci_aaas",
+            "colors": [
+              "#3B4992",
+              "#EE0000",
+              "#008B45",
+              "#A20056"
+            ],
+            "label": "AAAS (Science 期刊经典)"
+          },
+          {
+            "name": "cns_35",
+            "colors": [
+              "#88BB9A",
+              "#7D5FA2",
+              "#4B76BA",
+              "#9DC956"
+            ],
+            "label": "CNS顶刊同款·配色指南 35｜细胞通讯 / 计算方法学（Nat Methods (2025)）",
+            "url": "https://mp.weixin.qq.com/s/FkLxWu_oqlIAqstPdy0cug"
+          }
+        ]
+      },
+      "book_reference": [],
+      "statistical_notes": "字母相同表示组间无显著差异（α=0.05），不同字母表示存在显著差异。",
+      "files": {
+        "pdf": "C:\\Windows\\TEMP\\sci_plot_win_smoke\\suggest\\rec_03_anova_plot.pdf",
+        "png": "C:\\Windows\\TEMP\\sci_plot_win_smoke\\suggest\\rec_03_anova_plot.png"
+      },
+      "status": "rendered"
+    },
+    {
+      "render_index": 4,
+      "recipe_id": "violin_basic",
+      "title_zh": "小提琴图（核密度分布对比）",
+      "category": "分布与形态",
+      "match_score": 86.0,
+      "reason": "'处理组别' 的 4 个分组中 '炎症因子IL6' 分布形状可通过小提琴图直观比较（偏态、双峰、拖尾一目了然），每组样本量最小为 46，核密度估计较可靠。",
+      "column_mapping": {
+        "x": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "recipe_kwargs_used": {
+        "x": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "data_preprocessing_note": "",
+      "uses_transformed_data": false,
+      "palette": {
+        "name": "cns_35",
+        "kind": "categorical",
+        "colors_hex": [
+          "#88BB9A",
+          "#7D5FA2",
+          "#4B76BA",
+          "#9DC956"
+        ],
+        "rationale": "4 个分组：推荐顶刊文献同款色卡 CNS_35（配色指南 35｜细胞通讯 / 计算方法学｜领域：细胞通讯 / 计算方法学，最小色盲模拟色差 ΔE=7.52，白底对比度合格）。",
+        "citation": "[1] Vonficht D, Jopp-Saile L, Yousefian S, et al. Ultra-high-scale cytometry-based cellular interaction mapping [J]. Nat Methods, 2025, 22 (9): 1887–1899.",
+        "url": "https://mp.weixin.qq.com/s/FkLxWu_oqlIAqstPdy0cug",
+        "alternatives": [
+          {
+            "name": "ggsci_lancet",
+            "colors": [
+              "#00468B",
+              "#ED0000",
+              "#42B540",
+              "#FDAF91"
+            ],
+            "label": "Lancet (柳叶刀)"
+          },
+          {
+            "name": "colorblind",
+            "colors": [
+              "#0072B2",
+              "#F0E442",
+              "#009E73",
+              "#D55E00"
+            ],
+            "label": "Okabe-Ito 色盲安全重排"
+          },
+          {
+            "name": "cns_04",
+            "colors": [
+              "#E77F80",
+              "#306DB0",
+              "#79A778",
+              "#9569C0"
+            ],
+            "label": "CNS同款·配色指南 4｜单细胞 / 骨转移生态位"
+          }
+        ]
+      },
+      "book_reference": [
+        "图6.39 小提琴图"
+      ],
+      "statistical_notes": "小提琴图对极小样本（n<5）的核密度形状仅供参考。",
+      "files": {
+        "pdf": "C:\\Windows\\TEMP\\sci_plot_win_smoke\\suggest\\rec_04_violin_basic.pdf",
+        "png": "C:\\Windows\\TEMP\\sci_plot_win_smoke\\suggest\\rec_04_violin_basic.png"
+      },
+      "status": "rendered"
+    },
+    {
+      "render_index": 5,
+      "recipe_id": "pca_plot",
+      "title_zh": "主成分分析 PCA 降维散点图",
+      "category": "降维与聚类",
+      "match_score": 86.0,
+      "reason": "数据含 3 个数值特征维度和 200 个观测样本，PCA 通过 SVD 提取最大方差方向投影到 PC1–PC2 平面，展示样本间整体相似性及分组分离趋势。",
+      "column_mapping": {
+        "group": "处理组别",
+        "features": [
+          "炎症因子IL6",
+          "活性氧ROS",
+          "细胞活力OD值"
+        ]
+      },
+      "recipe_kwargs_used": {
+        "group": "处理组别",
+        "feature_cols": [
+          "炎症因子IL6",
+          "活性氧ROS",
+          "细胞活力OD值"
+        ]
+      },
+      "data_preprocessing_note": "",
+      "uses_transformed_data": false,
+      "palette": {
+        "name": "ggsci_lancet",
+        "kind": "categorical",
+        "colors_hex": [
+          "#00468B",
+          "#ED0000",
+          "#42B540",
+          "#FDAF91"
+        ],
+        "rationale": "4 个分组：医学顶刊蓝/红/金/青搭配，辨识度强且优雅（色盲模拟最小 ΔE=18.4）。",
+        "citation": null,
+        "url": null,
+        "alternatives": [
+          {
+            "name": "colorblind",
+            "colors": [
+              "#0072B2",
+              "#F0E442",
+              "#009E73",
+              "#D55E00"
+            ],
+            "label": "Okabe-Ito 色盲安全重排"
+          },
+          {
+            "name": "ggsci_nejm",
+            "colors": [
+              "#BC3C29",
+              "#0072B5",
+              "#20854E",
+              "#FFDC91"
+            ],
+            "label": "NEJM (新英格兰医学杂志)"
+          },
+          {
+            "name": "ggsci_aaas",
+            "colors": [
+              "#3B4992",
+              "#EE0000",
+              "#008B45",
+              "#A20056"
+            ],
+            "label": "AAAS (Science 期刊经典)"
+          },
+          {
+            "name": "cns_26",
+            "colors": [
+              "#00A29D",
+              "#F39C12",
+              "#EC533B",
+              "#D1E53D"
+            ],
+            "label": "CNS顶刊同款·配色指南 26｜心脏发育 / 21三体多组学（Nature (2026)）",
+            "url": "https://mp.weixin.qq.com/s/NNG0zE0yW21PtJ13y1xHog"
+          }
+        ]
+      },
+      "book_reference": [
+        "图7.5 PCA分析"
+      ],
+      "statistical_notes": "自动对每个特征做均值中心化和标准差标准化（scale=True），图中标注 PC1/PC2 方差解释率与 95% 置信椭圆。",
+      "files": {
+        "pdf": "C:\\Windows\\TEMP\\sci_plot_win_smoke\\suggest\\rec_05_pca_plot.pdf",
+        "png": "C:\\Windows\\TEMP\\sci_plot_win_smoke\\suggest\\rec_05_pca_plot.png"
+      },
+      "status": "rendered"
+    },
+    {
+      "render_index": 6,
+      "recipe_id": "corr_pval_heatmap",
+      "title_zh": "相关性矩阵热图（含显著性星号）",
+      "category": "相关与多变量",
+      "match_score": 85.0,
+      "reason": "数据包含 3 个数值变量列，计算列间 Spearman/Pearson 相关系数矩阵并用发散色阶热图展示，标注显著性星号，可快速识别共线性或模块关联。",
+      "column_mapping": {
+        "variables": [
+          "炎症因子IL6",
+          "活性氧ROS",
+          "细胞活力OD值"
+        ]
+      },
+      "recipe_kwargs_used": {},
+      "data_preprocessing_note": "已选取前 3 个连续数值列的原始观测数据用于计算 Spearman 相关系数与精确 P 值。",
+      "uses_transformed_data": true,
+      "palette": {
+        "name": "RdBu_r",
+        "kind": "diverging",
+        "colors_hex": [
+          "#053061",
+          "#3783BB",
+          "#A7D0E4",
+          "#F7F6F6",
+          "#F7B799",
+          "#C94741",
+          "#67001F"
+        ],
+        "rationale": "红-白-蓝经典双向发散色阶（RdBu_r 反转版：深蓝代表负向/下调，纯白代表中性 0，深红代表正向/上调），色盲友好且与期刊相关热图惯例一致。",
+        "citation": "ColorBrewer 2.0 (Harrower & Brewer, 2003)",
+        "url": null,
+        "alternatives": [
+          {
+            "name": "scico_vik",
+            "colors": [
+              "#01256C",
+              "#116496",
+              "#7DB0C9",
+              "#EBE5E1",
+              "#D69F7E",
+              "#B75926",
+              "#6C1006"
+            ],
+            "label": "scico 科学色盲安全发散 vik"
+          },
+          {
+            "name": "RdBu",
+            "colors": [
+              "#67001F",
+              "#C94741",
+              "#F7B799",
+              "#F7F6F6",
+              "#A7D0E4",
+              "#3783BB",
+              "#053061"
+            ],
+            "label": "RdBu 正向红蓝发散（不反转）"
+          }
+        ]
+      },
+      "book_reference": [
+        "图9.51 组内相关性热图添加P值"
+      ],
+      "statistical_notes": "对相关系数矩阵自动进行红蓝发散配色（蓝负红正）。",
+      "files": {
+        "pdf": "C:\\Windows\\TEMP\\sci_plot_win_smoke\\suggest\\rec_06_corr_pval_heatmap.pdf",
+        "png": "C:\\Windows\\TEMP\\sci_plot_win_smoke\\suggest\\rec_06_corr_pval_heatmap.png"
+      },
+      "status": "rendered"
+    }
+  ],
+  "all_suggested_types": [
+    {
+      "recipe_id": "scatter_fit",
+      "title_zh": "线性拟合散点图（OLS 回归线 + 方程 R²）",
+      "category": "连续变量关系",
+      "score": 93.0,
+      "reason": "包含两个连续数值变量 '炎症因子IL6' 和 '活性氧ROS'，适合绘制散点图并叠加最小二乘拟合线、95% 置信带与回归方程/R²，探索变量间的线性相关趋势。",
+      "column_mapping": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "group": "处理组别"
+      },
+      "recipe_kwargs": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "group": "处理组别"
+      },
+      "palette_name": "cns_17",
+      "palette_hex": [
+        "#D5221E",
+        "#E5A215",
+        "#40966F",
+        "#3A7CC3"
+      ]
+    },
+    {
+      "recipe_id": "scatter_base",
+      "title_zh": "基础分组散点图",
+      "category": "连续变量关系",
+      "score": 91.0,
+      "reason": "两个连续变量 '炎症因子IL6' 与 '活性氧ROS' 的基础散点关系（按 '处理组别' 着色区分组），不预设线性关系假设，最直观地呈现数据点分布、离群点与潜在非线性模式。",
+      "column_mapping": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "group": "处理组别"
+      },
+      "recipe_kwargs": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "group": "处理组别"
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "anova_plot",
+      "title_zh": "单因素方差分析箱线图（Tukey HSD 字母标记）",
+      "category": "组间比较",
+      "score": 89.0,
+      "reason": "分类变量 '处理组别' 有 4 个水平，数值变量 '炎症因子IL6' 适合进行单因素方差分析（ANOVA）并以 Tukey HSD 事后检验紧凑字母标记（CLD）展示组间两两差异。",
+      "column_mapping": {
+        "x": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "recipe_kwargs": {
+        "x": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "violin_basic",
+      "title_zh": "小提琴图（核密度分布对比）",
+      "category": "分布与形态",
+      "score": 86.0,
+      "reason": "'处理组别' 的 4 个分组中 '炎症因子IL6' 分布形状可通过小提琴图直观比较（偏态、双峰、拖尾一目了然），每组样本量最小为 46，核密度估计较可靠。",
+      "column_mapping": {
+        "x": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "recipe_kwargs": {
+        "x": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "palette_name": "cns_35",
+      "palette_hex": [
+        "#88BB9A",
+        "#7D5FA2",
+        "#4B76BA",
+        "#9DC956"
+      ]
+    },
+    {
+      "recipe_id": "pca_plot",
+      "title_zh": "主成分分析 PCA 降维散点图",
+      "category": "降维与聚类",
+      "score": 86.0,
+      "reason": "数据含 3 个数值特征维度和 200 个观测样本，PCA 通过 SVD 提取最大方差方向投影到 PC1–PC2 平面，展示样本间整体相似性及分组分离趋势。",
+      "column_mapping": {
+        "group": "处理组别",
+        "features": [
+          "炎症因子IL6",
+          "活性氧ROS",
+          "细胞活力OD值"
+        ]
+      },
+      "recipe_kwargs": {
+        "group": "处理组别",
+        "feature_cols": [
+          "炎症因子IL6",
+          "活性氧ROS",
+          "细胞活力OD值"
+        ]
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "corr_pval_heatmap",
+      "title_zh": "相关性矩阵热图（含显著性星号）",
+      "category": "相关与多变量",
+      "score": 85.0,
+      "reason": "数据包含 3 个数值变量列，计算列间 Spearman/Pearson 相关系数矩阵并用发散色阶热图展示，标注显著性星号，可快速识别共线性或模块关联。",
+      "column_mapping": {
+        "variables": [
+          "炎症因子IL6",
+          "活性氧ROS",
+          "细胞活力OD值"
+        ]
+      },
+      "recipe_kwargs": {},
+      "palette_name": "BrBG",
+      "palette_hex": [
+        "#6E4007",
+        "#AB6E1F",
+        "#D7B169",
+        "#F3E4BB",
+        "#F5F5F4",
+        "#BFE7E1",
+        "#6DBFB4"
+      ]
+    },
+    {
+      "recipe_id": "raincloud_plot",
+      "title_zh": "云雨图（半小提琴 + 箱线 + 雨点）",
+      "category": "分布与形态",
+      "score": 84.0,
+      "reason": "云雨图同时呈现 '炎症因子IL6' 在 4 个 '处理组别' 组下的密度云、箱线五数概括与全部原始数据雨点，信息密度高且避免箱线图掩盖分布形态。",
+      "column_mapping": {
+        "x": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "recipe_kwargs": {
+        "x": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "bar_grouped",
+      "title_zh": "簇状分组条形图（均值 ± SE）",
+      "category": "均值与误差",
+      "score": 83.0,
+      "reason": "存在两个离散维度：'处理组别'（4 水平）和 '取材批次'（2 水平），适合绘制簇状条形图比较 '炎症因子IL6' 的均值及标准误（SE）。",
+      "column_mapping": {
+        "x": "处理组别",
+        "group": "取材批次",
+        "y": "炎症因子IL6"
+      },
+      "recipe_kwargs": {
+        "x": "处理组别",
+        "group": "取材批次",
+        "y": "炎症因子IL6"
+      },
+      "palette_name": "ggsci_aaas",
+      "palette_hex": [
+        "#3B4992",
+        "#EE0000"
+      ]
+    },
+    {
+      "recipe_id": "marginal_plot",
+      "title_zh": "边际分布组合散点图",
+      "category": "连续变量关系",
+      "score": 83.0,
+      "reason": "两个连续变量 '炎症因子IL6' 与 '活性氧ROS' 除了散点关系外，各自边缘分布也值得关注：边际图在主散点上方和右侧分别拼接密度曲线，一图三看。",
+      "column_mapping": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "group": "处理组别"
+      },
+      "recipe_kwargs": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "group": "处理组别"
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "alluvial_plot",
+      "title_zh": "分类冲积图（状态流向）",
+      "category": "流向与构成",
+      "score": 82.0,
+      "reason": "数据含多个分类字段（如 '处理组别' 与 '取材批次'），冲积图以流带连接不同观测在各分类层级上的状态归属，比计数表更直观展示类别流转与交叉关系。",
+      "column_mapping": {
+        "categories": [
+          "处理组别",
+          "取材批次"
+        ]
+      },
+      "recipe_kwargs": {
+        "cat_cols": [
+          "处理组别",
+          "取材批次"
+        ]
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "bubble_plot",
+      "title_zh": "三变量气泡图",
+      "category": "连续变量关系",
+      "score": 82.0,
+      "reason": "存在第 3 个连续数值列 '细胞活力OD值'，可在 '炎症因子IL6'–'活性氧ROS' 散点图上额外用气泡大小编码 '细胞活力OD值'，同时表达三维信息。",
+      "column_mapping": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "size": "细胞活力OD值",
+        "group": "处理组别"
+      },
+      "recipe_kwargs": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "size": "细胞活力OD值",
+        "group": "处理组别"
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "box_grouped",
+      "title_zh": "簇状分组箱线图",
+      "category": "组间比较",
+      "score": 81.0,
+      "reason": "两个分类因子 '处理组别' 与 '取材批次' 交叉分组下，簇状箱线图可比较 '炎症因子IL6' 在不同亚组中的分布与离散程度。",
+      "column_mapping": {
+        "x": "处理组别",
+        "group": "取材批次",
+        "y": "炎症因子IL6"
+      },
+      "recipe_kwargs": {
+        "x": "处理组别",
+        "group": "取材批次",
+        "y": "炎症因子IL6"
+      },
+      "palette_name": "ggsci_aaas",
+      "palette_hex": [
+        "#3B4992",
+        "#EE0000"
+      ]
+    },
+    {
+      "recipe_id": "sankey_plot",
+      "title_zh": "多阶段分类桑基图（自动统计频次）",
+      "category": "流向与转化",
+      "score": 80.0,
+      "reason": "数据有 2 个低基数分类列（如 处理组别, 取材批次），无需预先汇总边表，系统会自动按相邻阶段交叉频次生成流向并绘制桑基图。",
+      "column_mapping": {
+        "stages": [
+          "处理组别",
+          "取材批次"
+        ]
+      },
+      "recipe_kwargs": {
+        "max_stages": 2,
+        "gradient": false
+      },
+      "palette_name": "ggsci_aaas",
+      "palette_hex": [
+        "#3B4992",
+        "#EE0000"
+      ]
+    },
+    {
+      "recipe_id": "histogram_plot",
+      "title_zh": "直方图（频数分布）",
+      "category": "单变量分布",
+      "score": 79.0,
+      "reason": "数值列 '炎症因子IL6'（范围 2.34–76.69）可通过直方图观察整体集中趋势、离散范围与偏态。",
+      "column_mapping": {
+        "x": "炎症因子IL6",
+        "group": "处理组别"
+      },
+      "recipe_kwargs": {
+        "x": "炎症因子IL6",
+        "group": "处理组别"
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "mosaic_plot",
+      "title_zh": "马赛克列联图",
+      "category": "分类关联",
+      "score": 78.0,
+      "reason": "'处理组别' 与 '取材批次' 均为分类变量，马赛克图以面积块大小表示列联频数、高度表示条件比例，适合展示两个分类变量的联合分布。",
+      "column_mapping": {
+        "x": "处理组别",
+        "group": "取材批次"
+      },
+      "recipe_kwargs": {
+        "x": "处理组别",
+        "group": "取材批次"
+      },
+      "palette_name": "ggsci_aaas",
+      "palette_hex": [
+        "#3B4992",
+        "#EE0000"
+      ]
+    },
+    {
+      "recipe_id": "density_plot",
+      "title_zh": "核密度估计曲线图（KDE）",
+      "category": "单变量分布",
+      "score": 78.0,
+      "reason": "相比直方图，平滑核密度曲线消除了分箱边界主观性，适合对比 '炎症因子IL6' 的分布峰值位置及各 '处理组别' 组间分布差异。",
+      "column_mapping": {
+        "x": "炎症因子IL6",
+        "group": "处理组别"
+      },
+      "recipe_kwargs": {
+        "group": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "bar_percent",
+      "title_zh": "百分比堆积条形图（组内构成比）",
+      "category": "构成与比例",
+      "score": 76.0,
+      "reason": "以 '处理组别' 为横轴、'取材批次' 为填充分组展示 '炎症因子IL6' 在各组内部的相对构成百分比（100% 归一化）。",
+      "column_mapping": {
+        "x": "处理组别",
+        "group": "取材批次",
+        "y": "炎症因子IL6"
+      },
+      "recipe_kwargs": {
+        "x": "处理组别",
+        "group": "取材批次",
+        "y": "炎症因子IL6"
+      },
+      "palette_name": "ggsci_aaas",
+      "palette_hex": [
+        "#3B4992",
+        "#EE0000"
+      ]
+    },
+    {
+      "recipe_id": "area_plot",
+      "title_zh": "时间序列渐变面积图",
+      "category": "趋势与时间序列",
+      "score": 76.0,
+      "reason": "以 '炎症因子IL6' 为时间/序列轴、'活性氧ROS' 为数值轴绘制渐变填充面积图，突出数值累积与起伏幅度。",
+      "column_mapping": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS"
+      },
+      "recipe_kwargs": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "mode": "timeseries"
+      },
+      "palette_name": "scico_batlow",
+      "palette_hex": [
+        "#0B2B5B",
+        "#134C61",
+        "#27645F",
+        "#52734A",
+        "#808132",
+        "#B88E32",
+        "#EA995E"
+      ]
+    },
+    {
+      "recipe_id": "scatter_matrix",
+      "title_zh": "散点矩阵图（SPLOM）",
+      "category": "连续变量关系",
+      "score": 76.0,
+      "reason": "数据有 3 个主要数值列，散点矩阵图一次性展示所有两两变量组合散点、对角线密度分布及相关系数，是多变量探索的起点。",
+      "column_mapping": {
+        "numeric_columns": [
+          "炎症因子IL6",
+          "活性氧ROS",
+          "细胞活力OD值"
+        ]
+      },
+      "recipe_kwargs": {},
+      "palette_name": "ggsci_aaas",
+      "palette_hex": [
+        "#3B4992",
+        "#EE0000"
+      ]
+    },
+    {
+      "recipe_id": "bar_basic",
+      "title_zh": "分类汇总条形图",
+      "category": "基础图形",
+      "score": 74.0,
+      "reason": "以 '处理组别' 为横轴分类、非负数值 '炎症因子IL6' 为高度绘制基础条形图，直观对比各分类的数值大小。",
+      "column_mapping": {
+        "x": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "recipe_kwargs": {
+        "x": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "line_smooth",
+      "title_zh": "趋势平滑折线图（LOESS 局部回归）",
+      "category": "趋势与时间序列",
+      "score": 72.0,
+      "reason": "检测到排序/时间型横轴 '炎症因子IL6' 与响应变量 '活性氧ROS'，按 '处理组别' 分组，平滑曲线或分组折线能清晰展示随时间的趋势演变与波动。",
+      "column_mapping": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "group": "处理组别"
+      },
+      "recipe_kwargs": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "group": "处理组别"
+      },
+      "palette_name": "Dark2",
+      "palette_hex": [
+        "#1B9E77",
+        "#D95F02",
+        "#7570B3",
+        "#E7298A"
+      ]
+    },
+    {
+      "recipe_id": "heatmap_cluster",
+      "title_zh": "双向层次聚类热图",
+      "category": "相关与多变量",
+      "score": 72.0,
+      "reason": "含 3 个数值特征列和 200 行观测，聚类热图对行和列同时进行层次聚类并添加分组色条，能直观呈现样本/特征分块模式。",
+      "column_mapping": {
+        "rows": "30 个观测行",
+        "cols": [
+          "炎症因子IL6",
+          "活性氧ROS",
+          "细胞活力OD值"
+        ]
+      },
+      "recipe_kwargs": {
+        "z_score": "row"
+      },
+      "palette_name": "BrBG",
+      "palette_hex": [
+        "#6E4007",
+        "#AB6E1F",
+        "#D7B169",
+        "#F3E4BB",
+        "#F5F5F4",
+        "#BFE7E1",
+        "#6DBFB4"
+      ]
+    }
+  ],
+  "other_options": [
+    {
+      "recipe_id": "raincloud_plot",
+      "title_zh": "云雨图（半小提琴 + 箱线 + 雨点）",
+      "category": "分布与形态",
+      "score": 84.0,
+      "reason": "云雨图同时呈现 '炎症因子IL6' 在 4 个 '处理组别' 组下的密度云、箱线五数概括与全部原始数据雨点，信息密度高且避免箱线图掩盖分布形态。",
+      "column_mapping": {
+        "x": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "recipe_kwargs": {
+        "x": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "bar_grouped",
+      "title_zh": "簇状分组条形图（均值 ± SE）",
+      "category": "均值与误差",
+      "score": 83.0,
+      "reason": "存在两个离散维度：'处理组别'（4 水平）和 '取材批次'（2 水平），适合绘制簇状条形图比较 '炎症因子IL6' 的均值及标准误（SE）。",
+      "column_mapping": {
+        "x": "处理组别",
+        "group": "取材批次",
+        "y": "炎症因子IL6"
+      },
+      "recipe_kwargs": {
+        "x": "处理组别",
+        "group": "取材批次",
+        "y": "炎症因子IL6"
+      },
+      "palette_name": "ggsci_aaas",
+      "palette_hex": [
+        "#3B4992",
+        "#EE0000"
+      ]
+    },
+    {
+      "recipe_id": "marginal_plot",
+      "title_zh": "边际分布组合散点图",
+      "category": "连续变量关系",
+      "score": 83.0,
+      "reason": "两个连续变量 '炎症因子IL6' 与 '活性氧ROS' 除了散点关系外，各自边缘分布也值得关注：边际图在主散点上方和右侧分别拼接密度曲线，一图三看。",
+      "column_mapping": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "group": "处理组别"
+      },
+      "recipe_kwargs": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "group": "处理组别"
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "alluvial_plot",
+      "title_zh": "分类冲积图（状态流向）",
+      "category": "流向与构成",
+      "score": 82.0,
+      "reason": "数据含多个分类字段（如 '处理组别' 与 '取材批次'），冲积图以流带连接不同观测在各分类层级上的状态归属，比计数表更直观展示类别流转与交叉关系。",
+      "column_mapping": {
+        "categories": [
+          "处理组别",
+          "取材批次"
+        ]
+      },
+      "recipe_kwargs": {
+        "cat_cols": [
+          "处理组别",
+          "取材批次"
+        ]
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "bubble_plot",
+      "title_zh": "三变量气泡图",
+      "category": "连续变量关系",
+      "score": 82.0,
+      "reason": "存在第 3 个连续数值列 '细胞活力OD值'，可在 '炎症因子IL6'–'活性氧ROS' 散点图上额外用气泡大小编码 '细胞活力OD值'，同时表达三维信息。",
+      "column_mapping": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "size": "细胞活力OD值",
+        "group": "处理组别"
+      },
+      "recipe_kwargs": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "size": "细胞活力OD值",
+        "group": "处理组别"
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "box_grouped",
+      "title_zh": "簇状分组箱线图",
+      "category": "组间比较",
+      "score": 81.0,
+      "reason": "两个分类因子 '处理组别' 与 '取材批次' 交叉分组下，簇状箱线图可比较 '炎症因子IL6' 在不同亚组中的分布与离散程度。",
+      "column_mapping": {
+        "x": "处理组别",
+        "group": "取材批次",
+        "y": "炎症因子IL6"
+      },
+      "recipe_kwargs": {
+        "x": "处理组别",
+        "group": "取材批次",
+        "y": "炎症因子IL6"
+      },
+      "palette_name": "ggsci_aaas",
+      "palette_hex": [
+        "#3B4992",
+        "#EE0000"
+      ]
+    },
+    {
+      "recipe_id": "sankey_plot",
+      "title_zh": "多阶段分类桑基图（自动统计频次）",
+      "category": "流向与转化",
+      "score": 80.0,
+      "reason": "数据有 2 个低基数分类列（如 处理组别, 取材批次），无需预先汇总边表，系统会自动按相邻阶段交叉频次生成流向并绘制桑基图。",
+      "column_mapping": {
+        "stages": [
+          "处理组别",
+          "取材批次"
+        ]
+      },
+      "recipe_kwargs": {
+        "max_stages": 2,
+        "gradient": false
+      },
+      "palette_name": "ggsci_aaas",
+      "palette_hex": [
+        "#3B4992",
+        "#EE0000"
+      ]
+    },
+    {
+      "recipe_id": "histogram_plot",
+      "title_zh": "直方图（频数分布）",
+      "category": "单变量分布",
+      "score": 79.0,
+      "reason": "数值列 '炎症因子IL6'（范围 2.34–76.69）可通过直方图观察整体集中趋势、离散范围与偏态。",
+      "column_mapping": {
+        "x": "炎症因子IL6",
+        "group": "处理组别"
+      },
+      "recipe_kwargs": {
+        "x": "炎症因子IL6",
+        "group": "处理组别"
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "mosaic_plot",
+      "title_zh": "马赛克列联图",
+      "category": "分类关联",
+      "score": 78.0,
+      "reason": "'处理组别' 与 '取材批次' 均为分类变量，马赛克图以面积块大小表示列联频数、高度表示条件比例，适合展示两个分类变量的联合分布。",
+      "column_mapping": {
+        "x": "处理组别",
+        "group": "取材批次"
+      },
+      "recipe_kwargs": {
+        "x": "处理组别",
+        "group": "取材批次"
+      },
+      "palette_name": "ggsci_aaas",
+      "palette_hex": [
+        "#3B4992",
+        "#EE0000"
+      ]
+    },
+    {
+      "recipe_id": "density_plot",
+      "title_zh": "核密度估计曲线图（KDE）",
+      "category": "单变量分布",
+      "score": 78.0,
+      "reason": "相比直方图，平滑核密度曲线消除了分箱边界主观性，适合对比 '炎症因子IL6' 的分布峰值位置及各 '处理组别' 组间分布差异。",
+      "column_mapping": {
+        "x": "炎症因子IL6",
+        "group": "处理组别"
+      },
+      "recipe_kwargs": {
+        "group": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "bar_percent",
+      "title_zh": "百分比堆积条形图（组内构成比）",
+      "category": "构成与比例",
+      "score": 76.0,
+      "reason": "以 '处理组别' 为横轴、'取材批次' 为填充分组展示 '炎症因子IL6' 在各组内部的相对构成百分比（100% 归一化）。",
+      "column_mapping": {
+        "x": "处理组别",
+        "group": "取材批次",
+        "y": "炎症因子IL6"
+      },
+      "recipe_kwargs": {
+        "x": "处理组别",
+        "group": "取材批次",
+        "y": "炎症因子IL6"
+      },
+      "palette_name": "ggsci_aaas",
+      "palette_hex": [
+        "#3B4992",
+        "#EE0000"
+      ]
+    },
+    {
+      "recipe_id": "area_plot",
+      "title_zh": "时间序列渐变面积图",
+      "category": "趋势与时间序列",
+      "score": 76.0,
+      "reason": "以 '炎症因子IL6' 为时间/序列轴、'活性氧ROS' 为数值轴绘制渐变填充面积图，突出数值累积与起伏幅度。",
+      "column_mapping": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS"
+      },
+      "recipe_kwargs": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "mode": "timeseries"
+      },
+      "palette_name": "scico_batlow",
+      "palette_hex": [
+        "#0B2B5B",
+        "#134C61",
+        "#27645F",
+        "#52734A",
+        "#808132",
+        "#B88E32",
+        "#EA995E"
+      ]
+    },
+    {
+      "recipe_id": "scatter_matrix",
+      "title_zh": "散点矩阵图（SPLOM）",
+      "category": "连续变量关系",
+      "score": 76.0,
+      "reason": "数据有 3 个主要数值列，散点矩阵图一次性展示所有两两变量组合散点、对角线密度分布及相关系数，是多变量探索的起点。",
+      "column_mapping": {
+        "numeric_columns": [
+          "炎症因子IL6",
+          "活性氧ROS",
+          "细胞活力OD值"
+        ]
+      },
+      "recipe_kwargs": {},
+      "palette_name": "ggsci_aaas",
+      "palette_hex": [
+        "#3B4992",
+        "#EE0000"
+      ]
+    },
+    {
+      "recipe_id": "bar_basic",
+      "title_zh": "分类汇总条形图",
+      "category": "基础图形",
+      "score": 74.0,
+      "reason": "以 '处理组别' 为横轴分类、非负数值 '炎症因子IL6' 为高度绘制基础条形图，直观对比各分类的数值大小。",
+      "column_mapping": {
+        "x": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "recipe_kwargs": {
+        "x": "处理组别",
+        "y": "炎症因子IL6"
+      },
+      "palette_name": "ggsci_lancet",
+      "palette_hex": [
+        "#00468B",
+        "#ED0000",
+        "#42B540",
+        "#FDAF91"
+      ]
+    },
+    {
+      "recipe_id": "line_smooth",
+      "title_zh": "趋势平滑折线图（LOESS 局部回归）",
+      "category": "趋势与时间序列",
+      "score": 72.0,
+      "reason": "检测到排序/时间型横轴 '炎症因子IL6' 与响应变量 '活性氧ROS'，按 '处理组别' 分组，平滑曲线或分组折线能清晰展示随时间的趋势演变与波动。",
+      "column_mapping": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "group": "处理组别"
+      },
+      "recipe_kwargs": {
+        "x": "炎症因子IL6",
+        "y": "活性氧ROS",
+        "group": "处理组别"
+      },
+      "palette_name": "Dark2",
+      "palette_hex": [
+        "#1B9E77",
+        "#D95F02",
+        "#7570B3",
+        "#E7298A"
+      ]
+    },
+    {
+      "recipe_id": "heatmap_cluster",
+      "title_zh": "双向层次聚类热图",
+      "category": "相关与多变量",
+      "score": 72.0,
+      "reason": "含 3 个数值特征列和 200 行观测，聚类热图对行和列同时进行层次聚类并添加分组色条，能直观呈现样本/特征分块模式。",
+      "column_mapping": {
+        "rows": "30 个观测行",
+        "cols": [
+          "炎症因子IL6",
+          "活性氧ROS",
+          "细胞活力OD值"
+        ]
+      },
+      "recipe_kwargs": {
+        "z_score": "row"
+      },
+      "palette_name": "BrBG",
+      "palette_hex": [
+        "#6E4007",
+        "#AB6E1F",
+        "#D7B169",
+        "#F3E4BB",
+        "#F5F5F4",
+        "#BFE7E1",
+        "#6DBFB4"
+      ]
+    }
+  ],
+  "fallback_skipped": [],
+  "report_markdown": "C:\\Windows\\TEMP\\sci_plot_win_smoke\\suggest\\recommendation_report.md"
+}
