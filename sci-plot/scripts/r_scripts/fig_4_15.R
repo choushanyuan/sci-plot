@@ -1,0 +1,10 @@
+# @figsize 11.2 7.2
+suppressPackageStartupMessages({library(ggplot2); library(patchwork)})
+base_p <- ggplot(mpg, aes(x = displ, y = hwy, color = class)) + geom_point()
+t1 <- base_p + theme(plot.title = element_text(hjust = 0.5))
+t2 <- base_p + theme_bw() + labs(title = "theme_bw()") + theme(plot.title = element_text(hjust = 0.5, size = 12))
+t3 <- base_p + theme_classic() + labs(title = "theme_classic()") + theme(plot.title = element_text(hjust = 0.5, size = 12))
+t4 <- base_p + theme_void() + labs(title = "theme_void()", x = NULL, y = NULL) + theme(plot.title = element_text(hjust = 0.5, size = 12))
+t5 <- base_p + theme_test() + labs(title = "theme_test()") + theme(plot.title = element_text(hjust = 0.5, size = 12))
+t6 <- base_p + theme_minimal() + labs(title = "theme_minimal()") + theme(plot.title = element_text(hjust = 0.5, size = 12))
+(t1 | t2 | t3) / (t4 | t5 | t6)

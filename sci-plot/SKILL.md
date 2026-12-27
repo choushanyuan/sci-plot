@@ -1,235 +1,234 @@
 ---
 name: sci-plot
-description: "Scientific plotting and publication-ready academic figure generation with journal color palettes. Covers all 208 numbered figures from the ggplot2 academic plotting textbook (R语言学术图表绘制, chapters 3-10) through tested Python recipes producing editable-text PDF and high-dpi PNG; profiles user datasets (CSV/TSV/Excel/JSON/DataFrame) to recommend suitable chart types with column mappings, reasons and color schemes and actually renders them with Markdown/JSON reports; recommends color combinations across NPG/AAAS/Lancet/ggsci, RColorBrewer, scico, MetBrewer, wesanderson, Okabe-Ito and 36 CNS literature color cards with hex previews and colorblind simulation. Use when the user asks to draw or redraw scientific figures, reproduce textbook figures by number or name (e.g. 图9.12, 火山图, 森林图, 热图, 桑基图, 生存曲线), get chart recommendations from a dataset (给数据推荐绘图/这张表能画什么图), get color matching or palette advice (配色/颜色搭配/色卡/CNS配色), export ggplot2 R scripts, or run the plotting MCP server."
+description: "双引擎（R 优先 / Python 兼容）科研绘图、学术配色与交互式科研组图工作台。内置《R语言学术图表绘制：用 ggplot2 绘制顶级期刊图表》208 个编号图（第 3-10 章）的自包含精修 R 脚本（ggplot2 为主，经 R 4.3 实测并与原图比对）及专属 Python 复刻引擎；支持自动检测用户环境优先用 R 绘图、无 R 时回退 Python；支持给数据（CSV/TSV/Excel/DataFrame）按结构自动推荐并画出各类适配图、推荐 NPG/AAAS/Lancet/ggsci/RColorBrewer/MetBrewer/Okabe-Ito 及 36 套 CNS 色卡，并整合 r-graph-gallery 与 python-graph-gallery 开源画廊示例。附带随 Skill 安装的交互式网页小程序 sci-plot Studio：实时切换色卡、字号、保存宽高，科研多面板组图（拖拽位置、单图独立尺寸/字号、A/a/1/罗马序号），导出文字可编辑的矢量 PDF 与 600 dpi PNG。当用户要求绘制或复现科研图/书图（如 图9.12、火山图、森林图、热图、桑基图、生存曲线、弦图）、给数据推荐并画出图、配色或颜色搭配、多图拼接组图、导出可编辑 PDF、R ggplot2 代码或启动绘图小程序时使用。"
 ---
 
-# sci-plot 科研绘图与配色技能
+# sci-plot 科研绘图与组图技能（V2：R 优先 · 双引擎 · Studio 小程序）
 
-## 概述
+本 Skill 将《R语言学术图表绘制：用 ggplot2 绘制顶级期刊图表》（闫俊安等，第 3–10 章）的 208 个图、期刊配色方法以及 r-graph-gallery / python-graph-gallery 的开源绘图示例，转化为 **R 优先的双引擎绘图系统 + 交互式网页工作台（sci-plot Studio）**。
 
-本 Skill 采用类似 Paper2Agent 的“领域资料 → 结构化工具 + 可检索知识库”构建方式：将《R语言学术图表绘制：用 ggplot2 绘制顶级期刊图表》（闫俊安等，第 3–10 章）的图表体系与顶刊配色方法转化为 **170 个实测可运行的 Python 绘图函数**、**数据画像自动推荐引擎**和 **期刊色板/36 套 CNS 文献色卡库**。主引擎为 Python（无需 R 环境即可使用），并附带可选的 R/ggplot2 脚本导出桥与 MCP stdio 服务接口。
+## 核心原则（必须遵守）
 
-**三项核心能力**：
-1. **覆盖全书所有图**：图 3.1 至图 10.31 共 **208 个编号图**全部可按图号、图题或关键词调用出图（PDF 矢量可编辑文字 + PNG 300 dpi）。
-2. **给数据推荐并画出来**：给定任意表格数据，自动分析字段类型与结构模式，给出**可画哪些图、列如何映射、为什么推荐、用什么颜色搭配**，并**真正实画出图**和生成报告。
-3. **颜色搭配**：内置 **334 套官方/文献色板**（ggsci NPG/AAAS/Lancet、RColorBrewer、scico、MetBrewer、wesanderson、Okabe-Ito 等）与 **36 套 CNS 顶刊论文配色指南色卡**（含真实文献 citation、公众号原文链接），支持按分组数/数据类型/色盲安全筛选推荐、色卡预览图与色盲模拟指标检查。
+1. **R 优先，无 R 才用 Python**：
+   - 所有绘图调用默认 `engine="auto"`：先检测用户机器是否安装了 R（PATH、环境变量 `RSCRIPT`/`R_HOME`、Windows 注册表、各盘符 `D:\R-*`、`C:\Program Files\R\R-*` 等安装目录，能自动找到装在 D 盘非标准路径下的 R）。
+   - **检测到 R 时优先用 R / ggplot2 出图**；R 执行失败时透明回退到 Python 专属复刻引擎（并在结果中标注实际使用的引擎）。
+   - 若未检测到 R，自动使用 Python matplotlib 引擎出图。
+   - 用户明确指定 R 或 Python 时，传 `engine="r"` 或 `engine="python"` 强制指定。
+2. **版权红线**：绝不把用户本地教材原书 PDF 或原书页面截图上传到公开仓库或分发；向用户展示结果时，只展示本 Skill 代码自研绘制的图。
+3. **矢量与高清双交付**：默认同时生成**文字可编辑的矢量 PDF**（R `cairo_pdf` 或 Python `pdf.fonttype=42`，文字在 Illustrator 中可选中改字，不是路径轮廓）与 **600 dpi 高清 PNG**。
 
----
+## 0. 环境与路径约定
 
-## 0. 环境准备与路径约定
+下文中 `<SKILL_DIR>` 指**本 `SKILL.md` 所在的目录绝对路径**。
 
-- **运行依赖**：Python 3.9+，`numpy`、`pandas`、`matplotlib`、`scipy`（Excel 输入需 `openpyxl`）。若当前环境缺包，使用当前环境的 pip / `py -3 -m pip install ...` 安装缺失依赖即可，无需安装 R。
-- **路径约定**：下文中 `<SKILL_DIR>` 一律指**本 `SKILL.md` 所在的目录绝对路径**。执行脚本前先确认其真实绝对路径（不要凭记忆硬编码某个用户名或盘符）：
-  - Python 包目录：`<SKILL_DIR>/scripts`（包名为 `sci_plot`）
-  - 统一命令行入口：`<SKILL_DIR>/scripts/sci_plot_cli.py`
-- **Python 导入方式**（每次独立脚本开头执行）：
+- **Python**：3.9+，依赖 `numpy, pandas, matplotlib, scipy`（读 Excel 需 `openpyxl`，拼图矢量嵌字与页面处理使用 `pymupdf`）。缺包时用 `pip install`（Windows 可用 `py -3 -m pip install ...`）安装。
+- **R（推荐）**：R ≥ 4.1，核心包 `ggplot2, patchwork, dplyr, tidyr, scales`；复杂图按脚本内 `library(...)` 自动加载（运行时对脚本中引用到的 R 包按需加载，未预装的可选包缺失时会回退 Python 或在错误信息中提示安装包名）。
+- **Python 导入方式**：
   ```python
   import sys
-  sys.path.insert(0, r"<SKILL_DIR>/scripts")  # 替换为真实绝对路径
+  sys.path.insert(0, r"<SKILL_DIR>/scripts")
   import sci_plot
   ```
-- **字体与文字可编辑性**：所有绘图模块自动调用 `apply_style()`，显式注册系统可用的中文字体（Windows 优先 Microsoft YaHei，Linux 优先 Noto Sans CJK SC）放在字体列表首位并设置 `axes.unicode_minus=False`；PDF 导出固定 `pdf.fonttype=42`、`svg.fonttype='none'`，因此 **PDF 内中文、英文与数学上下标均为 Adobe Illustrator 可编辑文本对象**（不是转曲路径）。数学上下标统一用 `$...$`（如 `$R^2$`、`$\log_{10}$`）。
+- **Studio 运行时与 R 脚本**：`app/`（含 `server.py`、`engine_bridge.py`、`runtime/`、`web/`），精修 R 脚本位于 `scripts/r_scripts/fig_<章>_<图>.R` 及清单 `scripts/r_scripts/manifest.json`（含 `verified_r: "4.3.0"`、`figsize_in` 推荐画布比例）。
 
 ---
 
-## 能力 1：绘制电子书中的所有图（208 图）
+## 1. 一键交互式小程序：sci-plot Studio（随 Skill 一并安装）
 
-### 快速路由
+Studio 是一个零重型依赖的本地网页工作台（后端 Python 标准库 HTTP 服务 + 前端原生 HTML/JS，随 Skill 文件夹自带，安装 Skill 即拥有）。
 
-- 用户说“画**图9.12**”“把**图7.8 和 图10.4**画出来” → 直接用图号调用。
-- 用户说“画书里的**火山图**”“画**森林图/生存曲线/桑基图**” → 先用 `search_figures('火山图')` 或 `book --list` 找到对应图号（同名图型在书中有多个变体时，可列出匹配项让用户挑，或把前几个变体都画出来展示）。
-- 完整 208 图号、图题、所属小节、原书页码（`PDF 页 = 印刷页 + 10`）、对应 `recipe_id`、原书 R 包与 geom → **按需查阅 `references/book-figures-index.md`**。
+### 启动方式
 
-### Python 调用
+- **Windows 双击**：双击 `<SKILL_DIR>/启动绘图工作台.bat`，自动启动服务并打开浏览器（默认 `http://127.0.0.1:8765`）。
+- **命令行（跨平台，推荐 Agent 后台启动）**：
+  ```bash
+  # Windows: py -3 "<SKILL_DIR>/start_studio.py"        （启动并自动开浏览器）
+  # Linux / macOS: python3 "<SKILL_DIR>/start_studio.py"
+  python "<SKILL_DIR>/start_studio.py" --port 8765 --no-browser   # 后台启动不自动弹浏览器，再把 URL 发给用户
+  ```
+  启动后用户在本机浏览器访问 `http://127.0.0.1:8765`。若 8765 端口被占用，换 `--port 8766` 等端口即可。
+
+### 三大功能页
+
+1. **数据智能绘图（给数据 → 推荐并画出所有适配图）**
+   - 左侧点击上传 CSV / TSV / TXT / Excel，或选择内置演示数据（如鸢尾花分组、差异表达火山、时间序列流图等），系统自动分析数据画像、检索当前数据结构可绘制的图型并**默认全选自动批量画出来**（带 `R` / `Python` 引擎徽标，流式上墙）。
+   - 左栏可勾选/取消勾选候选图型（或点「全选」「仅高分」），点击「▶ 绘制所有勾选的图」重新筛选。
+   - 右侧**配色卡实时切换**面板：64+ 精选色卡（分类 `CNS` / `期刊` / `色盲友好` / `Brewer`，支持关键词搜索），点击任意色卡，上方大图与已画好的图实时换色；下方可拖动**字号滑块**、输入**保存宽度和高度（英寸，附 mm 换算与期刊单栏/双栏/整版预设）**，实时重绘并一键导出 PDF + 600 dpi PNG（默认保存到系统桌面，也可指定文件夹）。
+
+2. **科研组图（多面板自由排版与导出）**
+   - 点「+ 添加子图」从不同数据或图型添加，或点「一键演示 2×2 组图」快速体验。
+   - 画布上直接**拖动卡片移动位置**、**拖动右下角手柄改该图尺寸**；右侧面板可对选中子图单独设置**宽度、高度、X/Y 坐标、字号、独立色卡、自定义序号文字**。
+   - 左上角**面板序号**：支持 `A, B, C`（大写）、`a, b, c`（小写）、`1, 2, 3`（数字）、`I, II, III`（罗马数字）或无序号，支持自定义前缀/后缀（如 `(A)`）、序号字号与加粗。
+   - 点击「⊞ 合成并导出 PDF + 600 dpi PNG」：后端用 PyMuPDF 将各子图的矢量 PDF 以 Form XObject 嵌入画布并以矢量文本对象写入序号，导出的 PDF **文字可编辑**，PNG 为严格 600 dpi 像素尺寸。
+
+3. **高级案例与图库**
+   - **精选高级图例**：15 个顶刊风格高级案例封面墙（个性化误差点图、多组别火山图、曼哈顿图、游泳图、山脊面积图、UpSet 维恩点图、多组 ANOVA、融合基因 Circos、Circos 基因热图、基因互作 Circos、模块互作网络、Mantel 复合热图、多分组相关热图、综合树状点阵热图、极坐标热图）。点击封面秒开预览；修改底部色卡/字号/宽高即实时调用本机 R 重绘；可直接导出 PDF + 600 dpi PNG。
+   - **教材 208 图**：按章节筛选或关键词搜索全部 208 个编号图，点击即用 R（优先）或 Python 引擎绘制。
+   - **画廊补充**：整合自 [r-graph-gallery.com](https://r-graph-gallery.com/)（含 `streamgraph` 等）与 [python-graph-gallery.com](https://python-graph-gallery.com/) 的 **261 个开源示例**，支持按图型族筛选、关键词搜索，点击即用对应 R 或 Python 代码出图。
+
+> Agent 可以代用户做程序化检查或批量操作：Studio 提供 HTTP JSON API（`/api/status`、`/api/palettes`、`/api/showcase`、`/api/book_figures`、`/api/gallery`、`/api/load_demo`、`/api/upload`、`/api/render_one`、`/api/render_batch`、`/api/compose`）。例如 `POST /api/render_one` 传 `{"source": {"type": "book", "fid": "10.1"}, "palette": "NPG", "font_size": 12, "width": 10, "height": 6.2, "engine": "auto"}`。
+
+---
+
+## 2. 能力 1：绘制电子书中的全部 208 个图（R 优先，Python 精修兜底）
+
+### 方式 A：Agent 直接用 R 脚本出图（R 存在时最贴近教材原版 ggplot2）
+
+教材每个图都有独立的自包含 R 脚本 `<SKILL_DIR>/scripts/r_scripts/fig_<X>_<Y>.R`（内置模拟数据，脚本首行 `# @figsize W H` 标注推荐画布比例），并附专属 Python 复刻函数（`scripts/sci_plot/book_overrides*.py`）。
+
+在 Agent 终端里推荐直接用 `dual_engine`（自动处理 R 环境检测、R 优先、失败回退 Python）：
 
 ```python
 import sys
 sys.path.insert(0, r"<SKILL_DIR>/scripts")
-from sci_plot import plot_book_figure, search_figures
+from sci_plot import dual_engine as DE, plot_book_figure, search_figures
 
-# 按图号（接受 '9.12' 或 '图9.12'）画图，自动输出 .pdf + .png
-res = plot_book_figure("图9.12", out="/path/to/out/fig9_12")
-print(res["files"])   # {'pdf': '.../fig9_12.pdf', 'png': '.../fig9_12.png'}
+# 查看本机引擎检测结果
+env = DE.detect_r_environment()
+print(env["message"])  # 如：检测到本机 R 4.3.0（D:\R-4.1.2\R-4.3.0\bin\Rscript.exe），默认优先使用 R 引擎绘图。
 
-# 按关键词查找书中有哪些图
-hits = search_figures("火山图")   # 每项含 fig_id, caption, recipe_id, book_page 等
+# 统一高层 Python 接口（默认 engine='auto' 自动 R 优先、无 R 或失败时回退 Python）：
+r = plot_book_figure("图10.4", out="/path/to/out/fig10_4", engine="auto")  # engine 可传 'auto' / 'r' / 'python'
+print(r["files"])
 
-# 批量画全部 208 图（或指定章节 chapters=[3, 9]）
-from sci_plot import draw_all_book_figures
-report = draw_all_book_figures("/path/to/all208", formats=("pdf", "png"), dpi=300)
+# 若需直接跑内置精修 R 脚本并用 Rscript 出图（返回 dict 含 ok, pdf, png, engine_used）：
+if env["r_available"]:
+    rr = DE.render_book_figure_r("10.4")
+
+# 按关键词查图号
+print(search_figures("火山图")[:3])
 ```
 
-### CLI 调用
+若用户希望直接执行 `scripts/r_scripts/fig_10_4.R` 得到原生 PDF，也可直接调用 Rscript（注意部分精修脚本依赖 ggplot2、patchwork、ggrepel、circlize、linkET、ComplexHeatmap、MetBrewer 等常见包）：
 
 ```bash
-# 查看全部图清单（可加 --chapter 9 过滤）
-python "<SKILL_DIR>/scripts/sci_plot_cli.py" book --list
+"D:\R-4.1.2\R-4.3.0\bin\Rscript.exe" -e "pdf('out_10_4.pdf', width=11, height=6.8); source('fig_10_4.R'); dev.off()"
+```
 
-# 按图号或关键词画一张/多张（--palette 支持 NPG, CNS01, okabe_ito 等别名）
-python "<SKILL_DIR>/scripts/sci_plot_cli.py" book --query 9.12 --out ./out
-python "<SKILL_DIR>/scripts/sci_plot_cli.py" book --query 图9.12 森林图 --palette CNS01 --out ./out
+### 方式 B：通过 `sci_plot` Python 接口 / CLI（自动双引擎）
+
+```python
+import sys
+sys.path.insert(0, r"<SKILL_DIR>/scripts")
+from sci_plot import plot_book_figure, draw_all_book_figures, plot_recipe
+
+# 按图号或关键词（接受 '9.12' 或 '图9.12'）
+res = plot_book_figure("图9.12", out="/path/to/out/fig9_12", palette="NPG", engine="auto")
 
 # 批量画指定章或全部 208 图
+rep = draw_all_book_figures("/path/to/all208", formats=("pdf", "png"), dpi=300)
+
+# 按配方函数名画
+res2 = plot_recipe("volcano_plot", data="my_data.csv", out="/path/to/vol", engine="auto")
+```
+
+CLI 命令：
+```bash
+python "<SKILL_DIR>/scripts/sci_plot_cli.py" book --list
+python "<SKILL_DIR>/scripts/sci_plot_cli.py" book --query 图9.12 森林图 --palette CNS01 --out ./out
 python "<SKILL_DIR>/scripts/sci_plot_cli.py" book --chapters 3,9 --out ./out_3_9
 python "<SKILL_DIR>/scripts/sci_plot_cli.py" book --all --out ./out_all208
 ```
 
-**书图绘制要点**：
-- **默认不在图内烧录“图X.Y 标题”**（符合期刊主图习惯）；用户明确要求带书图标题时传 `with_title=True`，自定义标题传 `title='自定义标题'`（`title=''` 强制无标题）。
-- **用户想用自己的数据画某书图版式**：`plot_book_figure('图9.12', data='my.csv', out=...)`；若列名不是默认的 `x`/`y`，显式传入对应列参数（`x='logFC', y='padj'` 等，见 `references/data-recommendation-guide.md` 第 5 节签名表）。
-- **按配方函数名或任意图型名直接画**：用 `sci_plot.plot_recipe('volcano_plot', data=..., x=..., y=..., out=...)`，或 CLI `recipe --query volcano_plot`。全部 170 个配方函数签名与对应书图见 `references/recipes-catalog.md`。
+**书图要点**：
+- 默认不在图内烧录“图 X.Y”标题（符合期刊习惯）；用户明确要求时传 `with_title=True` 或 `title='自定义标题'`。
+- 208 图号、图题、原书页码、对应 `recipe_id`、R 包与 geom 全表见 `references/book-figures-index.md`（按需查阅，不要一次性全读）。
 
 ---
 
-## 能力 2：给定数据 → 推荐可画的各类图 + 配色 → 真正画出来
+## 3. 能力 2：给定数据 → 推荐并画出适合的各类图（优先 R）
 
-用户上传 CSV / TSV / Excel / JSON 表格（或直接给 DataFrame / 列表数据）问“这数据能画什么图”“帮我画合适的图”“根据这份数据出几张图”时执行此工作流。
-
-### 标准流程
-
-1. **读取并画像**：`sci_plot.profile_data(data)` 识别每列类型、唯一值、极值与语义，识别 16+ 种结构模式（差异火山表、GWAS、森林/HR 表、生存随访表、配对测量、0/1 集合归属列、桑基/网络边表、层级列、三元比例、宽表达矩阵、普通分组分布与连续 XY 等）。
-2. **生成推荐方案**：每项包含图型（`recipe_id` + 中文名）、推荐理由、列映射、配色方案（hex + 理由 + CNS 出处）、对应书图参考与统计注意事项。
-3. **实画出图并生成报告**：`sci_plot.suggest_and_plot(...)` 将推荐结果**真正渲染为 PDF + PNG**（自动跳过在用户数据上不成立的候选并按分数回退补位；统计上真正合适的图少于 `top_k` 时**宁缺毋滥，绝不强行画不恰当的图**），并写出 `recommendation_report.md` 与 `recommendation_report.json`（含全部其它可选图型清单和一键调用参数）。
-4. **交付与展示**：向用户展示画好的 PNG 图片（**在豆包环境中通过 `<RichMediaCard>` 展示生成的 PNG 文件绝对路径**；其它 Agent 环境按其图片交付规范展示），并用清晰列表总结：每张图推荐画什么、列是怎么对应的、配色用了哪套色卡（hex）以及要注意的统计前提；把 PDF 和 Markdown 报告路径告知用户方便下载与二次编辑。
-
-### 代码与命令
+当用户上传数据或给 DataFrame 问“能画什么图 / 帮我画图”时，优先推荐用 **Studio（见第 1 节）**，让用户可以实时调色卡、字号、尺寸与拼图；若用户在对话中要求直接出图，执行以下 Python 工作流（`plot_recipe` 默认 R 优先、失败回退 Python）：
 
 ```python
 import sys
 sys.path.insert(0, r"<SKILL_DIR>/scripts")
-from sci_plot import suggest_plots, suggest_and_plot
+from sci_plot import suggest_plots, suggest_and_plot, plot_recipe
 
-# A. 一步到位：推荐 + 配色 + 实画出图 + 报告（默认工作流）
+# A. 推荐 + 配色 + 实画出图 + Markdown/JSON 报告（默认 engine='auto' 即 R 优先）
 rep = suggest_and_plot(
-    "用户数据.xlsx",                # 支持路径、DataFrame 或 dict；Excel 多表时用 sheet 参数
+    "用户数据.xlsx",                # 支持 CSV/TSV/Excel 路径、DataFrame 或 dict
     out_dir="/path/to/suggest_out",
     top_k=6,                        # 最多实画几张
-    palette=None,                   # 用户指定色板时填 'NPG' / 'CNS01' / hex列表；None 为智能逐图配色
-    colorblind_safe=False,          # True 时优先色盲安全配色（如 Okabe-Ito）
-    prefer=None,                    # 用户偏好方向提示，如 '分布比较'、'聚类热图'、'生存'
+    palette=None,                   # 用户指定色板如 'NPG' / 'CNS01'；None 为智能逐图配色
+    colorblind_safe=False,
+    # 内部 plot_recipe 默认 engine='auto'（R 优先，无 R 时自动 Python）
 )
 for item in rep["rendered_plots"]:
-    print(item["title_zh"], item["column_mapping"], item["palette"]["colors_hex"], item["files"])
-# rep['report_markdown'] 与 rep['report_json'] 为报告路径
+    print(item["title_zh"], item["column_mapping"], item.get("files"))
 
-# B. 用户明确说“先别画，只告诉我能画哪些图”时，只推荐不实画：
+# B. 只推荐不实画
 plans = suggest_plots("用户数据.csv", top_k=10)
+
+# C. 用户明确指定“用 A 列对 B 列画箱线图，按 C 分组”时直接 plot_recipe，不要用自动推荐覆盖用户指定
+r = plot_recipe("box_jitter", data="用户数据.csv", x="Group", y="Value", out="/path/to/box", engine="auto")
 ```
 
 ```bash
-python "<SKILL_DIR>/scripts/sci_plot_cli.py" suggest --data 用户数据.xlsx --sheet 0 --out ./suggest_out --top-k 6
-python "<SKILL_DIR>/scripts/sci_plot_cli.py" suggest --data 数据.csv --colorblind-safe --prefer "分布与聚类"
+python "<SKILL_DIR>/scripts/sci_plot_cli.py" suggest --data 用户数据.xlsx --out ./suggest_out --top-k 6
 ```
 
-### 重要边界规则（必须遵守）
-
-- **尊重用户的明确指定**：如果用户已经明确说了“用 A 列对 B 列画小提琴图，按 C 分组”，直接用 `plot_recipe` 按指定列参数画（见 `references/data-recommendation-guide.md` 第 5 节参数名表），不要拿自动推荐替换用户指定图型。
-- **遵守统计禁忌**：推荐引擎已内置保护（例如绝不拿“死亡状态”去对生存时间做 t 检验；不拿置信区间上下限做 PCA），向用户解释推荐理由时也应如实说明统计前提，不把关联说成因果、不把描述性分布说成组间预后差异。
-- **常见坑**：`density_plot` 分组模式传 `y=数值列, group=分组列`；`multi_volcano` 若 P 列名特殊可先确保 `padj` 列存在；韦恩图只适用于 2–3 集合，≥ 4 集合用 `upset_plot`（推荐引擎已自动分流）。
+**边界规则**：
+- 遵守统计前提与禁忌（如不把死亡状态当连续变量做 t 检验、韦恩图 2–3 组、≥4 组用 UpSet 等）；不把关联表述为因果。
+- 画完图后向用户交付 PNG 预览（在豆包环境用 `<RichMediaCard>` 展示本地绝对路径），并附上矢量 PDF 与报告路径。
+- 列参数映射详情见 `references/data-recommendation-guide.md` 与 `references/recipes-catalog.md`。
 
 ---
 
-## 能力 3：给出颜色搭配（色板库 + 36 套 CNS 色卡 + 色盲检查）
+## 4. 能力 3：颜色搭配（334+ 色板、36 套 CNS 色卡、色盲检查）
 
-用户问“给我推荐配色”“这几组数据用什么颜色好看”“来个 CNS 风格的色卡”“把这套色板画出来看看”时：
-
-### Python 接口
+用户问“配色 / 颜色搭配 / CNS 色卡 / 色盲友好配色”时：
 
 ```python
 import sys
 sys.path.insert(0, r"<SKILL_DIR>/scripts")
 from sci_plot import palettes as P
 
-# 1) 按分组数 + 数据类型推荐配色（返回颜色 hex、理由、色盲 ΔE 指标、出处链接等）
 recs = P.recommend_palettes(n_groups=4, data_type="categorical", colorblind_safe=False, top_k=5)
-# data_type 可选: 'categorical'（多组离散）、'pair'（两组对比）、'sequential'（顺序连续）、'diverging'（发散/正负）
-
-# 2) 直接取某个色板的 n 个颜色（自动处理 CIELAB MaxMin 最优子集，n 小于色板总长时选区分度最大的组合）
-hex_list = P.get_colors(4, "NPG")
-cns_hex = P.get_colors(5, "cns_01")                    # 也可用别名 'CNS01'
-div_hex = P.get_colors(5, "RdBu_r", kind="diverging")   # 发散色阶
-
-# 3) 检索 36 套 CNS 顶刊色卡（支持按领域如 '肿瘤'/'免疫'，或期刊 'Nature'/'Cell' 检索）
-cards = P.cns_cards(field_keyword="肿瘤")              # 不带参数返回全部 36 套
-card1 = P.get_cns_card("cns_01")                      # 单套详情（qualitative/pair/diverging/sequential + citation + url）
-
-# 4) 画色卡图（主色卡 + hex 标注 + 色盲模拟色带 + 质量指标）与 36 套总览图
-fig_card = P.draw_palette_card("cns_01", n=6)
-fig_gallery = P.draw_cns_gallery(n_cols=4)
-
-# 5) 色盲模拟与色差指标（Machado 2009 模拟 + WCAG 对比度）
-m = P.palette_metrics(["#E64B35", "#4DBBD5"])
-cb_sim = P.simulate_colorblind(["#E64B35", "#4DBBD5"]) # 返回 deuter / protan / tritan 模拟色值
+hex_list = P.get_colors(4, "NPG")          # NPG, AAAS, Lancet, JAMA, NEJM, Okabe-Ito, Set2, RdBu_r ...
+cns_hex = P.get_colors(5, "CNS01")         # 36 套 CNS 顶刊文献色卡（cns_01..cns_36）
+cards = P.cns_cards(field_keyword="肿瘤")  # 检索 CNS 文献配色
+m = P.palette_metrics(["#E64B35", "#4DBBD5"])  # 色差 ΔE / 对比度
+cb = P.simulate_colorblind(["#E64B35", "#4DBBD5"])  # 色盲模拟
+fig = P.draw_palette_card("cns_01", n=6)   # 画色卡图
+fig_all = P.draw_cns_gallery(n_cols=4)     # 36 套总览
 ```
 
-### CLI 命令
+CLI：`python "<SKILL_DIR>/scripts/sci_plot_cli.py" palette --n 4 --type categorical --save-cards --out ./palette_out`（更多参数见 `references/palettes-and-cns.md`）。
 
-```bash
-# 推荐 n 组配色（可加 --colorblind 只看色盲安全，--type pair/sequential/diverging）
-python "<SKILL_DIR>/scripts/sci_plot_cli.py" palette --n 4 --type categorical --save-cards --out ./palette_out
-
-# 画指定色板的详情色卡（含 hex 和色盲模拟色带）
-python "<SKILL_DIR>/scripts/sci_plot_cli.py" palette --card CNS01 --out ./palette_out
-
-# 画 36 套 CNS 色卡总览图
-python "<SKILL_DIR>/scripts/sci_plot_cli.py" palette --cns-gallery --out ./palette_out
-
-# 查询 CNS 色卡信息 / 列出全部色板
-python "<SKILL_DIR>/scripts/sci_plot_cli.py" palette --cns --query Nature
-python "<SKILL_DIR>/scripts/sci_plot_cli.py" palette --list --family ggsci
-```
-
-### 配色建议要点
-
-- 画色卡图给用户看时，把 PNG 一并展示出来（比只发一串 hex 直观得多），并附上每套色卡的 hex 列表、适用图型说明、色盲友好情况以及文献出处（`citation` 和公众号原文链接）。
-- **CNS 色卡说明**：`cns_01`–`cns_36` 提取自公众号「CNS摸鱼办」《高分文章配色指南》对近年 Nature / Science / Cell 论文的配色拆解，36 篇原文链接全部保存在 `palettes.json` 中（无需重新爬取网页）。
-- 色板库家族说明、334 套色板分类与 **36 套 CNS 色卡完整 hex/文献/链接清单** → 查阅 `references/palettes-and-cns.md`。
+交付配色建议时，把色卡 PNG 展示给用户，并列出 hex 值、适用场景（离散分组/两组对比/连续顺序/正负发散）、色盲友好性与出处说明。
 
 ---
 
-## 可选扩展：R/ggplot2 脚本导出与 MCP 工具服务
+## 5. 画廊补充代码资源（r-graph-gallery / python-graph-gallery）
 
-### R/ggplot2 桥接（用户需要 R 代码或在 RStudio 里复现时）
+- 索引文件：`<SKILL_DIR>/assets/gallery/gallery_index.json`（261 项，含标题、图型族、`family`、`slug`、R 或 Python 代码字符串、来源 URL、数据 CSV 路径）。
+- 数据目录：`<SKILL_DIR>/assets/gallery/data/`（从开源仓库缓存的示例 CSV）。
+- 当用户给出 R Graph Gallery 或 Python Graph Gallery 链接（如 `https://r-graph-gallery.com/streamgraph.html`）或问某种画廊图型时：
+  1. 先在 `gallery_index.json` 中按 `slug` / `family` / `title` 检索匹配项；
+  2. 提取其中的 `code`（或 R 代码片段），在 Studio 中以 `{"type": "r_code", "code": ...}` 或 `{"type": "py_code", "code": ...}` 渲染（R 代码优先走 R），或用 Python `exec` 本地运行 matplotlib 代码；
+  3. 若在 Studio 画廊补充页展示，直接点击条目即可实时执行 R / Python 画廊代码并导出 PDF 与 PNG。
+- 在线网页新增代码若本地索引未收录，可用浏览器工具读取网页源码块后执行；不要向用户声称无法运行的第三方依赖代码已实跑成功（画廊代码在执行后若缺特定第三方包，可 `pip install` 对应 Python 包或用 R 安装相应 R 包后重试）。
+
+---
+
+## 6. 可选：导出 R/ggplot2 脚本包与 MCP 服务
 
 ```bash
-# 导出 plot_data.csv（标准英文列名，与用户原列的映射见脚本注释）+ 自包含 .R 脚本
+# 导出标准化 CSV + 自包含 .R 脚本（若本机有 Rscript 加 --run-r 可直接跑原生 ggplot2 出 PDF）
 python "<SKILL_DIR>/scripts/sci_plot_cli.py" r-export --target box_basic --data my.csv --x Group --y Value --out ./r_bundle
-python "<SKILL_DIR>/scripts/sci_plot_cli.py" r-export --target 图9.12 --out ./r_book912
-
-# 若系统装有 Rscript，加 --run-r 直接用原生 ggplot2 生成 PDF
-python "<SKILL_DIR>/scripts/sci_plot_cli.py" r-export --target volcano_plot --out ./r_vol --run-r
+python "<SKILL_DIR>/scripts/sci_plot_cli.py" r-export --target 图9.12 --out ./r_book912 --run-r
 ```
 
-- 脚本内颜色已写成 hex 向量（不强制安装 ggsci/RColorBrewer），语法兼容 `ggplot2 >= 3.3`；`.R` 和 `.csv` 放同一文件夹后在 RStudio 点 `Source` 即可运行。
-- **本机没有 `Rscript` 时自动优雅降级**：照常生成 `.R` 和 `.csv` 并给出中文提示，不报错、不影响任何 Python 功能。
-- 详细支持模板清单、原书 R 包/geom 索引与版权边界说明 → 查阅 `references/r-ggplot2-bridge.md`。
-
-### MCP 服务（可选，供支持 MCP 的客户端挂载）
-
-`scripts/sci_plot_mcp.py` 提供 stdio MCP server（暴露书图绘制、配方绘图、数据推荐实画、配色推荐、画色卡 5 个工具）。需先 `pip install mcp`；未安装 `mcp` 包时运行它会打印安装提示并退出，不影响 Skill 其它功能。配置示例：
-
-```json
-{
-  "mcpServers": {
-    "sci-plot": {
-      "command": "python",
-      "args": ["<SKILL_DIR>/scripts/sci_plot_mcp.py"]
-    }
-  }
-}
-```
+MCP stdio server：`scripts/sci_plot_mcp.py`（需 `pip install mcp`），配置见原有用法：
+`{"mcpServers": {"sci-plot": {"command": "python", "args": ["<SKILL_DIR>/scripts/sci_plot_mcp.py"]}}}`。
 
 ---
 
-## 通用质量规则与参考资料索引
+## 参考资料索引（按需读取）
 
-1. **先跑通再交付**：每次生成图后确认 PDF/PNG 文件真实存在且非 0 字节；向用户交付时展示 PNG 预览，并给出可编辑矢量 PDF（方便用户在 Adobe Illustrator 中改字排版）。
-2. **不改动用户原数据**：`plot_recipe` 与 `suggest_and_plot` 内部已对用户 DataFrame 做 `.copy()` 保护；写中间汇总表（如 Top N 子集、宽转长结果）时写入输出子目录，绝不覆盖用户输入文件。
-3. **复杂改图先确认方案**：用户要求调整已有图件的配色/版式且涉及多处定制时，先用 3–5 行简明列出修改要点，确认或直接按最小必要原则修改；保持用户指定的图例位置、分组顺序和坐标轴范围，不擅自删除用户指定的元素。
-4. **版权与数据安全**：本 Skill 为独立编写的软件工具；不要把用户本地源书 PDF、公众号抓取 HTML 或用户未公开的实验数据上传到公开仓库或第三方网络。
-5. **参考资料索引（按需读取，不要一次性全读）**：
-   - `references/book-figures-index.md`：208 幅书图完整索引（图号/图题/小节/页码/recipe_id/原书 R 包与 geom），以及按图号/关键词批量调用方法。**画书图找不到图号或需定位原书页码时读**。
-   - `references/recipes-catalog.md`：170 个绘图函数的参数列表、功能说明与对应书图编号。**需要手动调用或调整某个配方的具体参数名时读**。
-   - `references/data-recommendation-guide.md`：数据推荐引擎识别的数据结构表、统计禁忌规则、`plot_recipe` 各图型精确列参数签名表与手动覆盖方法。**用户指定列名/图型或自动推荐不符合预期时读**。
-   - `references/palettes-and-cns.md`：334 套色板家族指南、色盲 ΔE 指标解释、36 套 CNS 色卡完整 hex/pair/diverging/sequential 色阶与文献出处链接。**做配色方案或需要引用色卡来源时读**。
-   - `references/r-ggplot2-bridge.md`：R 桥接工作机制、支持原生 ggplot2 模板清单、无 R 环境降级说明与版权说明。**用户要 R 代码/ggplot2 脚本或问与原书 R 代码的关系时读**。
+- `references/book-figures-index.md`：208 幅书图索引（图号/图题/小节/页码/recipe_id/R 包与 geom）。
+- `references/recipes-catalog.md`：170 个绘图配方函数签名、功能说明与对应书图。
+- `references/data-recommendation-guide.md`：数据画像结构表、列参数映射、统计禁忌与手动覆盖方法。
+- `references/palettes-and-cns.md`：色板家族指南、色盲指标解释、36 套 CNS 色卡 hex 与文献出处。
+- `references/r-ggplot2-bridge.md`：R 桥接模板、无 R 降级逻辑与版权边界说明。

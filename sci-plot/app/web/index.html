@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>sci-plot Studio · 科研绘图与组图工作台</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark"><span></span><span></span><span></span></div>
+      <div class="brand-text">
+        <div class="brand-title">sci-plot <span>Studio</span></div>
+        <div class="brand-sub">科研绘图 · 配色 · 组图工作台</div>
+      </div>
+    </div>
+
+    <nav class="main-tabs">
+      <button class="main-tab active" data-tab="data">
+        <span class="tab-icon">▦</span> 数据智能绘图
+      </button>
+      <button class="main-tab" data-tab="compose">
+        <span class="tab-icon">⊞</span> 科研组图
+        <span class="count-pill" id="panelCountPill" style="display:none">0</span>
+      </button>
+      <button class="main-tab" data-tab="gallery">
+        <span class="tab-icon">✦</span> 高级案例与图库
+      </button>
+    </nav>
+
+    <div class="engine-pill-wrap" id="engineStatusWrap" title="引擎策略：有 R 优先用 R，无 R 或 R 失败回退 Python">
+      <span class="status-dot" id="engineDot"></span>
+      <select id="globalEngineSelect" class="engine-select">
+        <option value="auto">自动引擎（R 优先）</option>
+        <option value="r">强制使用 R</option>
+        <option value="python">强制使用 Python</option>
+      </select>
+    </div>
+  </header>
+
+  <!-- TAB 1: Data -> Recommend all & draw + live controls -->
+  <main id="view-data" class="tab-view active">
+    <div class="three-col">
+      <!-- Left: Dataset & candidate plots -->
+      <aside class="left-pane card-scroll">
+        <section class="panel-section">
+          <h3 class="sec-title">1. 输入数据</h3>
+          <label class="dropzone" id="dropzone">
+            <input type="file" id="fileInput" accept=".csv,.tsv,.txt,.xlsx,.xls" hidden />
+            <div class="dz-icon">⇪</div>
+            <div class="dz-main">点击或拖拽上传数据</div>
+            <div class="dz-sub">支持 CSV / TSV / TXT / Excel (.xlsx)</div>
+          </label>
+          <div class="field-row" style="margin-top:10px">
+            <select id="demoSelect" class="input-sm flex1">
+              <option value="">或选择内置演示数据…</option>
+            </select>
+            <button class="btn btn-primary btn-sm" id="loadDemoBtn">加载</button>
+          </div>
+        </section>
+
+        <section class="panel-section" id="dataSummarySec" style="display:none">
+          <div class="summary-head">
+            <span id="dataSummaryName" class="data-name"></span>
+          </div>
+          <div class="stat-chips">
+            <span class="chip"><b id="statRows">0</b> 行</span>
+            <span class="chip"><b id="statCols">0</b> 列</span>
+            <span class="chip chip-blue" id="statNumCols">0 数值列</span>
+          </div>
+          <details class="data-preview-details">
+            <summary>查看数据预览与列类型</summary>
+            <div class="table-wrap"><table class="mini-table" id="dataPreviewTable"></table></div>
+          </details>
+        </section>
+
+        <section class="panel-section" id="candidateSec" style="display:none">
+          <div class="sec-title-row">
+            <h3 class="sec-title" style="margin:0">2. 可绘制的图型</h3>
+            <span class="badge-soft" id="candCountBadge">0</span>
+          </div>
+          <p class="muted-tip">根据数据结构已匹配以下所有适用图型，勾选后一键全部绘制。</p>
+          <div class="row-gap">
+            <button class="btn btn-xs btn-ghost" id="selectAllCand">全选</button>
+            <button class="btn btn-xs btn-ghost" id="selectTopCand">仅高分</button>
+            <button class="btn btn-xs btn-ghost" id="selectNoneCand">清空</button>
+          </div>
+          <div class="cand-list" id="candidateList"></div>
+          <button class="btn btn-primary btn-block" id="drawSelectedBtn" style="margin-top:10px">
+            ▶ 绘制所有勾选的图
+          </button>
+        </section>
+      </aside>
+
+      <!-- Center: Main preview + generated figure cards -->
+      <section class="center-pane">
+        <div class="center-toolbar">
+          <div class="view-switch">
+            <button class="vsw-btn active" data-cview="split">大图 + 图集</button>
+            <button class="vsw-btn" data-cview="grid">全部图集网格</button>
+          </div>
+          <div class="status-text" id="batchStatusText">请选择数据或加载演示数据开始绘图</div>
+          <button class="btn btn-sm btn-ghost" id="batchExportBtn" title="将全部已画好的图批量导出到文件夹">⇩ 批量导出已画好的图</button>
+        </div>
+
+        <div class="center-scroll" id="centerScroll">
+          <!-- Main preview card -->
+          <div class="hero-preview card" id="heroCard" style="display:none">
+            <div class="hero-head">
+              <div class="hero-title-wrap">
+                <span class="hero-name" id="heroName">-</span>
+                <span class="engine-badge" id="heroEngineBadge">R</span>
+                <span class="muted-badge" id="heroDimBadge">7.0 × 5.5 in</span>
+              </div>
+              <div class="row-gap">
+                <button class="btn btn-xs btn-ghost" id="addHeroToCompose">⊞ 加入组图</button>
+                <button class="btn btn-xs btn-ghost" id="zoomHeroBtn">⤢ 放大</button>
+              </div>
+            </div>
+            <div class="hero-canvas-box" id="heroCanvasBox">
+              <img id="heroImg" alt="当前图预览" />
+              <div class="loading-overlay" id="heroLoading" style="display:none">
+                <div class="spinner"></div>
+                <div class="loading-text" id="heroLoadingText">正在用 R 绘制…</div>
+              </div>
+              <div class="error-overlay" id="heroError" style="display:none"></div>
+            </div>
+            <div class="hero-foot">
+              <div class="export-inline">
+                <input type="text" id="heroExportName" class="input-sm" value="sci_plot_figure" title="文件名" />
+                <input type="text" id="heroExportDir" class="input-sm dir-input" title="保存目录（默认桌面）" />
+              </div>
+              <div class="row-gap">
+                <button class="btn btn-sm btn-outline" id="exportPdfBtn">导出矢量 PDF</button>
+                <button class="btn btn-sm btn-outline" id="exportPngBtn">导出 600 dpi PNG</button>
+                <button class="btn btn-sm btn-primary" id="exportBothBtn">一键导出 PDF + PNG</button>
+                <a class="btn btn-sm btn-ghost" id="heroPdfLink" href="#" target="_blank" style="display:none">打开矢量PDF</a>
+                <a class="btn btn-sm btn-ghost" id="downloadPdfLink" href="#" target="_blank">下载</a>
+              </div>
+            </div>
+            <div class="export-feedback" id="exportFeedback" style="display:none"></div>
+          </div>
+
+          <!-- Empty state -->
+          <div class="empty-state card" id="emptyDataState">
+            <div class="empty-illustration">
+              <div class="mini-bar b1"></div><div class="mini-bar b2"></div><div class="mini-bar b3"></div><div class="mini-bar b4"></div>
+            </div>
+            <h3>给一份数据，画出所有适合的图</h3>
+            <p>上传 CSV / Excel，或点击左侧「加载」一个内置演示数据。<br/>系统会自动检索数据可绘制的图型并全部画出来，支持实时换配色卡、调字号、改宽高。</p>
+            <div class="quick-demo-row">
+              <button class="btn btn-outline btn-sm quick-demo-btn" data-key="demo_iris">演示：鸢尾花分组数据</button>
+              <button class="btn btn-outline btn-sm quick-demo-btn" data-key="demo_de">演示：差异表达火山数据</button>
+              <button class="btn btn-outline btn-sm quick-demo-btn" data-key="demo_timeseries">演示：时间序列 / 流图</button>
+            </div>
+          </div>
+
+          <!-- Generated figures gallery -->
+          <div class="figures-grid" id="figuresGrid"></div>
+        </div>
+      </section>
+
+      <!-- Right: Real-time style controls -->
+      <aside class="right-pane card-scroll">
+        <section class="panel-section">
+          <h3 class="sec-title">配色卡实时切换</h3>
+          <div class="palette-current">
+            <div class="palette-strip lg" id="currentPaletteStrip"></div>
+            <div class="palette-name-row">
+              <span id="currentPaletteName">NPG</span>
+              <span class="muted-txt">点击任意色卡立即变图</span>
+            </div>
+          </div>
+          <input type="text" id="paletteSearch" class="input-sm full-w" placeholder="搜索色卡：NPG, CNS01, Okabe, viridis…" />
+          <div class="cat-tabs" id="paletteCatTabs">
+            <button class="cat-tab active" data-pcat="全部">全部</button>
+            <button class="cat-tab" data-pcat="CNS 期刊色卡">CNS</button>
+            <button class="cat-tab" data-pcat="经典期刊">期刊</button>
+            <button class="cat-tab" data-pcat="色盲友好">色盲友好</button>
+            <button class="cat-tab" data-pcat="RColorBrewer / Viridis">Brewer</button>
+          </div>
+          <div class="palette-list" id="paletteList"></div>
+        </section>
+
+        <section class="panel-section">
+          <h3 class="sec-title">字号大小</h3>
+          <div class="slider-row">
+            <input type="range" id="fontSizeSlider" min="6" max="28" step="0.5" value="11" />
+            <div class="num-unit"><input type="number" id="fontSizeNum" min="5" max="40" step="0.5" value="11" /> pt</div>
+          </div>
+          <div class="hint-line">图中标题、坐标轴刻度、图例文字同步缩放</div>
+        </section>
+
+        <section class="panel-section">
+          <h3 class="sec-title">图片尺寸（宽 × 高）</h3>
+          <div class="dim-grid">
+            <div class="dim-box">
+              <label>宽度</label>
+              <div class="num-unit lg"><input type="number" id="widthNum" min="1.5" max="20" step="0.1" value="7.0" /><span>in</span></div>
+            </div>
+            <div class="dim-box">
+              <label>高度</label>
+              <div class="num-unit lg"><input type="number" id="heightNum" min="1.5" max="20" step="0.1" value="5.5" /><span>in</span></div>
+            </div>
+          </div>
+          <div class="dim-cm-row" id="dimCmText">17.8 cm × 14.0 cm</div>
+          <label class="checkbox-line"><input type="checkbox" id="lockAspect" /> 锁定宽高比</label>
+          <div class="preset-title">期刊常用尺寸预设</div>
+          <div class="preset-btns">
+            <button class="btn btn-xs btn-soft size-preset" data-w="3.5" data-h="2.75">单栏 89×70mm</button>
+            <button class="btn btn-xs btn-soft size-preset" data-w="3.5" data-h="3.5">方形 89×89mm</button>
+            <button class="btn btn-xs btn-soft size-preset" data-w="4.72" data-h="3.54">1.5栏 120×90mm</button>
+            <button class="btn btn-xs btn-soft size-preset" data-w="7.09" data-h="4.72">双栏 180×120mm</button>
+            <button class="btn btn-xs btn-soft size-preset" data-w="7.09" data-h="6.5">整版 180×165mm</button>
+            <button class="btn btn-xs btn-soft size-preset" data-w="8.0" data-h="6.0">自定义 8×6in</button>
+          </div>
+          <button class="btn btn-sm btn-primary btn-block" id="applySizeBtn" style="margin-top:10px">应用到当前图</button>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <!-- TAB 2: Scientific figure composition -->
+  <main id="view-compose" class="tab-view">
+    <div class="compose-layout">
+      <div class="compose-main">
+        <!-- Composer toolbar -->
+        <div class="compose-toolbar card">
+          <div class="row-gap wrap">
+            <button class="btn btn-sm btn-primary" id="openAddPanelModal">+ 添加子图</button>
+            <button class="btn btn-sm btn-outline" id="demo2x2Btn">一键演示 2×2 组图</button>
+            <div class="sep-v"></div>
+            <label class="inline-label">画布宽 <input type="number" id="canvasWIn" class="input-xs" value="12" step="0.5" min="4" max="40" /> in</label>
+            <label class="inline-label">画布高 <input type="number" id="canvasHIn" class="input-xs" value="9" step="0.5" min="3" max="40" /> in</label>
+            <label class="inline-label">缩放 <input type="range" id="canvasZoom" min="40" max="130" value="80" style="width:70px" vertical-align="middle" /> <span id="zoomText">80%</span></label>
+            <label class="checkbox-line" style="margin:0"><input type="checkbox" id="snapGrid" checked /> 网格吸附</label>
+          </div>
+        </div>
+
+        <div class="canvas-stage" id="canvasStage">
+          <div class="canvas-ruler-corner">1 inch</div>
+          <div class="compose-canvas" id="composeCanvas">
+            <div class="canvas-empty-hint" id="composeEmptyHint">点击左上角「+ 添加子图」或「一键演示 2×2 组图」<br/>拖动卡片移动位置 · 拖动右下角手柄改尺寸 · 右侧单独改宽高与字号</div>
+            <!-- Panels rendered dynamically -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Composer right panel -->
+      <aside class="right-pane card-scroll">
+        <section class="panel-section" id="selectedPanelSec">
+          <h3 class="sec-title">选中子图独立属性</h3>
+          <div id="noPanelSelectedTip" class="muted-tip">在画布上点击任意子图卡片即可单独调整它的参数。</div>
+          <div id="panelPropsBody" style="display:none">
+            <div class="selected-panel-name" id="selPanelName">-</div>
+            <div class="dim-grid">
+              <div class="dim-box">
+                <label>子图宽 (in)</label>
+                <div class="num-unit lg"><input type="number" id="selPanelW" min="1" max="30" step="0.1" /></div>
+              </div>
+              <div class="dim-box">
+                <label>子图高 (in)</label>
+                <div class="num-unit lg"><input type="number" id="selPanelH" min="1" max="30" step="0.1" /></div>
+              </div>
+            </div>
+            <div class="field-pair">
+              <label>X 坐标 (in)</label>
+              <input type="number" id="selPanelX" class="input-sm" min="0" step="0.05" />
+            </div>
+            <div class="field-pair">
+              <label>Y 坐标 (in)</label>
+              <input type="number" id="selPanelY" class="input-sm" min="0" step="0.05" />
+            </div>
+            <div class="field-pair">
+              <label>该子图字号 (pt)</label>
+              <input type="number" id="selPanelFont" class="input-sm" min="5" max="36" step="0.5" value="11" />
+            </div>
+            <div class="field-pair">
+              <label>独立配色卡</label>
+              <select id="selPanelPalette" class="input-sm"></select>
+            </div>
+            <div class="field-pair">
+              <label>自定义序号文字</label>
+              <input type="text" id="selPanelLabelText" class="input-sm" placeholder="留空则按全局序号规则" />
+            </div>
+            <div class="row-gap" style="margin-top:8px">
+              <button class="btn btn-xs btn-soft" id="applyPanelFontBtn">更新该图字号样式</button>
+              <button class="btn btn-xs btn-danger-ghost" id="removeSelPanelBtn">移除子图</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel-section">
+          <h3 class="sec-title">面板序号（左上角）</h3>
+          <div class="label-style-grid">
+            <label class="label-opt"><input type="radio" name="labelStyle" value="upper" checked /> <span>A, B, C</span></label>
+            <label class="label-opt"><input type="radio" name="labelStyle" value="lower" /> <span>a, b, c</span></label>
+            <label class="label-opt"><input type="radio" name="labelStyle" value="number" /> <span>1, 2, 3</span></label>
+            <label class="label-opt"><input type="radio" name="labelStyle" value="roman" /> <span>I, II, III</span></label>
+            <label class="label-opt"><input type="radio" name="labelStyle" value="none" /> <span>无序号</span></label>
+          </div>
+          <div class="field-pair-3">
+            <label>前缀</label>
+            <input type="text" id="labelPrefix" class="input-xs" placeholder="如 (" />
+            <label style="margin-left:8px">后缀</label>
+            <input type="text" id="labelSuffix" class="input-xs" placeholder="如 )" />
+          </div>
+          <div class="field-pair">
+            <label>序号字号 (pt)</label>
+            <input type="number" id="labelFontSize" class="input-sm" min="8" max="48" value="16" />
+          </div>
+          <label class="checkbox-line"><input type="checkbox" id="labelBold" checked /> 序号加粗显示</label>
+          <div class="hint-line">预览卡片左上角实时显示序号位置与样式</div>
+        </section>
+
+        <section class="panel-section">
+          <h3 class="sec-title">导出可编辑矢量图与高清图</h3>
+          <div class="field-col">
+            <label class="mini-label">文件名（不含后缀）</label>
+            <input type="text" id="composeBaseName" class="input-sm full-w" value="Figure_Composite" />
+            <label class="mini-label">保存文件夹</label>
+            <input type="text" id="composeSaveDir" class="input-sm full-w" value="" placeholder="默认保存到桌面" />
+          </div>
+          <button class="btn btn-primary btn-block" id="composeExportBtn" style="margin-top:12px">⊞ 合成并导出 PDF + 600 dpi PNG</button>
+          <div class="export-feedback" id="composeExportFeedback" style="display:none; margin-top:10px"></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <!-- TAB 3: Advanced showcase + book figures + online gallery -->
+  <main id="view-gallery" class="tab-view">
+    <div class="gallery-layout">
+      <aside class="left-pane card-scroll">
+        <div class="sub-tabs">
+          <button class="sub-tab active" data-gtab="featured">精选高级图例</button>
+          <button class="sub-tab" data-gtab="book">教材 208 图</button>
+          <button class="sub-tab" data-gtab="online">画廊补充</button>
+        </div>
+        <div id="gtab-featured" class="gtab-pane active">
+          <p class="muted-tip">精选期刊热门高级图型。点击任意卡片立即在右侧渲染，并支持实时切换色卡、字号与尺寸，或送入科研组图。</p>
+          <div class="showcase-list" id="featuredList"></div>
+        </div>
+        <div id="gtab-book" class="gtab-pane">
+          <div class="row-gap" style="margin-bottom:8px">
+            <select id="bookChapterFilter" class="input-sm">
+              <option value="">全部章节</option>
+              <option value="3">第3章 图表美学</option>
+              <option value="4">第4章 散点与气泡</option>
+              <option value="5">第5章 配色与艺术</option>
+              <option value="6">第6章 箱线/小提琴</option>
+              <option value="7">第7章 柱形/森林/生存</option>
+              <option value="8">第8章 折线/面积/热图</option>
+              <option value="9">第9章 进阶统计图</option>
+              <option value="10">第10章 复合与特化图</option>
+            </select>
+            <input type="text" id="bookSearchInput" class="input-sm flex1" placeholder="搜图号或标题…" />
+          </div>
+          <div class="book-list" id="bookList"></div>
+        </div>
+        <div id="gtab-online" class="gtab-pane">
+          <div class="row-gap" style="margin-bottom:8px">
+            <select id="onlineFamilyFilter" class="input-sm"><option value="">全部图型家族</option></select>
+            <input type="text" id="onlineSearchInput" class="input-sm flex1" placeholder="搜 streamgraph / sankey…" />
+          </div>
+          <p class="muted-tip">整合自 r-graph-gallery.com 与 python-graph-gallery.com 的开源绘图示例（已在本地实跑验证）。</p>
+          <div class="book-list" id="onlineList"></div>
+        </div>
+      </aside>
+
+      <section class="gallery-stage">
+        <div class="gallery-preview-card card">
+          <div class="hero-head">
+            <div class="hero-title-wrap">
+              <span class="hero-name" id="galHeroName">点击左侧任意图型开始预览</span>
+              <span class="engine-badge" id="galHeroEngine">R</span>
+            </div>
+            <div class="row-gap">
+              <button class="btn btn-xs btn-outline" id="viewCodeBtn" style="display:none">&lt;/&gt; 查看绘图代码</button>
+              <button class="btn btn-xs btn-ghost" id="galAddCompose">⊞ 送入科研组图</button>
+            </div>
+          </div>
+          <div class="gallery-canvas-box" id="galCanvasBox">
+            <div class="empty-state-small" id="galEmptyHint">选择一个图型，马上用本机 R（优先）或 Python 绘制</div>
+            <img id="galHeroImg" alt="" style="display:none" />
+            <div class="loading-overlay" id="galLoading" style="display:none">
+              <div class="spinner"></div>
+              <div class="loading-text" id="galLoadingText">正在绘制…</div>
+            </div>
+            <div class="error-overlay" id="galError" style="display:none"></div>
+          </div>
+          <div class="gallery-controls-bar">
+            <div class="ctrl-inline">
+              <label>色卡</label>
+              <select id="galPaletteSelect" class="input-sm"></select>
+            </div>
+            <div class="ctrl-inline">
+              <label>字号</label>
+              <input type="range" id="galFontSlider" min="6" max="24" value="11" style="width:80px" />
+              <span id="galFontText">11pt</span>
+            </div>
+            <div class="ctrl-inline">
+              <label>宽</label>
+              <input type="number" id="galWidthIn" class="input-xs" value="7.0" step="0.5" />
+              <label>高</label>
+              <input type="number" id="galHeightIn" class="input-xs" value="5.5" step="0.5" />
+              <button class="btn btn-xs btn-soft" id="galApplyDimBtn">应用</button>
+            </div>
+            <div class="row-gap">
+              <button class="btn btn-sm btn-primary" id="galExportBoth">导出 PDF + PNG</button>
+              <a id="galPdfLink" class="btn btn-sm btn-ghost" href="#" target="_blank" style="display:none">打开矢量PDF</a>
+            </div>
+          </div>
+          <pre class="code-viewer" id="galCodeBox" style="display:none"></pre>
+          <div class="export-feedback" id="galExportFeedback" style="display:none"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Add panel modal -->
+  <div class="modal-backdrop" id="addPanelModal" style="display:none">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>添加子图到组图面板</h3>
+        <button class="close-btn" id="closeAddPanelModal">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="add-source-tabs">
+          <button class="btn btn-xs btn-soft active" data-addsrc="fromdrawn">从已画出的图选择</button>
+          <button class="btn btn-xs btn-soft" data-addsrc="fromfeatured">从精选高级图选择</button>
+          <button class="btn btn-xs btn-soft" data-addsrc="fromrecipe">常用图型快速添加</button>
+        </div>
+        <div id="addPanelList" class="add-panel-list"></div>
+      </div>
+      <div class="modal-foot">
+        <span class="muted-tip">可多选，选中的图将自动依次排入画布</span>
+        <button class="btn btn-primary btn-sm" id="confirmAddPanelsBtn">添加选中的子图</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image lightbox -->
+  <div class="lightbox" id="lightbox" style="display:none">
+    <div class="lightbox-close" id="closeLightbox">×</div>
+    <img id="lightboxImg" alt="放大预览" />
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -195,7 +195,8 @@ def _resolve_out_paths(out, formats, fig) -> Dict[str, str]:
 
 def plot_recipe(recipe: str, data=None, out=None, formats: Optional[Sequence[str]] = None, dpi: int = 300,
                 palette=None, title=None, close: bool = True, return_fig: bool = True,
-                fill_defaults: Optional[bool] = None, **kwargs) -> Dict[str, Any]:
+                fill_defaults: Optional[bool] = None, engine: str = "auto", font_size: Optional[float] = None,
+                figsize: Optional[Tuple[float, float]] = None, **kwargs) -> Dict[str, Any]:
     """Plot any registered recipe with optional user data, saving vector PDF (editable text) + PNG.
 
     Parameters:
@@ -210,9 +211,42 @@ def plot_recipe(recipe: str, data=None, out=None, formats: Optional[Sequence[str
     """
     fn = registry.get_recipe(recipe)
     rid = fn.__name__
+
+    # Dual-engine R-first policy (default engine='auto'): use R/ggplot2 when available, fall back to Python on absence/failure
+    if engine in ("auto", "r"):
+        try:
+            from . import dual_engine as DE
+            env_info = DE.detect_r_environment()
+            if env_info["r_available"]:
+                fs_use = tuple(figsize) if figsize else (7.0, 5.2)
+                # Pop internal-only kwargs (size etc handled by r_bridge or ignored)
+                r_kwargs = {k: v for k, v in kwargs.items() if not k.startswith("_")}
+                r_res = DE.render_recipe_r(rid, data=data, kwargs=r_kwargs, palette=palette, font_size=font_size, figsize=fs_use, dpi=dpi)
+                if r_res.get("ok"):
+                    # If title requested and non-empty, we can skip burning title or keep default; keep R native clean
+                    files = DE.save_fig_files(r_res, out, formats=formats or ("pdf", "png"), dpi=dpi)
+                    info = registry.recipe_info(rid)
+                    return {
+                        "recipe_id": rid, "figure": None, "files": files, "applied_kwargs": r_kwargs,
+                        "family": info["family"], "palette": {"name": palette} if palette else None,
+                        "engine_used": "R", "r_version": r_res.get("r_version"),
+                        "r_script_used": r_res.get("r_script_used"),
+                    }
+                if engine == "r":
+                    raise RuntimeError(f"R engine requested but failed for recipe {rid}: {r_res.get('error')}")
+                # else engine='auto': transparently fall back to Python below
+        except RuntimeError:
+            raise
+        except Exception:
+            if engine == "r":
+                raise
+            # auto: continue to Python
+
     df = C.load_table(data).copy() if data is not None else None
 
     call_kw = dict(kwargs)
+    if figsize is not None and 'figsize' not in call_kw:
+        call_kw['figsize'] = tuple(figsize)
     pal_use = palette
     if isinstance(palette, str):
         try:
@@ -272,6 +306,7 @@ def plot_recipe(recipe: str, data=None, out=None, formats: Optional[Sequence[str
 
     return {
         "recipe_id": rid,
+        "engine_used": "Python",
         "figure": fig_out,
         "files": paths,
         "applied_kwargs": adapted,
@@ -281,7 +316,8 @@ def plot_recipe(recipe: str, data=None, out=None, formats: Optional[Sequence[str
 
 
 def plot_book_figure(key: Any, data=None, out=None, formats: Optional[Sequence[str]] = None, dpi: int = 300,
-                     palette=None, title=None, with_title: bool = False, close: bool = True, **kwargs) -> Dict[str, Any]:
+                     palette=None, title=None, with_title: bool = False, close: bool = True, engine: str = "auto",
+                     font_size: Optional[float] = None, figsize: Optional[Tuple[float, float]] = None, **kwargs) -> Dict[str, Any]:
     """Plot one of the 208 numbered book figures by figure number ('9.12' or '图9.12'), caption or keyword.
 
     By default no extra book-caption title is burned into the figure (matching journal/book figure style);
@@ -296,7 +332,79 @@ def plot_book_figure(key: Any, data=None, out=None, formats: Optional[Sequence[s
     if use_title is None and with_title:
         use_title = f"{rec['label']} {rec['caption']}"
 
-    res = plot_recipe(rid, data=data, out=out, formats=formats, dpi=dpi, palette=palette, title=use_title, close=close, **pkw)
+    if engine in ("auto", "r"):
+        try:
+            from . import dual_engine as DE
+            env_info = DE.detect_r_environment()
+            if env_info["r_available"]:
+                r_figsize = figsize
+                if r_figsize is None:
+                    preset_fs = pkw.pop("figsize", None)
+                    if isinstance(preset_fs, (list, tuple)) and len(preset_fs) == 2:
+                        r_figsize = (float(preset_fs[0]), float(preset_fs[1]))
+                    else:
+                        r_figsize = (8.0, 6.2)
+                r_res = DE.render_book_figure_r(rec["fig_id"], data=data, palette=palette, font_size=font_size, figsize=r_figsize, dpi=dpi)
+                if r_res.get("ok"):
+                    files = DE.save_fig_files(r_res, out, formats=formats or ("pdf", "png"), dpi=dpi)
+                    res = {
+                        "recipe_id": rid, "engine_used": "R", "r_version": r_res.get("r_version"),
+                        "figure": None, "files": files, "applied_kwargs": pkw,
+                        "palette": {"name": palette} if palette else None,
+                        "r_script_used": r_res.get("r_script_used") or "",
+                    }
+                    res["book_figure"] = {
+                        "fig_id": rec["fig_id"], "label": rec["label"], "caption": rec["caption"],
+                        "chapter": rec["chapter"], "section": rec["section"],
+                        "section_title": rec["section_title"], "book_page": rec["book_page"],
+                        "pdf_page": rec["pdf_page"], "packages": rec["packages"], "geoms": rec["geoms"],
+                        "note": rec.get("note", ""),
+                    }
+                    return res
+                if engine == "r":
+                    raise RuntimeError(f"R engine failed for textbook figure {key}: {r_res.get('error')}")
+        except RuntimeError:
+            raise
+        except Exception:
+            if engine == "r":
+                raise
+    # Python engine: prefer bespoke per-figure faithful reproduction (book_overrides_py) over generic recipe
+    if engine in ("python", "auto"):
+        try:
+            from . import book_overrides_py as BOP
+            _call_kw = {k: v for k, v in pkw.items() if k not in ("figsize", "palette", "data")}
+            ov_fig = BOP.draw_book_figure_py_override(rec["fig_id"], data=data, palette=palette, font_size=font_size, figsize=figsize, **_call_kw)
+            if ov_fig is not None:
+                if use_title:
+                    try:
+                        ov_fig.suptitle(use_title, fontsize=(font_size or 12) + 2)
+                    except Exception:
+                        pass
+                paths: Dict[str, str] = {}
+                if out is not None:
+                    plt.rcParams["savefig.dpi"] = dpi
+                    paths = _resolve_out_paths(out, formats or ("pdf", "png"), ov_fig)
+                fig_out = None
+                if close:
+                    plt.close(ov_fig)
+                else:
+                    fig_out = ov_fig
+                return {
+                    "recipe_id": rid,
+                    "engine_used": "Python",
+                    "figure": fig_out,
+                    "files": paths,
+                    "applied_kwargs": pkw,
+                    "family": "book_override",
+                    "palette": {"name": palette} if palette else None,
+                    "bespoke_override": True,
+                }
+        except Exception:
+            if engine == "python":
+                raise
+
+    res = plot_recipe(rid, data=data, out=out, formats=formats, dpi=dpi, palette=palette, title=use_title, close=close, engine="python", font_size=font_size, figsize=figsize, **pkw)
+    res["engine_used"] = "Python"
     res["book_figure"] = {
         "fig_id": rec["fig_id"],
         "label": rec["label"],

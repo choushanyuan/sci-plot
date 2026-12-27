@@ -1,153 +1,216 @@
-# sci-plot — 科研绘图与顶刊配色 Agent Skill
+# sci-plot · R 优先双引擎科研绘图与组图工作台
 
-[![Python](https://img.shields.io/badge/Python-3.9%2B-blue)](https://www.python.org/)
-[![Matplotlib](https://img.shields.io/badge/Matplotlib-3.x-orange)](https://matplotlib.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Skill](https://img.shields.io/badge/Agent-Skill-purple)](#安装与使用)
+![License](https://img.shields.io/badge/License-MIT-blue.svg)
+![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-%E2%89%A54.1%20%E4%BC%98%E5%85%88-276DC3?logo=r&logoColor=white)
+![Release](https://img.shields.io/badge/version-v2.0.0-brightgreen)
 
-一个面向 **AI Agent（豆包 / Claude / Cursor / Codex 等）与 Python 用户** 的科研绘图技能包：参考 **[Paper2Agent](https://github.com/jmiao24/Paper2Agent)** 的构建理念，把教材图表体系和顶刊配色方法封装成 **170 个实测可运行的 Python 绘图函数 + 数据画像推荐引擎 + 期刊色板库 + 结构化参考文档**。
+**sci-plot** 是一个面向科研工作者与生信/生统研究的绘图 Skill 与本地交互式工作台，灵感与架构参考 [Paper2Agent](https://github.com/jmiao24/Paper2Agent)（“领域资料 → 可执行工具 + 可检索知识库”）。
 
-## ✨ 三大核心能力
+它整合了《R语言学术图表绘制：用 ggplot2 绘制顶级期刊图表》的 **208 个编号图体系**、[r-graph-gallery.com](https://r-graph-gallery.com/)（含 [streamgraph](https://r-graph-gallery.com/streamgraph.html) 等全站图型）与 [python-graph-gallery.com](https://python-graph-gallery.com/) 的 **261 个开源绘图示例**，并附带一个随 Skill 一并安装、开箱即用的网页小程序 **sci-plot Studio**。
 
-1. **覆盖教材全部 208 幅编号插图（图 3.1 – 图 10.31）**
-   - 参考《R语言学术图表绘制：用 ggplot2 绘制顶级期刊图表》（闫俊安等）第 3–10 章图表体系，独立编写 Python 复现配方。
-   - 支持按**图号**（如 `图9.12` / `9.12`）、**图题**或**关键词**（如 `火山图`、`生存曲线`、`森林图`）直接出图。
-   - 支持换成用户自己的数据绘制对应版式（自动列映射 + 显式 `x`/`y`/`group` 指定）。
-   - 默认导出 **矢量 PDF（`pdf.fonttype=42`，中文与数学公式均为可编辑文字对象，方便 AI 二次排版）+ 300 dpi PNG**。
+---
 
-2. **给数据 → 自动推荐可画的各类图并真正画出来**
-   - 支持 CSV / TSV / Excel（含多 sheet）/ JSON / DataFrame。
-   - 自动画像字段（数值/分类/二值/P 值/倍数变化/时间/效应量/CI 上下限/中英文列名语义）并识别 **16+ 种结构模式**：差异火山表、GWAS、森林/Cox 表、生存随访表、配对设计、集合 0/1 指示列、桑基/网络边表、层级嵌套、三元构成、宽表达矩阵、常规组间比较与连续 XY 等。
-   - 为每个推荐给出：**推荐理由 + 精确列映射 + 配色方案（hex 与配色依据 + CNS 文献出处）+ 对应书图参考 + 统计注意事项**，并**实际渲染出图**、输出 `recommendation_report.md` 与 `recommendation_report.json`（附全部其它可选图型及一键调用参数）。
-   - 内置统计底线规则：例如**绝不拿死亡状态去对生存时间做 t 检验**、不把置信区间上下限塞进 PCA、Top N 自动截取防标签爆炸、`P=0` 极值保护，候选图型不适用于数据时自动回退补位（宁缺毋滥）。
+## 核心特性
 
-3. **颜色搭配与色卡工具箱**
-   - **334 套官方/文献色板**：`ggsci`（NPG、AAAS、Lancet、NEJM、JAMA 等）、`RColorBrewer`（含官方 `by_n` 配色与色盲标记）、`scico`（感知均匀色板）、`MetBrewer`、`wesanderson`、`Okabe-Ito`（`colorblind`）等。
-   - **36 套 CNS 文献色卡**：提取自公众号 **「CNS摸鱼办」**《高分文章配色指南》对近年 *Nature / Science / Cell* 论文配色的解析，含离散 8 色、双色 pair、5 色发散、5 色连续色阶，附完整文献出处与原文链接。
-   - 按分组数与数据类型智能推荐、**CIELAB MaxMin 最优子集选色**、**Machado 2009 色盲视觉模拟**、CIE76 ΔE 色差与 WCAG 对比度指标检查，一键绘制带 hex 标注和色盲模拟色带的精美色卡。
+1. **R 优先、Python 兜底的双引擎策略**
+   - 启动绘图时首先自动检测用户机器是否安装了 R（自动查找 PATH、`R_HOME`、Windows 注册表、D 盘/C 盘等非标准安装目录如 `D:\R-*\R-*\bin\Rscript.exe`）。
+   - **有 R 优先用 R（ggplot2 等原生绘图栈）绘图**；无 R 环境或 R 执行失败时自动回退 Python matplotlib 精修复刻引擎。也支持用户强制指定 R 或 Python。
+2. **教材 208 个图全部可画，逐图精修与三方比对**
+   - 每个图均内置**自包含、可独立运行的精修 R 脚本**（`sci-plot/scripts/r_scripts/fig_*.R`，经本机 **R 4.3.0** 实跑验证），并与原书原图逐图比对修正代码出入。
+   - 同时为每个图提供独立的 **Python 复刻覆盖引擎**（`scripts/sci_plot/book_overrides*.py`），在无 R 环境下尽可能忠实还原原书版式、结构与配色。
+3. **给数据自动推荐并画出全部适配图 + 实时交互调色**
+   - 上传 CSV / TSV / Excel 数据后自动分析数据结构画像，检索当前数据可绘制的各类图并**默认全部自动画出来**（每张图标注 `R` 或 `Python` 引擎徽标）。
+   - 实时点击切换 **CNS / NPG / AAAS / Lancet / JAMA / Okabe-Ito / RColorBrewer / Viridis / 艺术大师色板**等 64+ 色卡，拖动**字号滑块**，修改保存**宽度与高度**（英寸或期刊 mm 预设），图实时变化。
+4. **科研组图面板**
+   - 多面板自由**拖拽移动**、**右下角手柄缩放**；每个子图独立修改宽、高、字号与色卡。
+   - 左上角序号支持 **`A, B, C`**、**`a, b, c`**、**`1, 2, 3`**、**`I, II, III`** 及无序号，支持自定义括号前后缀（如 `(A)`）、序号字号与加粗。
+   - 一键导出**文字可编辑的矢量 PDF**（序号与图内文字均为可选中的矢量文本对象，可在 Adobe Illustrator 继续编辑）与 **600 dpi 高清 PNG**。
+5. **高级案例图墙与配色库**
+   - 精选 15 个顶刊风格高级案例内置在 Studio 中展示，点击秒开预览，改色卡/字号实时调用本机 R 重绘。
+   - 内置 **334+ 套色板**与 **36 套 CNS 文献配色卡**（含色盲模拟与色差指标检查），并提供完整配色建议。
 
-## 🖼️ 效果预览
+---
 
-![CNS 36 套文献色卡总览](examples/cns_36_palette_gallery.png)
+## 一、高级案例精选（15 例，均为本 Skill 内置 R 脚本实跑生成）
 
-上图：36 套 CNS 顶刊论文配色总览（每套含离散色卡、双色搭配、渐变与发散色阶及文献出处）。
+以下示例均来自本仓库内置的精修 R 脚本在本机 **R 4.3.0** 实跑输出（矢量 PDF 也一并存放在 [`examples/featured_15/`](examples/featured_15/) 中，可直接下载检验可编辑文字）：
 
-![精选教材图复现展示](examples/book_figures_showcase.jpg)
+<table>
+  <tr>
+    <td align="center"><a href="examples/featured_15/featured_01_10_1.png"><img src="examples/featured_15/featured_01_10_1.png" width="100%"/></a><br/><b>1. 个性化误差点图</b>（图 10.1）<br/><sub>通路分组散点 + 误差棒 + 多层显著性括号</sub></td>
+    <td align="center"><a href="examples/featured_15/featured_02_10_4.png"><img src="examples/featured_15/featured_02_10_4.png" width="100%"/></a><br/><b>2. 多组别火山图</b>（图 10.4）<br/><sub>18 亚群火山云团 + Marker 尖峰基因标注</sub></td>
+    <td align="center"><a href="examples/featured_15/featured_03_10_5.png"><img src="examples/featured_15/featured_03_10_5.png" width="100%"/></a><br/><b>3. 曼哈顿图</b>（图 10.5）<br/><sub>多染色体交替峰图 + 双阈值线与位点标签</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="examples/featured_15/featured_04_10_8.png"><img src="examples/featured_15/featured_04_10_8.png" width="100%"/></a><br/><b>4. 游泳图</b>（图 10.8）<br/><sub>临床随访 Swimmer 图 + 状态色与事件符号</sub></td>
+    <td align="center"><a href="examples/featured_15/featured_05_10_10.png"><img src="examples/featured_15/featured_05_10_10.png" width="100%"/></a><br/><b>5. 个性化面积图</b>（图 10.10）<br/><sub>MDA 反向横条 + 动态山脊逐行对齐</sub></td>
+    <td align="center"><a href="examples/featured_15/featured_06_9_39.png"><img src="examples/featured_15/featured_06_9_39.png" width="100%"/></a><br/><b>6. 维恩点图 UpSet</b>（图 9.39）<br/><sub>集合交集规模柱 + 点线矩阵 + Set Size</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="examples/featured_15/featured_07_10_11.png"><img src="examples/featured_15/featured_07_10_11.png" width="100%"/></a><br/><b>7. 多组别方差分析图</b>（图 10.11）<br/><sub>9 基因 × 4 处理 ANOVA + Tukey 字母标注</sub></td>
+    <td align="center"><a href="examples/featured_15/featured_08_10_15.png"><img src="examples/featured_15/featured_08_10_15.png" width="100%"/></a><br/><b>8. 融合基因 Circos</b>（图 10.15）<br/><sub>染色体 Barcode 环 + 融合弧线 + 引线标签</sub></td>
+    <td align="center"><a href="examples/featured_15/featured_09_10_16.png"><img src="examples/featured_15/featured_09_10_16.png" width="100%"/></a><br/><b>9. Circos 基因热图</b>（图 10.16）<br/><sub>多轨道表达色块环 + 外圈基因名 + 中心色阶</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="examples/featured_15/featured_10_10_17.png"><img src="examples/featured_15/featured_10_10_17.png" width="100%"/></a><br/><b>10. 基因互作 Circos</b>（图 10.17）<br/><sub>细胞互作弓形箭头弧 + 细胞类型色环</sub></td>
+    <td align="center"><a href="examples/featured_15/featured_11_10_21.png"><img src="examples/featured_15/featured_11_10_21.png" width="100%"/></a><br/><b>11. 模块互作网络图</b>（图 10.21）<br/><sub>多分子类型相关网络 + Correlation 色阶</sub></td>
+    <td align="center"><a href="examples/featured_15/featured_12_10_26.png"><img src="examples/featured_15/featured_12_10_26.png" width="100%"/></a><br/><b>12. Mantel 检验复合热图</b>（图 10.26）<br/><sub>Mantel r/p 曲线网络 + Spearman 下三角热图</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="examples/featured_15/featured_13_10_29.png"><img src="examples/featured_15/featured_13_10_29.png" width="100%"/></a><br/><b>13. 多分组相关性热图</b>（图 10.29）<br/><sub>生物学分组注释 + 相关系数方块矩阵</sub></td>
+    <td align="center"><a href="examples/featured_15/featured_14_10_30.png"><img src="examples/featured_15/featured_14_10_30.png" width="100%"/></a><br/><b>14. 综合类热图</b>（图 10.30）<br/><sub>聚类树 + 通路数黑柱 + 代谢功能点阵热图</sub></td>
+    <td align="center"><a href="examples/featured_15/featured_15_10_31.png"><img src="examples/featured_15/featured_15_10_31.png" width="100%"/></a><br/><b>15. 个性化极坐标热图</b>（图 10.31）<br/><sub>4 分离扇块极坐标偏相关热图 + 外弧色带</sub></td>
+  </tr>
+</table>
 
-上图：部分教材图 Python 复现精选（火山图、多类别火山图、Kaplan-Meier 生存曲线、弦图、冲积图、曼哈顿图、聚类热图、环状热图、Mantel 相关组合图等）。
+---
 
-![数据智能推荐与配色示例](examples/data_recommendation_showcase.jpg)
+## 二、功能演示（动图 + 高清视频）
 
-上图：给一份包含中文列名的分组实验数据自动推荐配色并实画出的多张图（报告自动给出推荐理由、列映射与 hex 色卡）。
+> 想直接观看完整高清演示视频？点击下载 / 播放 MP4：
+> **[▶ 下载完整演示视频 demo_full_showcase.mp4（52 秒 · 1280×800）](https://github.com/choushanyuan/sci-plot/releases/download/v2.0.0/demo_full_showcase.mp4)** ｜ [前往 v2.0.0 Release 页](https://github.com/choushanyuan/sci-plot/releases/tag/v2.0.0)
 
-## 📦 仓库结构
+### 1. 给数据自动画全候选图 + 点击切色卡 + 改字号/宽高 + 导出 PDF & 600 dpi PNG
 
-```text
-sci-plot/                         # GitHub 仓库根目录
-├── README.md                     # 本说明（位于 Skill 目录之外）
-├── LICENSE                       # MIT License
-├── .gitignore
-├── sci-plot/                     # 标准 Agent Skill 文件夹（符合 skill-creator 规范）
-│   ├── SKILL.md                  # 触发描述 + 工作流指引（frontmatter 仅 name & description）
-│   ├── scripts/
-│   │   ├── sci_plot/             # Python 包：170 个配方、映射库、profiler、palettes、r_bridge
-│   │   ├── sci_plot_cli.py       # 统一命令行入口（book / recipe / suggest / palette / info / r-export）
-│   │   └── sci_plot_mcp.py       # 可选 MCP stdio 工具服务（需 pip install mcp）
-│   ├── references/               # 渐进式加载参考文档（208 图索引、170 配方目录、36 色卡、推荐指南、R 桥接）
-│   └── assets/data/              # 书图映射 JSON、334+ 色板 JSON、Whittaker 多边形数据
-└── examples/                     # 精选渲染效果图、36 色卡总览与示例推荐报告
-```
+上传或加载数据后自动推荐并绘制所有匹配图型；随后点击切换 `AAAS`、`Lancet`、`Okabe-Ito` 等色卡（优先调用 R 引擎实时重绘），调节字号滑块至 17.5 pt、修改画布为 8×6 in 并一键保存矢量 PDF 与高清 PNG 到桌面：
 
-## 🚀 安装与使用
+![数据智能绘图与实时调色导出](examples/media/demo_data_palette_export.gif)
 
-### 方式一：作为 Agent Skill 安装（推荐）
+### 2. 科研组图：2×2 面板拖拽、缩放、单图改字号、切换序号并导出矢量图
 
-将仓库里的 **`sci-plot/` 子文件夹**复制到对应 Agent 的用户技能目录（例如豆包的 `.../agent_mode/workspace/.user_skills/sci-plot` 或 Claude/Codex 的 skills 目录），确保目录名为 `sci-plot` 且 `SKILL.md` 直接位于其下（不要多套一层 `sci-plot/sci-plot`）。
+在画布上直接拖动子图移动位置、拖动右下角手柄改变尺寸；在右侧单独修改该子图字号；序号在 `a, b` → `1, 2` → `I, II` → `(A), (B)` 之间实时切换，最后导出带矢量文字序号的 PDF 与 600 dpi PNG：
 
-确认 Python 依赖（大多数环境已自带）：
+![科研组图排版与导出](examples/media/demo_compose.gif)
+
+### 3. 15 高级案例封面墙秒开切换 + 实时 R 引擎重绘导出
+
+左侧封面图墙点击任意高级案例立即预览，切换色卡与字号时后台调用本机 R 实时重绘并导出矢量 PDF 与 600 dpi PNG：
+
+![高级案例展示与实时重绘](examples/media/demo_featured_gallery.gif)
+
+---
+
+## 三、安装与启动
+
+### 1. 作为 Skill 安装（豆包 / Claude Code 等支持 Skill 的 Agent）
+
+将仓库中的内层目录 `sci-plot/`（含 `SKILL.md` 的那个目录）复制到 Agent 的用户技能目录即可，**小程序会随 Skill 一并安装**：
 
 ```bash
-pip install numpy pandas matplotlib scipy openpyxl
+# 1) 克隆仓库
+git clone https://github.com/choushanyuan/sci-plot.git
+
+# 2) 把内层 sci-plot 文件夹复制到技能目录（Windows PowerShell 示例）：
+#    目标路径：<workspace>/.user_skills/sci-plot
+#    Linux/macOS 示例：~/.claude/skills/sci-plot 或对应 Agent 的 skills 目录
 ```
 
-之后在对话中直接说：
-- “画图9.12 和 图7.8，用 CNS01 配色”
-- “帮我画一份火山图、冲积图和 Kaplan-Meier 生存曲线”
-- “这份 Excel 数据能画什么图？帮我推荐几张并画出来”
-- “给我推荐 4 组 Nature 风格的配色，并画色卡看看”
-
-### 方式二：命令行 CLI 直接使用
+安装 Python 基础依赖（Skill 自带的 Studio 后端只依赖 Python 标准库与常用科学计算库）：
 
 ```bash
-# 查看 208 图清单
-python sci-plot/scripts/sci_plot_cli.py book --list
-
-# 按图号/关键词绘图
-python sci-plot/scripts/sci_plot_cli.py book --query 9.12 图7.9 --out ./out --palette NPG
-
-# 给定数据自动推荐并实画出图
-python sci-plot/scripts/sci_plot_cli.py suggest --data your_data.csv --out ./suggest_out --top-k 6
-
-# 配色推荐与色卡绘制
-python sci-plot/scripts/sci_plot_cli.py palette --n 4 --type categorical --save-cards --out ./cards
-python sci-plot/scripts/sci_plot_cli.py palette --card CNS01 --out ./cards
-python sci-plot/scripts/sci_plot_cli.py palette --cns-gallery --out ./cards
-
-# 导出 R / ggplot2 脚本（若有 Rscript 可加 --run-r 直接运行）
-python sci-plot/scripts/sci_plot_cli.py r-export --target box_basic --data your_data.csv --x group --y value --out ./r_out
+pip install numpy pandas matplotlib scipy pymupdf openpyxl pillow
 ```
 
-### 方式三：Python API 调用
+> **R 环境**：可选但强烈推荐。只要你的电脑安装了 R（无论装在 C 盘、D 盘还是其他盘，`Rscript.exe` 会被自动探测），绘图就会自动 **R 优先**；没装 R 则自动用 Python 绘图，无需额外配置。
+
+### 2. 启动交互式绘图小程序（sci-plot Studio）
+
+- **Windows 一键双击**：进入 `sci-plot/` 目录，双击 **`启动绘图工作台.bat`**（自动启动并打开浏览器）。
+- **命令行启动（Windows / macOS / Linux 通用）**：
+
+```bash
+cd sci-plot/sci-plot        # 进入含 start_studio.py 的内层目录
+python start_studio.py      # 默认端口 8765，自动打开浏览器
+# 或指定端口、不自动开浏览器：
+python start_studio.py --port 8766 --no-browser
+```
+
+启动后浏览器访问 `http://127.0.0.1:8765`，即可看到三个主标签页：**数据智能绘图**、**科研组图**、**高级案例与图库**。
+
+---
+
+## 四、在代码或命令行中直接调用
+
+### 1. R 优先出教材书图（Python 包接口，内部自动 R 优先、失败回退 Python）
 
 ```python
 import sys
-sys.path.insert(0, r"<path-to>/sci-plot/scripts")  # 指向包含 sci_plot 包的 scripts 目录
-import sci_plot
+sys.path.insert(0, r"<path-to-skill>/scripts")   # 指向内层 sci-plot/scripts
 
-# 1. 书图绘制
-sci_plot.plot_book_figure("图9.12", out="./fig9_12")
+from sci_plot import plot_book_figure, plot_recipe, search_figures, palettes as P
+from sci_plot import dual_engine as DE
 
-# 2. 数据推荐 + 实画出图
-rep = sci_plot.suggest_and_plot("your_data.xlsx", out_dir="./suggest", top_k=6)
+# 查看本机引擎检测结果（能否找到你的 Rscript）
+print(DE.detect_r_environment()["message"])
 
-# 3. 配色推荐与色卡图
-recs = sci_plot.palettes.recommend_palettes(n_groups=4, data_type="categorical")
+# 画教材图 10.4（默认 engine='auto'：有 R 优先用内置精修 R 脚本绘制，无 R 走 Python 专属复刻）
+res = plot_book_figure("图10.4", out="./out/fig10_4", engine="auto")
+print(res["files"])
+
+# 给真实用户数据画指定图型（默认优先 R / ggplot2）
+r = plot_recipe("violin_box", data="your_data.csv", x="Group", y="Expression", palette="Lancet", out="./out/violin")
+
+# 配色推荐
+print(P.get_colors(5, "NPG"), P.get_colors(5, "CNS01"))
 ```
 
-### 方式四：MCP 服务（可选）
+### 2. 直接运行内置精修 R 脚本
+
+`sci-plot/scripts/r_scripts/` 下的每个 `fig_X_Y.R` 都是**自包含数据、可直接 `source` 运行**的 ggplot2 / R 绘图脚本（脚本首行 `# @figsize W H` 给出了推荐画布尺寸）：
+
+```r
+# 在 RStudio 或 Rscript 中运行（例如 图 10.4 多组别火山图）
+source("sci-plot/scripts/r_scripts/fig_10_4.R")
+```
+
+### 3. 命令行（CLI）
 
 ```bash
-pip install mcp
+# 查看全部 208 书图清单 / 按图号或关键词出图
+python scripts/sci_plot_cli.py book --list
+python scripts/sci_plot_cli.py book --query 图9.12 火山图 --palette CNS01 --out ./out
+
+# 给数据推荐并实画出图与报告
+python scripts/sci_plot_cli.py suggest --data your_data.xlsx --out ./suggest_out --top-k 6
+
+# 配色卡
+python scripts/sci_plot_cli.py palette --n 4 --type categorical --save-cards --out ./palette_out
 ```
 
-在 MCP 客户端配置中加入：
+---
 
-```json
-{
-  "mcpServers": {
-    "sci-plot": {
-      "command": "python",
-      "args": ["<绝对路径>/sci-plot/scripts/sci_plot_mcp.py"]
-    }
-  }
-}
+## 五、补充画廊整合说明
+
+本 Skill 额外整合了两份广泛使用的开源科研绘图参考画廊作为教材外的图型扩充：
+
+- **[R Graph Gallery](https://r-graph-gallery.com/)**（包含用户指定的 [Streamgraph 流图](https://r-graph-gallery.com/streamgraph.html) 以及全站分类图型：violin、density、ridgeline、lollipop、dumbbell、bubble、heatmap、circos、network、chord、sankey、treemap、map、3D、interactive 等）；
+- **[Python Graph Gallery](https://python-graph-gallery.com/)**（matplotlib / seaborn / plotly 同族图型代码示例）。
+
+共收录 **261 个示例**到 `sci-plot/assets/gallery/gallery_index.json`（含图型分类、R 或 Python 绘图代码、来源链接与配套公开示例数据集），在 Studio 的 **高级案例与图库 → 画廊补充** 中可按图型族检索并直接执行出图。
+
+---
+
+## 六、目录结构与版权说明
+
+```text
+sci-plot/
+├── README.md                  # 本文件（GitHub 项目主页）
+├── LICENSE                    # MIT License
+├── examples/
+│   ├── featured_15/           # 15 张高级案例自研复现封面 PNG + 矢量 PDF
+│   └── media/                 # 演示 GIF 与完整 MP4 视频
+└── sci-plot/                  # Skill 主体（安装时复制此目录到技能目录）
+    ├── SKILL.md               # Skill 说明与触发规则
+    ├── start_studio.py        # Studio 小程序启动入口
+    ├── 启动绘图工作台.bat       # Windows 双击启动脚本
+    ├── app/                   # Studio 后端、R 运行时与前端页面
+    ├── assets/                # 书图配套自研数据、画廊索引/示例数据、15 封面
+    ├── references/            # 208 图索引、配方目录、配色指南等参考文档
+    └── scripts/               # sci_plot Python 包、r_scripts 精修 R 脚本、CLI 与 MCP
 ```
 
-## 🎨 R / ggplot2 桥接说明
-
-本项目的**主绘图引擎是 Python**（因此在只有 Python、没有 R 的电脑上也能稳定画出全部 208 图并支持任意用户数据列映射）。
-
-如果你希望在 **RStudio / ggplot2** 中运行原生 ggplot2 代码：
-- 使用 `r-export`（或 `sci_plot.r_bridge`）导出 `plot_data.csv`（已统一成模板友好的英文标准列名）和干净的 `.R` 脚本；
-- `.R` 脚本内颜色直接内嵌 hex 向量、语法兼容 `ggplot2 >= 3.3`，在 RStudio 中打开点 `Source` 即可运行；
-- 若系统已安装 R 并加入 PATH，加 `--run-r` 可一键在本机调用 `Rscript` 输出原生 ggplot2 PDF；
-- 若系统没有 R，会自动跳过执行并保留全部文件，不影响任何 Python 功能。
-
-## 📖 关于教材与色卡来源及版权
-
-- 本书图体系参考自 **闫俊安等《R语言学术图表绘制：用 ggplot2 绘制顶级期刊图表》**（第 3–10 章）。本项目中的 Python 绘图代码为**独立实现**，仓库内**不包含**原书 PDF、原书截图或整段原书文字代码；`references/book-figures-index.md` 仅记录图号、图题、页码、R 包名和 `geom_*` 名称等事实性索引以便对照阅读原书。
-- 36 套 CNS 色卡的 hex 颜色组合整理自公开配色科普文章（公众号「CNS摸鱼办」），每套均附原始文献引用与推文链接，仅作学习交流，颜色组合本身不构成受著作权保护的表达。仓库内不包含抓取的公众号网页 HTML 或原始配图。
-
-## License
-
-MIT © 2026 choushanyuan
+**版权与数据边界**：
+- 本仓库**不包含原书扫描图或原书页面截图**；所有展示图均为本 Skill 内置代码自研绘制输出，仅用于学术绘图技术交流与教学演示。
+- 教材《R语言学术图表绘制：用 ggplot2 绘制顶级期刊图表》版权归原著作者与出版社所有；r-graph-gallery 与 python-graph-gallery 的相关示例代码版权归各自原作者所有（遵循其开源许可），仓库内保留来源 URL 以便溯源。
+- 请勿将本工具用于商业盗版分发或上传未公开敏感数据到第三方平台。

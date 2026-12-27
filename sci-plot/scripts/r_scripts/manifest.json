@@ -1,0 +1,4136 @@
+{
+  "3.1": {
+    "fig_id": "3.1",
+    "file": "fig_3_1.R",
+    "caption": "tidyverse包集合",
+    "chapter": 3,
+    "figsize_in": [
+      4.4,
+      5.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "tidyverse_diagram",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "3.2": {
+    "fig_id": "3.2",
+    "file": "fig_3_2.R",
+    "caption": "宽表转长表",
+    "chapter": 3,
+    "figsize_in": [
+      6.6,
+      3.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "wide_to_long_diagram",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.1": {
+    "fig_id": "4.1",
+    "file": "fig_4_1.R",
+    "caption": "灰色画布",
+    "chapter": 4,
+    "figsize_in": [
+      4.2,
+      3.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "gray_canvas_plot",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.2": {
+    "fig_id": "4.2",
+    "file": "fig_4_2.R",
+    "caption": "几何对象",
+    "chapter": 4,
+    "figsize_in": [
+      5.6,
+      4.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "geom_gallery",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.3": {
+    "fig_id": "4.3",
+    "file": "fig_4_3.R",
+    "caption": "美学映射",
+    "chapter": 4,
+    "figsize_in": [
+      6.2,
+      5.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "aes_mapping_demo",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.4": {
+    "fig_id": "4.4",
+    "file": "fig_4_4.R",
+    "caption": "几何对象多种映射",
+    "chapter": 4,
+    "figsize_in": [
+      9.6,
+      4.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "aes_mapping_demo",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.5": {
+    "fig_id": "4.5",
+    "file": "fig_4_5.R",
+    "caption": "美学映射分类",
+    "chapter": 4,
+    "figsize_in": [
+      9.6,
+      4.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "aes_taxonomy_diagram",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.6": {
+    "fig_id": "4.6",
+    "file": "fig_4_6.R",
+    "caption": "比例尺",
+    "chapter": 4,
+    "figsize_in": [
+      9.8,
+      5.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "scale_demo",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.7": {
+    "fig_id": "4.7",
+    "file": "fig_4_7.R",
+    "caption": "图形内部注释",
+    "chapter": 4,
+    "figsize_in": [
+      6.8,
+      5.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "label_annotation_demo",
+    "packages": [
+      "grid"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.8": {
+    "fig_id": "4.8",
+    "file": "fig_4_8.R",
+    "caption": "图形外部注释",
+    "chapter": 4,
+    "figsize_in": [
+      7.2,
+      5.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "label_annotation_demo",
+    "packages": [
+      "grid"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.9": {
+    "fig_id": "4.9",
+    "file": "fig_4_9.R",
+    "caption": "基础分面",
+    "chapter": 4,
+    "figsize_in": [
+      11.2,
+      5.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "facet_demo",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.10": {
+    "fig_id": "4.10",
+    "file": "fig_4_10.R",
+    "caption": "图例调整",
+    "chapter": 4,
+    "figsize_in": [
+      9.6,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "legend_demo",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.11": {
+    "fig_id": "4.11",
+    "file": "fig_4_11.R",
+    "caption": "自定义多图例属性",
+    "chapter": 4,
+    "figsize_in": [
+      7.2,
+      6.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "legend_demo",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.12": {
+    "fig_id": "4.12",
+    "file": "fig_4_12.R",
+    "caption": "图例间距调整",
+    "chapter": 4,
+    "figsize_in": [
+      8.6,
+      6.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "legend_demo",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.13": {
+    "fig_id": "4.13",
+    "file": "fig_4_13.R",
+    "caption": "图例键样式",
+    "chapter": 4,
+    "figsize_in": [
+      10.2,
+      7.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "legend_demo",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.14": {
+    "fig_id": "4.14",
+    "file": "fig_4_14.R",
+    "caption": "修改图例形状",
+    "chapter": 4,
+    "figsize_in": [
+      9.4,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "legend_demo",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.15": {
+    "fig_id": "4.15",
+    "file": "fig_4_15.R",
+    "caption": "ggplot2常用的预设主题",
+    "chapter": 4,
+    "figsize_in": [
+      11.2,
+      7.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "theme_gallery",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.16": {
+    "fig_id": "4.16",
+    "file": "fig_4_16.R",
+    "caption": "主题设置项",
+    "chapter": 4,
+    "figsize_in": [
+      9.6,
+      6.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "theme_elements_anatomy",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.17": {
+    "fig_id": "4.17",
+    "file": "fig_4_17.R",
+    "caption": "theme()函数实例",
+    "chapter": 4,
+    "figsize_in": [
+      11.0,
+      5.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "theme_override_demo",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.18": {
+    "fig_id": "4.18",
+    "file": "fig_4_18.R",
+    "caption": "水平拼图",
+    "chapter": 4,
+    "figsize_in": [
+      8.4,
+      4.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "combo_patchwork",
+    "packages": [
+      "cowplot",
+      "patchwork",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.19": {
+    "fig_id": "4.19",
+    "file": "fig_4_19.R",
+    "caption": "垂直拼图",
+    "chapter": 4,
+    "figsize_in": [
+      7.6,
+      5.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "combo_patchwork",
+    "packages": [
+      "cowplot",
+      "patchwork",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.20": {
+    "fig_id": "4.20",
+    "file": "fig_4_20.R",
+    "caption": "嵌套拼图",
+    "chapter": 4,
+    "figsize_in": [
+      8.0,
+      6.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "combo_patchwork",
+    "packages": [
+      "cowplot",
+      "patchwork",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.21": {
+    "fig_id": "4.21",
+    "file": "fig_4_21.R",
+    "caption": "添加注释标签",
+    "chapter": 4,
+    "figsize_in": [
+      7.6,
+      5.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "combo_patchwork",
+    "packages": [
+      "grid"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "4.22": {
+    "fig_id": "4.22",
+    "file": "fig_4_22.R",
+    "caption": "内嵌子图",
+    "chapter": 4,
+    "figsize_in": [
+      8.2,
+      5.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "combo_patchwork",
+    "packages": [
+      "cowplot",
+      "patchwork",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "5.1": {
+    "fig_id": "5.1",
+    "file": "fig_5_1.R",
+    "caption": "RColorBrewer调色板的整体配色效果",
+    "chapter": 5,
+    "figsize_in": [
+      7.6,
+      9.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "palette_overview",
+    "packages": [
+      "RColorBrewer",
+      "scales",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "5.2": {
+    "fig_id": "5.2",
+    "file": "fig_5_2.R",
+    "caption": "RColorBrewer调色板案例",
+    "chapter": 5,
+    "figsize_in": [
+      6.0,
+      4.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "palette_case",
+    "packages": [
+      "RColorBrewer",
+      "scales",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "5.3": {
+    "fig_id": "5.3",
+    "file": "fig_5_3.R",
+    "caption": "scico调色板",
+    "chapter": 5,
+    "figsize_in": [
+      9.4,
+      6.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "palette_overview",
+    "packages": [
+      "scico",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "5.4": {
+    "fig_id": "5.4",
+    "file": "fig_5_4.R",
+    "caption": "scico调色板案例",
+    "chapter": 5,
+    "figsize_in": [
+      6.8,
+      5.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "palette_case",
+    "packages": [
+      "scico",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "5.5": {
+    "fig_id": "5.5",
+    "file": "fig_5_5.R",
+    "caption": "wesanderson调色板",
+    "chapter": 5,
+    "figsize_in": [
+      9.6,
+      8.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "palette_overview",
+    "packages": [
+      "wesanderson"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "5.6": {
+    "fig_id": "5.6",
+    "file": "fig_5_6.R",
+    "caption": "wesanderson调色板案例",
+    "chapter": 5,
+    "figsize_in": [
+      10.0,
+      5.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "palette_case",
+    "packages": [
+      "wesanderson"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "5.7": {
+    "fig_id": "5.7",
+    "file": "fig_5_7.R",
+    "caption": "MetBrewer调色板的配色风格",
+    "chapter": 5,
+    "figsize_in": [
+      10.0,
+      10.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "palette_overview",
+    "packages": [
+      "MetBrewer",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "5.8": {
+    "fig_id": "5.8",
+    "file": "fig_5_8.R",
+    "caption": "MetBrewer调色板案例",
+    "chapter": 5,
+    "figsize_in": [
+      9.6,
+      5.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "palette_case",
+    "packages": [
+      "MetBrewer",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.1": {
+    "fig_id": "6.1",
+    "file": "fig_6_1.R",
+    "caption": "基础散点图",
+    "chapter": 6,
+    "figsize_in": [
+      7.6,
+      5.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "scatter_base",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.2": {
+    "fig_id": "6.2",
+    "file": "fig_6_2.R",
+    "caption": "R语言中内置点的形状",
+    "chapter": 6,
+    "figsize_in": [
+      6.6,
+      4.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "point_shape_gallery",
+    "packages": [
+      "ggstar"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.3": {
+    "fig_id": "6.3",
+    "file": "fig_6_3.R",
+    "caption": "ggstar包内的形状",
+    "chapter": 6,
+    "figsize_in": [
+      8.4,
+      6.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "star_shape_gallery",
+    "packages": [
+      "ggstar"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.4": {
+    "fig_id": "6.4",
+    "file": "fig_6_4.R",
+    "caption": "散点图修改形状",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "scatter_shapes",
+    "packages": [
+      "ggstar"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.5": {
+    "fig_id": "6.5",
+    "file": "fig_6_5.R",
+    "caption": "散点图修改形状与颜色",
+    "chapter": 6,
+    "figsize_in": [
+      12.4,
+      5.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "scatter_shapes",
+    "packages": [
+      "ggstar"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.6": {
+    "fig_id": "6.6",
+    "file": "fig_6_6.R",
+    "caption": "散点图属性映射",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "scatter_continuous_map",
+    "packages": [
+      "RColorBrewer",
+      "ggforce",
+      "ggrepel",
+      "ggtext",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.7": {
+    "fig_id": "6.7",
+    "file": "fig_6_7.R",
+    "caption": "散点图添加文本标签",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "scatter_labels",
+    "packages": [
+      "RColorBrewer",
+      "ggforce",
+      "ggrepel",
+      "ggtext",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.8": {
+    "fig_id": "6.8",
+    "file": "fig_6_8.R",
+    "caption": "散点图个性化添加文本标签",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "scatter_repel",
+    "packages": [
+      "RColorBrewer",
+      "ggforce",
+      "ggrepel",
+      "ggtext",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.9": {
+    "fig_id": "6.9",
+    "file": "fig_6_9.R",
+    "caption": "对特定点进行标注",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "scatter_highlight_label",
+    "packages": [
+      "RColorBrewer",
+      "ggforce",
+      "ggrepel",
+      "ggtext",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.10": {
+    "fig_id": "6.10",
+    "file": "fig_6_10.R",
+    "caption": "散点图添加特殊字符",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      4.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "scatter_math_text",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.11": {
+    "fig_id": "6.11",
+    "file": "fig_6_11.R",
+    "caption": "散点图添加拟合线",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      8.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "scatter_fit",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.12": {
+    "fig_id": "6.12",
+    "file": "fig_6_12.R",
+    "caption": "散点图添加模型系数",
+    "chapter": 6,
+    "figsize_in": [
+      10.2,
+      4.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "scatter_model_eq",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.13": {
+    "fig_id": "6.13",
+    "file": "fig_6_13.R",
+    "caption": "散点图添加置信区间",
+    "chapter": 6,
+    "figsize_in": [
+      6.2,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "scatter_ci",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.14": {
+    "fig_id": "6.14",
+    "file": "fig_6_14.R",
+    "caption": "散点图进行区域缩放",
+    "chapter": 6,
+    "figsize_in": [
+      7.2,
+      6.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "scatter_zoom",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.15": {
+    "fig_id": "6.15",
+    "file": "fig_6_15.R",
+    "caption": "极坐标散点图",
+    "chapter": 6,
+    "figsize_in": [
+      11.0,
+      4.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "polar_scatter",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.16": {
+    "fig_id": "6.16",
+    "file": "fig_6_16.R",
+    "caption": "簇状散点图",
+    "chapter": 6,
+    "figsize_in": [
+      7.8,
+      5.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "scatter_dodge",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.17": {
+    "fig_id": "6.17",
+    "file": "fig_6_17.R",
+    "caption": "蜂群点图",
+    "chapter": 6,
+    "figsize_in": [
+      6.2,
+      5.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "beeswarm_plot",
+    "packages": [
+      "ggbeeswarm",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.18": {
+    "fig_id": "6.18",
+    "file": "fig_6_18.R",
+    "caption": "误差线点图",
+    "chapter": 6,
+    "figsize_in": [
+      7.0,
+      5.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "errorbar_point",
+    "packages": [
+      "ggbeeswarm",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.19": {
+    "fig_id": "6.19",
+    "file": "fig_6_19.R",
+    "caption": "散点矩阵图",
+    "chapter": 6,
+    "figsize_in": [
+      7.2,
+      6.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "scatter_matrix",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.20": {
+    "fig_id": "6.20",
+    "file": "fig_6_20.R",
+    "caption": "基础折线图",
+    "chapter": 6,
+    "figsize_in": [
+      7.0,
+      5.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "line_base",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.21": {
+    "fig_id": "6.21",
+    "file": "fig_6_21.R",
+    "caption": "R语言中的线型",
+    "chapter": 6,
+    "figsize_in": [
+      6.8,
+      3.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "linetype_gallery",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.22": {
+    "fig_id": "6.22",
+    "file": "fig_6_22.R",
+    "caption": "折线图修改线型",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      5.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "line_linetypes",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.23": {
+    "fig_id": "6.23",
+    "file": "fig_6_23.R",
+    "caption": "折线图添加文本",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      4.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "line_text",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.24": {
+    "fig_id": "6.24",
+    "file": "fig_6_24.R",
+    "caption": "常规折线与平滑曲线",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "line_smooth",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.25": {
+    "fig_id": "6.25",
+    "file": "fig_6_25.R",
+    "caption": "折线图添加区间带",
+    "chapter": 6,
+    "figsize_in": [
+      7.4,
+      4.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "line_ribbon",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.26": {
+    "fig_id": "6.26",
+    "file": "fig_6_26.R",
+    "caption": "折线图高亮展示数据",
+    "chapter": 6,
+    "figsize_in": [
+      7.2,
+      5.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "line_highlight",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.27": {
+    "fig_id": "6.27",
+    "file": "fig_6_27.R",
+    "caption": "基础条形图",
+    "chapter": 6,
+    "figsize_in": [
+      9.6,
+      4.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "bar_basic",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.28": {
+    "fig_id": "6.28",
+    "file": "fig_6_28.R",
+    "caption": "簇状条形图",
+    "chapter": 6,
+    "figsize_in": [
+      7.4,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "bar_grouped",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.29": {
+    "fig_id": "6.29",
+    "file": "fig_6_29.R",
+    "caption": "分面条形图",
+    "chapter": 6,
+    "figsize_in": [
+      7.0,
+      4.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "bar_facet",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.30": {
+    "fig_id": "6.30",
+    "file": "fig_6_30.R",
+    "caption": "堆砌条形图",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      5.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "bar_stacked",
+    "packages": [
+      "scales"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.31": {
+    "fig_id": "6.31",
+    "file": "fig_6_31.R",
+    "caption": "百分比堆砌条形图",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      5.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "bar_percent",
+    "packages": [
+      "scales"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.32": {
+    "fig_id": "6.32",
+    "file": "fig_6_32.R",
+    "caption": "条形图添加图案",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      5.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "bar_pattern",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.33": {
+    "fig_id": "6.33",
+    "file": "fig_6_33.R",
+    "caption": "条形图截断坐标轴",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      5.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "bar_broken_axis",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.34": {
+    "fig_id": "6.34",
+    "file": "fig_6_34.R",
+    "caption": "基础箱线图",
+    "chapter": 6,
+    "figsize_in": [
+      10.4,
+      8.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "box_basic",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.35": {
+    "fig_id": "6.35",
+    "file": "fig_6_35.R",
+    "caption": "箱线图添加槽口",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      5.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "box_notch",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.36": {
+    "fig_id": "6.36",
+    "file": "fig_6_36.R",
+    "caption": "簇状箱线图",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "box_grouped",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.37": {
+    "fig_id": "6.37",
+    "file": "fig_6_37.R",
+    "caption": "极坐标箱线图",
+    "chapter": 6,
+    "figsize_in": [
+      6.4,
+      5.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "box_polar",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.38": {
+    "fig_id": "6.38",
+    "file": "fig_6_38.R",
+    "caption": "箱线图添加均值",
+    "chapter": 6,
+    "figsize_in": [
+      7.4,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "box_mean",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.39": {
+    "fig_id": "6.39",
+    "file": "fig_6_39.R",
+    "caption": "小提琴图",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      4.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "violin_basic",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.40": {
+    "fig_id": "6.40",
+    "file": "fig_6_40.R",
+    "caption": "基础饼图",
+    "chapter": 6,
+    "figsize_in": [
+      9.8,
+      4.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "pie_basic",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.41": {
+    "fig_id": "6.41",
+    "file": "fig_6_41.R",
+    "caption": "分裂饼图",
+    "chapter": 6,
+    "figsize_in": [
+      6.2,
+      5.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "pie_exploded",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.42": {
+    "fig_id": "6.42",
+    "file": "fig_6_42.R",
+    "caption": "甜甜圈图",
+    "chapter": 6,
+    "figsize_in": [
+      6.2,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "pie_donut",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "6.43": {
+    "fig_id": "6.43",
+    "file": "fig_6_43.R",
+    "caption": "3D饼图",
+    "chapter": 6,
+    "figsize_in": [
+      7.4,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "pie_3d",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "7.1": {
+    "fig_id": "7.1",
+    "file": "fig_7_1.R",
+    "caption": "独立样本t检验",
+    "chapter": 7,
+    "figsize_in": [
+      9.8,
+      4.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "ttest_plot",
+    "packages": [
+      "rstatix",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "7.2": {
+    "fig_id": "7.2",
+    "file": "fig_7_2.R",
+    "caption": "多组独立样本t检验",
+    "chapter": 7,
+    "figsize_in": [
+      7.2,
+      5.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "ttest_plot",
+    "packages": [
+      "rstatix",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "7.3": {
+    "fig_id": "7.3",
+    "file": "fig_7_3.R",
+    "caption": "秩和检验",
+    "chapter": 7,
+    "figsize_in": [
+      7.0,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "wilcoxon_plot",
+    "packages": [
+      "ggpubr",
+      "rstatix",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "7.4": {
+    "fig_id": "7.4",
+    "file": "fig_7_4.R",
+    "caption": "单因素方差分析",
+    "chapter": 7,
+    "figsize_in": [
+      11.4,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "anova_panel",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "7.5": {
+    "fig_id": "7.5",
+    "file": "fig_7_5.R",
+    "caption": "PCA分析",
+    "chapter": 7,
+    "figsize_in": [
+      6.8,
+      5.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "pca_plot",
+    "packages": [
+      "RColorBrewer",
+      "factoextra",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "7.6": {
+    "fig_id": "7.6",
+    "file": "fig_7_6.R",
+    "caption": "PCoA分析",
+    "chapter": 7,
+    "figsize_in": [
+      8.6,
+      7.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "pcoa_plot",
+    "packages": [
+      "vegan"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "7.7": {
+    "fig_id": "7.7",
+    "file": "fig_7_7.R",
+    "caption": "NMDS分析",
+    "chapter": 7,
+    "figsize_in": [
+      10.4,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "nmds_plot",
+    "packages": [
+      "vegan"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "7.8": {
+    "fig_id": "7.8",
+    "file": "fig_7_8.R",
+    "caption": "Kaplan-Meier曲线",
+    "chapter": 7,
+    "figsize_in": [
+      8.6,
+      7.8
+    ],
+    "mode": "scratch",
+    "recipe_id": "survival_km",
+    "packages": [
+      "ggh4x",
+      "survival",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "7.9": {
+    "fig_id": "7.9",
+    "file": "fig_7_9.R",
+    "caption": "森林图",
+    "chapter": 7,
+    "figsize_in": [
+      8.6,
+      4.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "forest_plot",
+    "packages": [
+      "ggh4x",
+      "survival",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "8.1": {
+    "fig_id": "8.1",
+    "file": "fig_8_1.R",
+    "caption": "ggplot2中统一文本",
+    "chapter": 8,
+    "figsize_in": [
+      10.6,
+      5.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "text_font_demo",
+    "packages": [
+      "ComplexHeatmap",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "8.2": {
+    "fig_id": "8.2",
+    "file": "fig_8_2.R",
+    "caption": "中文字符显示",
+    "chapter": 8,
+    "figsize_in": [
+      6.6,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "text_font_demo",
+    "packages": [
+      "ComplexHeatmap",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "8.3": {
+    "fig_id": "8.3",
+    "file": "fig_8_3.R",
+    "caption": "自定义绘制图例",
+    "chapter": 8,
+    "figsize_in": [
+      6.8,
+      5.6
+    ],
+    "mode": "scratch",
+    "recipe_id": "custom_legend_plot",
+    "packages": [
+      "ggtext",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "8.4": {
+    "fig_id": "8.4",
+    "file": "fig_8_4.R",
+    "caption": "双Y轴图",
+    "chapter": 8,
+    "figsize_in": [
+      9.2,
+      5.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "dual_axis_plot",
+    "packages": [
+      "ggtext",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "8.5": {
+    "fig_id": "8.5",
+    "file": "fig_8_5.R",
+    "caption": "定义分面背景颜色",
+    "chapter": 8,
+    "figsize_in": [
+      7.4,
+      5.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "facet_enhance",
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "8.6": {
+    "fig_id": "8.6",
+    "file": "fig_8_6.R",
+    "caption": "分面面板尺寸调整",
+    "chapter": 8,
+    "figsize_in": [
+      11.0,
+      6.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "facet_enhance",
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "8.7": {
+    "fig_id": "8.7",
+    "file": "fig_8_7.R",
+    "caption": "分面嵌套注释",
+    "chapter": 8,
+    "figsize_in": [
+      11.0,
+      5.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "facet_enhance",
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "8.8": {
+    "fig_id": "8.8",
+    "file": "fig_8_8.R",
+    "caption": "分面多层注释",
+    "chapter": 8,
+    "figsize_in": [
+      10.8,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "facet_enhance",
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "8.9": {
+    "fig_id": "8.9",
+    "file": "fig_8_9.R",
+    "caption": "嵌入图像",
+    "chapter": 8,
+    "figsize_in": [
+      9.8,
+      4.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "image_embed_plot",
+    "packages": [
+      "ggtext",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "8.10": {
+    "fig_id": "8.10",
+    "file": "fig_8_10.R",
+    "caption": "渐变色箱线图",
+    "chapter": 8,
+    "figsize_in": [
+      9.4,
+      6.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "gradient_box",
+    "packages": [
+      "MetBrewer",
+      "ggtext",
+      "grid",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "8.11": {
+    "fig_id": "8.11",
+    "file": "fig_8_11.R",
+    "caption": "图形外部添加渐变色",
+    "chapter": 8,
+    "figsize_in": [
+      8.4,
+      6.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "external_gradient_plot",
+    "packages": [
+      "MetBrewer",
+      "ggtext",
+      "grid",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "8.12": {
+    "fig_id": "8.12",
+    "file": "fig_8_12.R",
+    "caption": "嵌套线段注释热图",
+    "chapter": 8,
+    "figsize_in": [
+      11.0,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "nested_heatmap",
+    "packages": [
+      "RColorBrewer",
+      "ggforce",
+      "ggtext",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "8.13": {
+    "fig_id": "8.13",
+    "file": "fig_8_13.R",
+    "caption": "嵌套色块注释热图",
+    "chapter": 8,
+    "figsize_in": [
+      11.0,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "nested_heatmap",
+    "packages": [
+      "RColorBrewer",
+      "ggforce",
+      "ggtext",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "8.14": {
+    "fig_id": "8.14",
+    "file": "fig_8_14.R",
+    "caption": "图例分组热图",
+    "chapter": 8,
+    "figsize_in": [
+      11.4,
+      5.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "nested_heatmap",
+    "packages": [
+      "RColorBrewer",
+      "ggforce",
+      "ggtext",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.1": {
+    "fig_id": "9.1",
+    "file": "fig_9_1.R",
+    "caption": "气泡图",
+    "chapter": 9,
+    "figsize_in": [
+      8.0,
+      6.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "bubble_plot",
+    "packages": [
+      "MetBrewer",
+      "ggcirclepack",
+      "ggpubr",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.2": {
+    "fig_id": "9.2",
+    "file": "fig_9_2.R",
+    "caption": "堆砌气泡图",
+    "chapter": 9,
+    "figsize_in": [
+      8.2,
+      8.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "packed_bubble",
+    "packages": [
+      "MetBrewer",
+      "ggcirclepack",
+      "ggpubr",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.3": {
+    "fig_id": "9.3",
+    "file": "fig_9_3.R",
+    "caption": "散点图添加边际分布",
+    "chapter": 9,
+    "figsize_in": [
+      10.5,
+      9.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "marginal_plot",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.4": {
+    "fig_id": "9.4",
+    "file": "fig_9_4.R",
+    "caption": "多类别拟合曲线散点图",
+    "chapter": 9,
+    "figsize_in": [
+      8.2,
+      7.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "multi_fit_scatter",
+    "packages": [
+      "MetBrewer",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.5": {
+    "fig_id": "9.5",
+    "file": "fig_9_5.R",
+    "caption": "密度散点图",
+    "chapter": 9,
+    "figsize_in": [
+      8.0,
+      6.5
+    ],
+    "mode": "ggplot",
+    "recipe_id": "density_scatter",
+    "packages": [
+      "MetBrewer",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.6": {
+    "fig_id": "9.6",
+    "file": "fig_9_6.R",
+    "caption": "轨迹点图",
+    "chapter": 9,
+    "figsize_in": [
+      8.5,
+      7.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "trajectory_plot",
+    "packages": [
+      "ggforce",
+      "ggh4x",
+      "scales",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.7": {
+    "fig_id": "9.7",
+    "file": "fig_9_7.R",
+    "caption": "时间趋势变化散点图",
+    "chapter": 9,
+    "figsize_in": [
+      9.2,
+      6.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "time_trend_scatter",
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.8": {
+    "fig_id": "9.8",
+    "file": "fig_9_8.R",
+    "caption": "正负分布棒棒糖图",
+    "chapter": 9,
+    "figsize_in": [
+      7.8,
+      6.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "lollipop_plot",
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.9": {
+    "fig_id": "9.9",
+    "file": "fig_9_9.R",
+    "caption": "基础哑铃图",
+    "chapter": 9,
+    "figsize_in": [
+      8.2,
+      6.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "dumbbell_plot",
+    "packages": [
+      "ggstar",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.10": {
+    "fig_id": "9.10",
+    "file": "fig_9_10.R",
+    "caption": "凹凸图",
+    "chapter": 9,
+    "figsize_in": [
+      9.6,
+      5.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "bump_plot",
+    "packages": [
+      "ggbump",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.11": {
+    "fig_id": "9.11",
+    "file": "fig_9_11.R",
+    "caption": "三元气泡图",
+    "chapter": 9,
+    "figsize_in": [
+      8.0,
+      7.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "ternary_plot",
+    "packages": [
+      "MetBrewer",
+      "ggcirclepack",
+      "ggpubr",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.12": {
+    "fig_id": "9.12",
+    "file": "fig_9_12.R",
+    "caption": "火山图",
+    "chapter": 9,
+    "figsize_in": [
+      8.0,
+      7.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "volcano_plot",
+    "packages": [
+      "ggrepel",
+      "ggtext",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.13": {
+    "fig_id": "9.13",
+    "file": "fig_9_13.R",
+    "caption": "双变量火山图",
+    "chapter": 9,
+    "figsize_in": [
+      8.6,
+      7.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "bivariate_quadrant",
+    "packages": [
+      "ggrepel",
+      "ggtext",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.14": {
+    "fig_id": "9.14",
+    "file": "fig_9_14.R",
+    "caption": "正负分布条形图",
+    "chapter": 9,
+    "figsize_in": [
+      8.2,
+      7.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "diverging_bar",
+    "packages": [
+      "ggh4x",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.15": {
+    "fig_id": "9.15",
+    "file": "fig_9_15.R",
+    "caption": "条形图叠加图像元素",
+    "chapter": 9,
+    "figsize_in": [
+      8.0,
+      6.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "image_embed_plot",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.16": {
+    "fig_id": "9.16",
+    "file": "fig_9_16.R",
+    "caption": "径向条形图",
+    "chapter": 9,
+    "figsize_in": [
+      7.4,
+      6.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "radial_bar",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.17": {
+    "fig_id": "9.17",
+    "file": "fig_9_17.R",
+    "caption": "柱状图叠加散点",
+    "chapter": 9,
+    "figsize_in": [
+      8.2,
+      7.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "bar_scatter",
+    "packages": [
+      "ggpubr",
+      "rstatix",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.18": {
+    "fig_id": "9.18",
+    "file": "fig_9_18.R",
+    "caption": "配对连线柱状图",
+    "chapter": 9,
+    "figsize_in": [
+      6.8,
+      6.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "paired_bar_connect",
+    "packages": [
+      "ggpubr",
+      "rstatix",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.19": {
+    "fig_id": "9.19",
+    "file": "fig_9_19.R",
+    "caption": "金字塔图",
+    "chapter": 9,
+    "figsize_in": [
+      9.2,
+      6.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "population_pyramid",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.20": {
+    "fig_id": "9.20",
+    "file": "fig_9_20.R",
+    "caption": "冲积图",
+    "chapter": 9,
+    "figsize_in": [
+      9.2,
+      6.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "alluvial_plot",
+    "packages": [
+      "ggalluvial",
+      "scales",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.21": {
+    "fig_id": "9.21",
+    "file": "fig_9_21.R",
+    "caption": "多阶段分类冲积图",
+    "chapter": 9,
+    "figsize_in": [
+      9.4,
+      6.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "alluvial_plot",
+    "packages": [
+      "ggalluvial",
+      "scales",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.22": {
+    "fig_id": "9.22",
+    "file": "fig_9_22.R",
+    "caption": "聚类堆砌柱状图",
+    "chapter": 9,
+    "figsize_in": [
+      9.2,
+      7.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "clustered_stacked_bar",
+    "packages": [
+      "MetBrewer",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.23": {
+    "fig_id": "9.23",
+    "file": "fig_9_23.R",
+    "caption": "多重注释堆砌柱状图",
+    "chapter": 9,
+    "figsize_in": [
+      10.2,
+      6.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "annotated_stacked_bar",
+    "packages": [
+      "MetBrewer",
+      "ggchicklet",
+      "scales",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.24": {
+    "fig_id": "9.24",
+    "file": "fig_9_24.R",
+    "caption": "圆角分段柱状图",
+    "chapter": 9,
+    "figsize_in": [
+      8.8,
+      6.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "rounded_stacked_bar",
+    "packages": [
+      "ggtext",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.25": {
+    "fig_id": "9.25",
+    "file": "fig_9_25.R",
+    "caption": "环状柱状图",
+    "chapter": 9,
+    "figsize_in": [
+      8.6,
+      8.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "ring_bar",
+    "packages": [
+      "ggtext",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.26": {
+    "fig_id": "9.26",
+    "file": "fig_9_26.R",
+    "caption": "南丁格尔图",
+    "chapter": 9,
+    "figsize_in": [
+      7.8,
+      7.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "nightingale",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.27": {
+    "fig_id": "9.27",
+    "file": "fig_9_27.R",
+    "caption": "柱状图添加拟合曲线与回归方程",
+    "chapter": 9,
+    "figsize_in": [
+      8.4,
+      6.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "bar_fit_eq",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.28": {
+    "fig_id": "9.28",
+    "file": "fig_9_28.R",
+    "caption": "双Y轴柱状图",
+    "chapter": 9,
+    "figsize_in": [
+      9.6,
+      6.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "dual_axis_plot",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.29": {
+    "fig_id": "9.29",
+    "file": "fig_9_29.R",
+    "caption": "基础堆砌面积图",
+    "chapter": 9,
+    "figsize_in": [
+      8.6,
+      5.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "area_plot",
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "scales",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.30": {
+    "fig_id": "9.30",
+    "file": "fig_9_30.R",
+    "caption": "分面堆砌面积图",
+    "chapter": 9,
+    "figsize_in": [
+      9.4,
+      6.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "area_plot",
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "scales",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.31": {
+    "fig_id": "9.31",
+    "file": "fig_9_31.R",
+    "caption": "百分比堆砌面积图",
+    "chapter": 9,
+    "figsize_in": [
+      9.4,
+      6.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "area_plot",
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "scales",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.32": {
+    "fig_id": "9.32",
+    "file": "fig_9_32.R",
+    "caption": "时间序列面积图",
+    "chapter": 9,
+    "figsize_in": [
+      8.8,
+      7.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "area_plot",
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "scales",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.33": {
+    "fig_id": "9.33",
+    "file": "fig_9_33.R",
+    "caption": "折线面积图",
+    "chapter": 9,
+    "figsize_in": [
+      9.4,
+      7.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "area_plot",
+    "packages": [
+      "MetBrewer",
+      "ggh4x",
+      "scales",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.34": {
+    "fig_id": "9.34",
+    "file": "fig_9_34.R",
+    "caption": "地平线图",
+    "chapter": 9,
+    "figsize_in": [
+      9.0,
+      7.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "horizon_plot",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.35": {
+    "fig_id": "9.35",
+    "file": "fig_9_35.R",
+    "caption": "山脊图",
+    "chapter": 9,
+    "figsize_in": [
+      9.2,
+      8.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "ridgeline_plot",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.36": {
+    "fig_id": "9.36",
+    "file": "fig_9_36.R",
+    "caption": "基础维恩图",
+    "chapter": 9,
+    "figsize_in": [
+      11.4,
+      5.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "venn_plot",
+    "packages": [
+      "UpSetR",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.37": {
+    "fig_id": "9.37",
+    "file": "fig_9_37.R",
+    "caption": "维恩图展示hub基因",
+    "chapter": 9,
+    "figsize_in": [
+      9.4,
+      6.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "venn_hub",
+    "packages": [
+      "UpSetR",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.38": {
+    "fig_id": "9.38",
+    "file": "fig_9_38.R",
+    "caption": "实际比例维恩图",
+    "chapter": 9,
+    "figsize_in": [
+      8.2,
+      6.4
+    ],
+    "mode": "scratch",
+    "recipe_id": "venn_proportional",
+    "packages": [
+      "UpSetR",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.39": {
+    "fig_id": "9.39",
+    "file": "fig_9_39.R",
+    "caption": "维恩点图",
+    "chapter": 9,
+    "figsize_in": [
+      10.0,
+      7.2
+    ],
+    "mode": "scratch",
+    "recipe_id": "upset_plot",
+    "packages": [
+      "UpSetR",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.40": {
+    "fig_id": "9.40",
+    "file": "fig_9_40.R",
+    "caption": "基础热图",
+    "chapter": 9,
+    "figsize_in": [
+      11.0,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "heatmap_basic",
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.41": {
+    "fig_id": "9.41",
+    "file": "fig_9_41.R",
+    "caption": "注释热图",
+    "chapter": 9,
+    "figsize_in": [
+      11.4,
+      5.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "heatmap_annotated",
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.42": {
+    "fig_id": "9.42",
+    "file": "fig_9_42.R",
+    "caption": "多层注释热图",
+    "chapter": 9,
+    "figsize_in": [
+      10.8,
+      6.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "heatmap_multi_annot",
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.43": {
+    "fig_id": "9.43",
+    "file": "fig_9_43.R",
+    "caption": "聚类热图",
+    "chapter": 9,
+    "figsize_in": [
+      10.4,
+      6.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "heatmap_cluster",
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.44": {
+    "fig_id": "9.44",
+    "file": "fig_9_44.R",
+    "caption": "pheatmap版热图",
+    "chapter": 9,
+    "figsize_in": [
+      10.6,
+      6.4
+    ],
+    "mode": "scratch",
+    "recipe_id": "heatmap_cluster",
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.45": {
+    "fig_id": "9.45",
+    "file": "fig_9_45.R",
+    "caption": "tidyheatmaps版热图",
+    "chapter": 9,
+    "figsize_in": [
+      11.2,
+      6.4
+    ],
+    "mode": "scratch",
+    "recipe_id": "heatmap_tidy",
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.46": {
+    "fig_id": "9.46",
+    "file": "fig_9_46.R",
+    "caption": "气泡热图",
+    "chapter": 9,
+    "figsize_in": [
+      9.4,
+      6.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "bubble_heatmap",
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.47": {
+    "fig_id": "9.47",
+    "file": "fig_9_47.R",
+    "caption": "3D热图",
+    "chapter": 9,
+    "figsize_in": [
+      10.4,
+      6.4
+    ],
+    "mode": "scratch",
+    "recipe_id": "heatmap_3d",
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.48": {
+    "fig_id": "9.48",
+    "file": "fig_9_48.R",
+    "caption": "环状热图",
+    "chapter": 9,
+    "figsize_in": [
+      9.0,
+      8.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "ring_heatmap",
+    "packages": [
+      "ComplexHeatmap",
+      "MetBrewer",
+      "RColorBrewer",
+      "ape",
+      "corrplot",
+      "pheatmap",
+      "tidyheatmaps",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.49": {
+    "fig_id": "9.49",
+    "file": "fig_9_49.R",
+    "caption": "进阶版环状热图",
+    "chapter": 9,
+    "figsize_in": [
+      9.4,
+      8.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "ring_heatmap_advanced",
+    "packages": [
+      "corrplot",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.50": {
+    "fig_id": "9.50",
+    "file": "fig_9_50.R",
+    "caption": "组内相关性热图",
+    "chapter": 9,
+    "figsize_in": [
+      11.6,
+      6.4
+    ],
+    "mode": "scratch",
+    "recipe_id": "corr_circle_heatmap",
+    "packages": [
+      "corrplot",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.51": {
+    "fig_id": "9.51",
+    "file": "fig_9_51.R",
+    "caption": "组内相关性热图添加P值",
+    "chapter": 9,
+    "figsize_in": [
+      7.6,
+      6.8
+    ],
+    "mode": "scratch",
+    "recipe_id": "corr_pval_heatmap",
+    "packages": [
+      "corrplot",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.52": {
+    "fig_id": "9.52",
+    "file": "fig_9_52.R",
+    "caption": "饼状热图",
+    "chapter": 9,
+    "figsize_in": [
+      11.4,
+      4.8
+    ],
+    "mode": "scratch",
+    "recipe_id": "corr_pie_heatmap",
+    "packages": [
+      "corrplot",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.53": {
+    "fig_id": "9.53",
+    "file": "fig_9_53.R",
+    "caption": "箱线图添加显著性",
+    "chapter": 9,
+    "figsize_in": [
+      11.4,
+      5.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "box_signif",
+    "packages": [
+      "corrplot",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.54": {
+    "fig_id": "9.54",
+    "file": "fig_9_54.R",
+    "caption": "全能型箱线图",
+    "chapter": 9,
+    "figsize_in": [
+      10.8,
+      5.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "super_boxplot",
+    "packages": [
+      "corrplot",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.55": {
+    "fig_id": "9.55",
+    "file": "fig_9_55.R",
+    "caption": "半侧箱线图",
+    "chapter": 9,
+    "figsize_in": [
+      9.8,
+      5.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "half_boxplot",
+    "packages": [
+      "corrplot",
+      "ggh4x",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.56": {
+    "fig_id": "9.56",
+    "file": "fig_9_56.R",
+    "caption": "分面小提琴图",
+    "chapter": 9,
+    "figsize_in": [
+      9.2,
+      6.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "violin_facet",
+    "packages": [
+      "ggh4x",
+      "ggpubr",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.57": {
+    "fig_id": "9.57",
+    "file": "fig_9_57.R",
+    "caption": "分裂小提琴图",
+    "chapter": 9,
+    "figsize_in": [
+      11.2,
+      4.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "split_violin",
+    "packages": [
+      "ggh4x",
+      "ggpubr",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.58": {
+    "fig_id": "9.58",
+    "file": "fig_9_58.R",
+    "caption": "云雨图",
+    "chapter": 9,
+    "figsize_in": [
+      10.2,
+      5.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "raincloud_plot",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.59": {
+    "fig_id": "9.59",
+    "file": "fig_9_59.R",
+    "caption": "配对连线云雨图",
+    "chapter": 9,
+    "figsize_in": [
+      10.2,
+      5.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "paired_raincloud",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.60": {
+    "fig_id": "9.60",
+    "file": "fig_9_60.R",
+    "caption": "基础桑基图",
+    "chapter": 9,
+    "figsize_in": [
+      10.2,
+      7.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "sankey_plot",
+    "packages": [
+      "ggsankeyfier",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.61": {
+    "fig_id": "9.61",
+    "file": "fig_9_61.R",
+    "caption": "渐变色桑基图",
+    "chapter": 9,
+    "figsize_in": [
+      9.5,
+      6.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "sankey_plot",
+    "packages": [
+      "ggsankeyfier",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.62": {
+    "fig_id": "9.62",
+    "file": "fig_9_62.R",
+    "caption": "多层级桑基图",
+    "chapter": 9,
+    "figsize_in": [
+      11.5,
+      7.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "sankey_plot",
+    "packages": [
+      "ggsankeyfier",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.63": {
+    "fig_id": "9.63",
+    "file": "fig_9_63.R",
+    "caption": "矩形树状图",
+    "chapter": 9,
+    "figsize_in": [
+      9.2,
+      7.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "treemap_plot",
+    "packages": [
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.64": {
+    "fig_id": "9.64",
+    "file": "fig_9_64.R",
+    "caption": "Voronoi图",
+    "chapter": 9,
+    "figsize_in": [
+      9.2,
+      9.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "voronoi_plot",
+    "packages": [
+      "ggsci",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.65": {
+    "fig_id": "9.65",
+    "file": "fig_9_65.R",
+    "caption": "马赛克图",
+    "chapter": 9,
+    "figsize_in": [
+      8.6,
+      6.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "mosaic_plot",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.66": {
+    "fig_id": "9.66",
+    "file": "fig_9_66.R",
+    "caption": "旭日图",
+    "chapter": 9,
+    "figsize_in": [
+      8.6,
+      8.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "sunburst_plot",
+    "packages": [
+      "ggmosaic",
+      "ggsci",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.67": {
+    "fig_id": "9.67",
+    "file": "fig_9_67.R",
+    "caption": "基础华夫图",
+    "chapter": 9,
+    "figsize_in": [
+      7.2,
+      5.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "waffle_plot",
+    "packages": [
+      "ggbrick",
+      "scales",
+      "tidyverse",
+      "waffle"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.68": {
+    "fig_id": "9.68",
+    "file": "fig_9_68.R",
+    "caption": "砖块风格华夫图",
+    "chapter": 9,
+    "figsize_in": [
+      11.4,
+      7.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "waffle_plot",
+    "packages": [
+      "ggbrick",
+      "scales",
+      "tidyverse",
+      "waffle"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.69": {
+    "fig_id": "9.69",
+    "file": "fig_9_69.R",
+    "caption": "基础词云图",
+    "chapter": 9,
+    "figsize_in": [
+      8.8,
+      6.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "wordcloud_plot",
+    "packages": [
+      "ggwordcloud",
+      "tidyverse",
+      "wordcloud2"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.70": {
+    "fig_id": "9.70",
+    "file": "fig_9_70.R",
+    "caption": "特殊形状词云图",
+    "chapter": 9,
+    "figsize_in": [
+      7.8,
+      7.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "wordcloud_plot",
+    "packages": [
+      "ggwordcloud",
+      "tidyverse",
+      "wordcloud2"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.71": {
+    "fig_id": "9.71",
+    "file": "fig_9_71.R",
+    "caption": "基因结构图",
+    "chapter": 9,
+    "figsize_in": [
+      8.4,
+      7.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "gene_structure",
+    "packages": [
+      "gggenes",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.72": {
+    "fig_id": "9.72",
+    "file": "fig_9_72.R",
+    "caption": "质粒图谱",
+    "chapter": 9,
+    "figsize_in": [
+      8.6,
+      8.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "plasmid_map",
+    "packages": [
+      "patchwork",
+      "plasmapR",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.73": {
+    "fig_id": "9.73",
+    "file": "fig_9_73.R",
+    "caption": "流程图",
+    "chapter": 9,
+    "figsize_in": [
+      9.4,
+      4.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "flowchart_plot",
+    "packages": [
+      "patchwork",
+      "plasmapR",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.74": {
+    "fig_id": "9.74",
+    "file": "fig_9_74.R",
+    "caption": "Whittaker生物群系图",
+    "chapter": 9,
+    "figsize_in": [
+      8.4,
+      6.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "whittaker_plot",
+    "packages": [
+      "gt",
+      "patchwork",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.75": {
+    "fig_id": "9.75",
+    "file": "fig_9_75.R",
+    "caption": "基础表格图",
+    "chapter": 9,
+    "figsize_in": [
+      10.5,
+      4.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "table_plot",
+    "packages": [
+      "gt",
+      "patchwork",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.76": {
+    "fig_id": "9.76",
+    "file": "fig_9_76.R",
+    "caption": "复杂表格图",
+    "chapter": 9,
+    "figsize_in": [
+      10.5,
+      4.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "table_plot",
+    "packages": [
+      "gt",
+      "patchwork",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.77": {
+    "fig_id": "9.77",
+    "file": "fig_9_77.R",
+    "caption": "扩展表格图",
+    "chapter": 9,
+    "figsize_in": [
+      11.2,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "table_plot",
+    "packages": [
+      "gt",
+      "patchwork",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.78": {
+    "fig_id": "9.78",
+    "file": "fig_9_78.R",
+    "caption": "雷达图",
+    "chapter": 9,
+    "figsize_in": [
+      8.2,
+      7.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "radar_plot",
+    "packages": [
+      "MetBrewer",
+      "gt",
+      "gtExtras",
+      "patchwork",
+      "scales",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "9.79": {
+    "fig_id": "9.79",
+    "file": "fig_9_79.R",
+    "caption": "批量绘制雷达图",
+    "chapter": 9,
+    "figsize_in": [
+      8.2,
+      7.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "radar_batch",
+    "packages": [
+      "MetBrewer",
+      "gt",
+      "gtExtras",
+      "patchwork",
+      "scales",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.1": {
+    "fig_id": "10.1",
+    "file": "fig_10_1.R",
+    "caption": "个性化误差点图",
+    "chapter": 10,
+    "figsize_in": [
+      10.0,
+      6.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "custom_errorbar",
+    "packages": [
+      "Hmisc",
+      "broom",
+      "ggpubr",
+      "grid",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.2": {
+    "fig_id": "10.2",
+    "file": "fig_10_2.R",
+    "caption": "分组型误差点图",
+    "chapter": 10,
+    "figsize_in": [
+      6.2,
+      6.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "custom_errorbar",
+    "packages": [
+      "Hmisc",
+      "broom",
+      "ggpubr",
+      "grid",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.3": {
+    "fig_id": "10.3",
+    "file": "fig_10_3.R",
+    "caption": "个性化哑铃图",
+    "chapter": 10,
+    "figsize_in": [
+      8.8,
+      6.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "custom_dumbbell",
+    "packages": [
+      "ggforce",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.4": {
+    "fig_id": "10.4",
+    "file": "fig_10_4.R",
+    "caption": "多组别火山图",
+    "chapter": 10,
+    "figsize_in": [
+      11.0,
+      6.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "multi_volcano",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.5": {
+    "fig_id": "10.5",
+    "file": "fig_10_5.R",
+    "caption": "曼哈顿图",
+    "chapter": 10,
+    "figsize_in": [
+      13.5,
+      5.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "manhattan_plot",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.6": {
+    "fig_id": "10.6",
+    "file": "fig_10_6.R",
+    "caption": "配对箱线图",
+    "chapter": 10,
+    "figsize_in": [
+      11.6,
+      8.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "paired_boxplot",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.7": {
+    "fig_id": "10.7",
+    "file": "fig_10_7.R",
+    "caption": "云雨图进阶",
+    "chapter": 10,
+    "figsize_in": [
+      7.6,
+      7.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "advanced_raincloud",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.8": {
+    "fig_id": "10.8",
+    "file": "fig_10_8.R",
+    "caption": "游泳图",
+    "chapter": 10,
+    "figsize_in": [
+      10.5,
+      8.5
+    ],
+    "mode": "ggplot",
+    "recipe_id": "swimmer_plot",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.9": {
+    "fig_id": "10.9",
+    "file": "fig_10_9.R",
+    "caption": "散点饼图",
+    "chapter": 10,
+    "figsize_in": [
+      9.6,
+      4.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "scatter_pie_plot",
+    "packages": [
+      "RColorBrewer",
+      "scales",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.10": {
+    "fig_id": "10.10",
+    "file": "fig_10_10.R",
+    "caption": "个性化面积图",
+    "chapter": 10,
+    "figsize_in": [
+      13.2,
+      5.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "custom_area_strips",
+    "packages": [
+      "ggh4x"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.11": {
+    "fig_id": "10.11",
+    "file": "fig_10_11.R",
+    "caption": "多组别方差分析图",
+    "chapter": 10,
+    "figsize_in": [
+      12.0,
+      9.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "anova_group_plot",
+    "packages": [
+      "ggh4x"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.12": {
+    "fig_id": "10.12",
+    "file": "fig_10_12.R",
+    "caption": "基础和弦图",
+    "chapter": 10,
+    "figsize_in": [
+      8.0,
+      8.0
+    ],
+    "mode": "scratch",
+    "recipe_id": "chord_plot",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.13": {
+    "fig_id": "10.13",
+    "file": "fig_10_13.R",
+    "caption": "和弦图自定义文本",
+    "chapter": 10,
+    "figsize_in": [
+      9.4,
+      8.6
+    ],
+    "mode": "scratch",
+    "recipe_id": "chord_plot",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.14": {
+    "fig_id": "10.14",
+    "file": "fig_10_14.R",
+    "caption": "个性化和弦图",
+    "chapter": 10,
+    "figsize_in": [
+      9.8,
+      8.4
+    ],
+    "mode": "scratch",
+    "recipe_id": "chord_plot",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.15": {
+    "fig_id": "10.15",
+    "file": "fig_10_15.R",
+    "caption": "融合基因的Circos图",
+    "chapter": 10,
+    "figsize_in": [
+      9.0,
+      9.0
+    ],
+    "mode": "scratch",
+    "recipe_id": "circos_plot",
+    "packages": [
+      "circlize",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.16": {
+    "fig_id": "10.16",
+    "file": "fig_10_16.R",
+    "caption": "Circos基因热图",
+    "chapter": 10,
+    "figsize_in": [
+      9.2,
+      9.0
+    ],
+    "mode": "scratch",
+    "recipe_id": "circos_plot",
+    "packages": [
+      "circlize",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.17": {
+    "fig_id": "10.17",
+    "file": "fig_10_17.R",
+    "caption": "基因互作Circos图",
+    "chapter": 10,
+    "figsize_in": [
+      9.4,
+      9.6
+    ],
+    "mode": "scratch",
+    "recipe_id": "circos_plot",
+    "packages": [
+      "circlize",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.18": {
+    "fig_id": "10.18",
+    "file": "fig_10_18.R",
+    "caption": "单基因相关性网络图",
+    "chapter": 10,
+    "figsize_in": [
+      8.2,
+      8.0
+    ],
+    "mode": "ggplot",
+    "recipe_id": "network_ego",
+    "packages": [
+      "Hmisc",
+      "corrplot",
+      "ggraph",
+      "igraph",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.19": {
+    "fig_id": "10.19",
+    "file": "fig_10_19.R",
+    "caption": "多基因相关性网络图",
+    "chapter": 10,
+    "figsize_in": [
+      8.6,
+      8.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "network_corr",
+    "packages": [
+      "Hmisc",
+      "corrplot",
+      "ggraph",
+      "igraph",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.20": {
+    "fig_id": "10.20",
+    "file": "fig_10_20.R",
+    "caption": "节点链接图",
+    "chapter": 10,
+    "figsize_in": [
+      9.8,
+      9.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "network_nodelink",
+    "packages": [
+      "Hmisc",
+      "corrplot",
+      "ggraph",
+      "igraph",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.21": {
+    "fig_id": "10.21",
+    "file": "fig_10_21.R",
+    "caption": "模块互作网络图",
+    "chapter": 10,
+    "figsize_in": [
+      10.5,
+      8.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "network_module",
+    "packages": [
+      "Hmisc",
+      "corrplot",
+      "ggraph",
+      "igraph",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.22": {
+    "fig_id": "10.22",
+    "file": "fig_10_22.R",
+    "caption": "聚类网络图",
+    "chapter": 10,
+    "figsize_in": [
+      11.2,
+      9.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "network_clustered",
+    "packages": [
+      "Hmisc",
+      "corrplot",
+      "ggraph",
+      "igraph",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.23": {
+    "fig_id": "10.23",
+    "file": "fig_10_23.R",
+    "caption": "嵌套圆形图",
+    "chapter": 10,
+    "figsize_in": [
+      11.2,
+      9.0
+    ],
+    "mode": "scratch",
+    "recipe_id": "nested_circles_plot",
+    "packages": [
+      "MetBrewer",
+      "ggforce"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.24": {
+    "fig_id": "10.24",
+    "file": "fig_10_24.R",
+    "caption": "组合桑基图",
+    "chapter": 10,
+    "figsize_in": [
+      12.2,
+      8.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "combo_sankey",
+    "packages": [
+      "RColorBrewer",
+      "ggsankeyfier",
+      "patchwork",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.25": {
+    "fig_id": "10.25",
+    "file": "fig_10_25.R",
+    "caption": "离散型热图",
+    "chapter": 10,
+    "figsize_in": [
+      10.6,
+      6.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "discrete_heatmap",
+    "packages": [
+      "patchwork",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.26": {
+    "fig_id": "10.26",
+    "file": "fig_10_26.R",
+    "caption": "Mantel检验复合热图",
+    "chapter": 10,
+    "figsize_in": [
+      10.2,
+      8.6
+    ],
+    "mode": "ggplot",
+    "recipe_id": "mantel_plot",
+    "packages": [
+      "vegan"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.27": {
+    "fig_id": "10.27",
+    "file": "fig_10_27.R",
+    "caption": "组间相关性热图",
+    "chapter": 10,
+    "figsize_in": [
+      8.8,
+      8.4
+    ],
+    "mode": "ggplot",
+    "recipe_id": "between_corr_heatmap",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.28": {
+    "fig_id": "10.28",
+    "file": "fig_10_28.R",
+    "caption": "对角线热图",
+    "chapter": 10,
+    "figsize_in": [
+      11.2,
+      8.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "diagonal_heat_tri",
+    "packages": [],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.29": {
+    "fig_id": "10.29",
+    "file": "fig_10_29.R",
+    "caption": "多分组相关性热图",
+    "chapter": 10,
+    "figsize_in": [
+      8.0,
+      10.2
+    ],
+    "mode": "ggplot",
+    "recipe_id": "multi_group_corr_plot",
+    "packages": [
+      "ggDoubleHeat",
+      "grid",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.30": {
+    "fig_id": "10.30",
+    "file": "fig_10_30.R",
+    "caption": "综合类热图",
+    "chapter": 10,
+    "figsize_in": [
+      11.5,
+      9.2
+    ],
+    "mode": "scratch",
+    "recipe_id": "composite_tree_dot_bar",
+    "packages": [
+      "ComplexHeatmap",
+      "grid",
+      "patchwork",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  },
+  "10.31": {
+    "fig_id": "10.31",
+    "file": "fig_10_31.R",
+    "caption": "个性化极坐标热图",
+    "chapter": 10,
+    "figsize_in": [
+      9.5,
+      8.8
+    ],
+    "mode": "ggplot",
+    "recipe_id": "polar_heatmap",
+    "packages": [
+      "RColorBrewer",
+      "tidyverse"
+    ],
+    "verified": true,
+    "verified_r": "4.3.0",
+    "verified_ggplot2": "4.0.2",
+    "self_contained_data": true
+  }
+}

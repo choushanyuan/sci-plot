@@ -1568,7 +1568,7 @@ def save_figure(fig, out: str | Path, dpi: int = 300, formats: Optional[Sequence
     saved = []
     for e in exts:
         target = Path(str(stem) + f".{e}")
-        kw: Dict[str, Any] = {"bbox_inches": "tight", "facecolor": "white"}
+        kw: Dict[str, Any] = {"bbox_inches": None, "facecolor": "white"}
         if e in ("tif", "tiff"):
             kw["pil_kwargs"] = {"compression": "tiff_lzw"}
             kw["dpi"] = dpi
